@@ -315,3 +315,15 @@ table.gabarits.legend td { font-size: 15px; }
 /* Séparation nette entre le tableau et le lien de téléchargement */
 .table-wrap { margin-bottom: 16px; }
 .dl-wrap { margin: 48px 6px 12px; }
+
+.note {
+  background: var(--blue-light);
+  border: 2px solid var(--blue);
+  border-left: 6px solid var(--blue);
+  color: var(--blue-darker);
+  border-radius: 8px;
+  padding: 14px 16px;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 18px 0 4px;
+}
