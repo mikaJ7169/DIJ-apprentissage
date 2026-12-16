@@ -327,3 +327,26 @@ table.gabarits.legend td { font-size: 15px; }
   line-height: 1.6;
   margin: 18px 0 4px;
 }
+
+/* Étapes repliables (details/summary) */
+details.step { padding: 0; overflow: hidden; }
+summary.step-head {
+  cursor: pointer;
+  list-style: none;
+  padding: 22px;
+  margin-bottom: 0;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+summary.step-head::-webkit-details-marker { display: none; }
+summary.step-head:active { background: var(--gray-bg); }
+.chev {
+  margin-left: auto;
+  font-size: 18px;
+  color: var(--poste-color);
+  transition: transform .2s ease;
+}
+details[open] > summary .chev { transform: rotate(180deg); }
+details.step > *:not(summary) { margin-left: 22px; margin-right: 22px; }
+details.step > p:first-of-type { margin-top: 18px; }
+.hint { color: var(--text-soft); font-size: 14px; text-align: center; margin: -6px 0 18px; }
