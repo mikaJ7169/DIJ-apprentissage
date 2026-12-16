@@ -19,23 +19,62 @@
     <h1>Découpe cisaille</h1>
   </section>
 
-  <section class="section">
-    <h2>Consignes de sécurité</h2>
-    <div class="placeholder">Contenu du guide à compléter.</div>
-  </section>
+  <img src="../assets/cisaille-vue-ensemble.jpg" alt="Vue d'ensemble de la cisaille électrique" style="max-width:100%;height:auto;border-radius:12px;display:block;margin:0 0 20px;box-shadow:var(--shadow);">
 
-  <section class="section">
-    <h2>Bonnes pratiques</h2>
-    <div class="placeholder">Contenu du guide à compléter.</div>
-  </section>
+  <details class="section step" open>
+    <summary class="step-head"><span class="step-num">1</span><h2>Mise en place de la pièce</h2><span class="chev">▾</span></summary>
+    <p>Pour découper une tôle ou une plaque de bois/isorel, placez d'abord votre pièce et positionnez-la pour que votre trait soit aligné avec la lame.</p>
+    <img src="../assets/cisaille-lame.jpg" alt="Gros plan sur la zone de coupe : rainure et serre-tôle de la cisaille">
+    <p>Vous pouvez vérifier l'alignement le long de la lame avec une règle ou un morceau de tôle, depuis le dessus de la machine.</p>
+    <img src="../assets/cisaille-regle-alignement.jpg" alt="Opérateur vérifiant l'alignement avec une règle depuis le dessus de la machine">
+  </details>
 
-  <section class="section">
-    <h2>Vérifications avant de commencer</h2>
-    <div class="placeholder">Contenu du guide à compléter.</div>
-  </section>
+  <details class="section step" open>
+    <summary class="step-head"><span class="step-num">2</span><h2>Équipements de sécurité</h2><span class="chev">▾</span></summary>
+    <div class="ppe-badge">
+      <span class="ppe-icon">🦺</span>
+      <span class="ppe-text"><strong>IMPORTANT — Équipements de protection obligatoires :</strong><br>- Chaussures de sécurité 👢<br>- Lunettes de protection 👓<br>- Gants 🧤<br>- Protection auditive 🎧</span>
+    </div>
+    <div class="note">ℹ️ Les mêmes équipements s'appliquent pour la découpe à la scie lame (voir <a href="garnitures.html">guide garnitures, étape 2</a>).</div>
+  </details>
+
+  <details class="section step" open>
+    <summary class="step-head"><span class="step-num">3</span><h2>Mise en route de la machine</h2><span class="chev">▾</span></summary>
+    <p>Enlever l'arrêt d'urgence.</p>
+    <img src="../assets/cisaille-arret-urgence.jpg" alt="Bouton d'arrêt d'urgence de la cisaille">
+    <p>Appuyer sur le bouton <strong>marche</strong>.</p>
+    <img src="../assets/cisaille-boutons.jpg" alt="Boîtier de commande : bouton marche (noir) et bouton arrêt (rouge)">
+    <p>Si la machine ne démarre pas, vérifier la position du <strong>sectionneur</strong> : il doit être comme sur la photo.</p>
+    <img src="../assets/cisaille-sectionneur.jpg" alt="Coffret électrique avec sectionneur, voyant et boutons de la cisaille">
+  </details>
+
+  <details class="section step" open>
+    <summary class="step-head"><span class="step-num">4</span><h2>Découpe</h2><span class="chev">▾</span></summary>
+    <p>Pour commencer à découper, appuyer sur la <strong>pédale</strong> de manière prolongée : la machine découpe.</p>
+    <div class="warning">⚠️ ATTENTION : garder les mains et tout objet à l'écart de la lame pendant la découpe.</div>
+  </details>
+
+  <details class="section step" open>
+    <summary class="step-head"><span class="step-num">5</span><h2>Arrêt de la machine</h2><span class="chev">▾</span></summary>
+    <p>S'assurer que le <strong>serre-tôle est en position haute</strong> pour la prochaine utilisation, c'est-à-dire qu'une fois la pédale lâchée, la lame a poussé vers le haut le serre-tôle.</p>
+    <p>Appuyer sur le bouton <strong>arrêt</strong> (situé en dessous du bouton marche), puis réamorcer l'arrêt d'urgence.</p>
+    <img src="../assets/cisaille-boutons.jpg" alt="Bouton arrêt (rouge) situé sous le bouton marche (noir)">
+  </details>
 
   <a class="back" href="../index.html">← Choisir un autre poste</a>
 </main>
 <footer>DIJ-aprentissage — Site interne destiné aux intérimaires</footer>
+<script>
+document.querySelectorAll('details.step').forEach(function (d) {
+  d.addEventListener('toggle', function () {
+    if (!d.open) return;
+    d.querySelectorAll(':scope > *:not(summary)').forEach(function (el) {
+      el.style.animation = 'none';
+      void el.offsetWidth;
+      el.style.animation = '';
+    });
+  });
+});
+</script>
 </body>
 </html>
