@@ -424,3 +424,15 @@ h3.sub {
   box-shadow: var(--shadow);
 }
 .back-top:active { background: var(--blue-dark); transform: scale(.98); }
+
+/* Bouton retour assorti au design (carte blanche, bordure couleur du poste) */
+.back-top {
+  background: var(--white);
+  color: var(--poste-color);
+  border: 2px solid var(--poste-color);
+  border-radius: 999px;
+  font-size: 15px;
+  padding: 10px 18px;
+  box-shadow: var(--shadow);
+}
+.back-top:active { background: var(--gray-bg); transform: scale(.98); }
