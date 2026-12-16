@@ -1,4 +1,4 @@
-# DIJ-aprentissage — Tutos postes de travail (Dijeau Adaptations)
+# DIJ-aprentissage — Guides postes de travail (Dijeau Adaptations)
 
 Site statique interne destiné aux intérimaires. Aucune installation requise : ouvrir `index.html` dans un navigateur (ou l'héberger tel quel, ex. GitHub Pages).
 
