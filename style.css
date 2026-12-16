@@ -350,3 +350,11 @@ details[open] > summary .chev { transform: rotate(180deg); }
 details.step > *:not(summary) { margin-left: 22px; margin-right: 22px; }
 details.step > p:first-of-type { margin-top: 18px; }
 .hint { color: var(--text-soft); font-size: 14px; text-align: center; margin: -6px 0 18px; }
+
+/* Repliage plus fluide + flèche plus grosse */
+.chev { font-size: 24px; line-height: 1; transition: transform .3s ease; }
+@keyframes stepIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+details.step[open] > *:not(summary) { animation: stepIn .3s ease; }
