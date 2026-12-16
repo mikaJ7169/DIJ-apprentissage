@@ -297,3 +297,17 @@ table.gabarits.legend td { font-size: 15px; }
 .download-card { margin-top: 20px; padding: 22px 20px; }
 .table-wrap { margin-top: 14px; }
 .step-head { margin-bottom: 14px; }
+
+/* Carte de téléchargement : style moderne, aérée */
+.dl-wrap { margin: 28px 4px; }
+.download-card {
+  background: var(--white);
+  color: var(--poste-color);
+  border: 2px solid var(--poste-color);
+  border-radius: 16px;
+  padding: 24px 20px;
+  box-shadow: var(--shadow);
+}
+.download-card .dl-icon { font-size: 32px; }
+.download-card .dl-title { font-size: 18px; }
+.download-card .dl-sub { color: var(--text-soft); opacity: 1; margin-top: 8px; line-height: 1.5; }
