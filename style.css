@@ -228,3 +228,37 @@ footer {
   .grid { grid-template-columns: 1fr; }
   .section { padding: 16px; }
 }
+
+.warning {
+  background: #fdecea;
+  border: 2px solid #c0392b;
+  border-left: 6px solid #c0392b;
+  color: #7b241c;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 600;
+  margin: 12px 0;
+}
+
+.section h3 { font-size: 16px; color: var(--blue-dark); margin: 16px 0 8px; }
+
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 10px; border-radius: 8px; box-shadow: var(--shadow); }
+
+table.gabarits { width: 100%; border-collapse: collapse; background: var(--white); font-size: 14px; min-width: 640px; }
+
+table.gabarits th {
+  background: var(--poste-color);
+  color: var(--white);
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+table.gabarits td { padding: 9px 12px; border-bottom: 1px solid var(--gray-border); vertical-align: top; line-height: 1.4; }
+
+table.gabarits tr:nth-child(even) td { background: var(--gray-bg); }
+
+table.gabarits td.ref { font-weight: 700; white-space: nowrap; color: var(--blue-dark); }
