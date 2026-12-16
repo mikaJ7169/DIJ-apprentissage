@@ -409,3 +409,18 @@ h3.sub {
   padding-bottom: 6px;
   border-bottom: 2px solid var(--poste-color);
 }
+
+/* Bouton retour en haut de page */
+.back-top {
+  display: inline-block;
+  background: var(--blue);
+  color: var(--white);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+}
+.back-top:active { background: var(--blue-dark); transform: scale(.98); }
