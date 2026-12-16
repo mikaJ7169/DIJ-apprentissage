@@ -400,3 +400,12 @@ details.step > img { max-width: calc(100% - 44px); }
   box-shadow: var(--shadow);
 }
 .link-btn:active { transform: scale(.98); background: #0f7a64; }
+
+/* Sous-étapes numérotées */
+h3.sub {
+  font-size: 16px;
+  color: var(--poste-color);
+  margin: 22px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--poste-color);
+}
