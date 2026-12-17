@@ -252,7 +252,7 @@ efore, .poste-link:active::before { width: 8px; }
   flex: 0 0 auto;
   width: 28px;
 }
-.poste-info { flex: 1; min-width: 0; }
+.poste-info { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .poste-name {
   font-family: var(--font-display);
   font-size: var(--text-xl);
@@ -578,7 +578,7 @@ urface);
   align-items: center;
   justify-content: center;
 }
-.dl-info { flex: 1; }
+.dl-info { flex: 1; display: flex; flex-direction: column; }
 .dl-title { font-weight: 700; font-size: var(--text-base); color: var(--poste-color-dark, var(--dij-blue-dark)); }
 .dl-sub { font-size: var(--text-sm); color: var(--text-soft); margin-top: 2px; }
 
