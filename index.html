@@ -4,41 +4,96 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0057A4">
+<meta name="description" content="Guides des postes de travail chez Dijeau Adaptations — consultez la procédure de votre poste depuis votre téléphone.">
 <title>DIJ-aprentissage — Guides postes de travail</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="assets/logo-dijeau.png">
 </head>
 <body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+
 <header class="topbar">
   <img src="assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
   <div class="brand">DIJ-aprentissage<span>Guides postes de travail</span></div>
 </header>
-<main>
+
+<main id="contenu">
   <section class="hero">
-    <img src="assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
-    <h1>Bienvenue sur DIJ-aprentissage !</h1>
-    <p>Vous arrivez en intérim chez Dijeau Adaptations ?<br>
-    Scannez le QR code affiché sur votre poste de travail, ou choisissez votre poste ci-dessous pour découvrir les bonnes pratiques à suivre.</p>
+    <p class="hero-kicker">Dijeau Adaptations — Accueil intérimaires</p>
+    <h1>Quel est votre poste aujourd'hui&nbsp;?</h1>
+    <p>Scannez le QR code affiché sur votre poste de travail, ou choisissez votre poste dans la liste ci-dessous pour accéder à la procédure étape par étape.</p>
   </section>
 
-  <div class="grid">
-    <a class="card" style="--poste-color:#E67E22" href="postes/garnitures.html">
-      <div class="card-head">Garnitures</div>
-      <div class="card-body">Bonnes pratiques du poste de garniture.</div>
-    </a>
-    <a class="card" style="--poste-color:#C0392B" href="postes/decoupe-plasma.html">
-      <div class="card-head">Découpe plasma</div>
-      <div class="card-body">Bonnes pratiques du poste de découpe plasma.</div>
-    </a>
-    <a class="card" style="--poste-color:#16A085" href="postes/decoupe-cisaille.html">
-      <div class="card-head">Découpe cisaille</div>
-      <div class="card-body">Bonnes pratiques du poste de découpe cisaille.</div>
-    </a>
-    <a class="card" style="--poste-color:#8E44AD" href="postes/plieuse-colonne.html">
-      <div class="card-head">Plieuse colonne</div>
-      <div class="card-body">Bonnes pratiques du poste de plieuse colonne.</div>
-    </a>
-  </div>
+  <ol class="poste-list">
+    <li>
+      <a class="poste-link" style="--pc:#E67E22" href="postes/garnitures.html">
+        <span class="poste-num">01</span>
+        <span class="poste-info">
+          <span class="poste-name">Garnitures</span>
+          <span class="poste-desc">Choix du gabarit, découpe isorel/bois, collage et installation dans le véhicule.</span>
+        </span>
+        <span class="poste-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="poste-link" style="--pc:#C0392B" href="postes/decoupe-plasma.html">
+        <span class="poste-num">02</span>
+        <span class="poste-info">
+          <span class="poste-name">Découpe plasma</span>
+          <span class="poste-desc">Mise en route, réglages et découpe des tôles au plasma en sécurité.</span>
+        </span>
+        <span class="poste-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="poste-link" style="--pc:#16A085" href="postes/decoupe-cisaille.html">
+        <span class="poste-num">03</span>
+        <span class="poste-info">
+          <span class="poste-name">Découpe cisaille</span>
+          <span class="poste-desc">Mise en place de la pièce, EPI, mise en route, découpe et arrêt de la cisaille.</span>
+        </span>
+        <span class="poste-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="poste-link" style="--pc:#8E44AD" href="postes/plieuse-colonne.html">
+        <span class="poste-num">04</span>
+        <span class="poste-info">
+          <span class="poste-name">Plieuse colonne</span>
+          <span class="poste-desc">Consignes de sécurité, réglages et pliage des tôles sur la plieuse colonne.</span>
+        </span>
+        <span class="poste-arrow" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>
+    </li>
+  </ol>
 </main>
-<footer>DIJ-aprentissage — Site interne destiné aux intérimaires</footer>
+
+<footer class="site-footer">
+  DIJ-aprentissage — Site interne destiné aux intérimaires · Dijeau Adaptations
+</footer>
+
+<script>
+// Header : ombre au scroll
+(function () {
+  var header = document.querySelector('.topbar');
+  var onScroll = function () {
+    if (window.scrollY > 8) header.classList.add('scrolled');
+    else header.classList.remove('scrolled');
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+</script>
 </body>
 </html>
