@@ -3,39 +3,95 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#0057A4">
-<title>Plieuse colonne — Guides postes de travail | DIJ-aprentissage</title>
+<meta name="theme-color" content="#8E44AD">
+<meta name="description" content="Guide du poste Plieuse colonne chez Dijeau Adaptations — procédure en cours de rédaction.">
+<title>Plieuse colonne — Guide poste de travail | DIJ-aprentissage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
-<style>:root { --poste-color: #8E44AD; }</style>
+<style>:root { --poste-color: #8E44AD; --poste-color-dark: #7d3c9a; --poste-color-tint: #f5ebfa; }</style>
+<link rel="icon" type="image/png" href="../assets/logo-dijeau.png">
 </head>
 <body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<div class="reading-progress" aria-hidden="true"></div>
+
 <header class="topbar">
   <img src="../assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
   <div class="brand">DIJ-aprentissage<span>Guides postes de travail</span></div>
 </header>
-<main>
-  <a class="back-top" href="../index.html">← Choisir un autre poste</a>
+
+<main id="contenu">
+  <a class="back-top" href="../index.html">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+    Choisir un autre poste
+  </a>
 
   <section class="banner">
-    <span class="tag">Poste de travail</span>
+    <span class="tag">Poste 04</span>
     <h1>Plieuse colonne</h1>
   </section>
 
-  <section class="section">
-    <h2>Consignes de sécurité</h2>
-    <div class="placeholder">Contenu du guide à compléter.</div>
-  </section>
+  <details class="step" open>
+    <summary>
+      <span class="step-num">1</span>
+      <span class="step-title">Consignes de sécurité</span>
+      <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg
+>
+    </summary>
+    <div class="step-body">
+      <div class="placeholder">Ce guide est en cours de rédaction par le responsable de poste. Revenez bientôt, ou contactez votre référent.</div>
+    </div>
+  </details>
 
-  <section class="section">
-    <h2>Bonnes pratiques</h2>
-    <div class="placeholder">Contenu du guide à compléter.</div>
-  </section>
+  <details class="step">
+    <summary>
+      <span class="step-num">2</span>
+      <span class="step-title">Bonnes pratiques</span>
+      <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </summary>
+    <div class="step-body">
+      <div class="placeholder">Ce guide est en cours de rédaction par le responsable de poste. Revenez bientôt, ou contactez votre référent.</div>
+    </div>
+  </details>
 
-  <section class="section">
-    <h2>Vérifications avant de commencer</h2>
-    <div class="placeholder">Contenu du guide à compléter.</div>
-  </section>
+  <details class="step">
+    <summary>
+      <span class="step-num">3</span>
+      <span class="step-title">Vérifications avant de commencer</span>
+      <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </summary>
+    <div class="step-body">
+      <div class="placeholder">Ce guide est en cours de rédaction par le responsable de poste. Revenez bientôt, ou contactez votre référent.</div>
+    </div>
+  </details>
+
+  <a class="back-top" href="../index.html" style="margin-top:var(--space-6)">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+    Choisir un autre poste
+  </a>
 </main>
-<footer>DIJ-aprentissage — Site interne destiné aux intérimaires</footer>
+
+<footer class="site-footer">
+  DIJ-aprentissage — Site interne destiné aux intérimaires · Dijeau Adaptations
+</footer>
+
+<script>
+(function () {
+  var header = document.querySelector('.topbar');
+  var bar = document.querySelector('.reading-progress');
+  var onScroll = function () {
+    if (window.scrollY > 8) header.classList.add('scrolled'
+);
+    else header.classList.remove('scrolled');
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    if (bar && max > 0) bar.style.width = (window.scrollY / max * 100) + '%';
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+</script>
 </body>
 </html>
