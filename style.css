@@ -180,7 +180,7 @@ main {
   width: 100%;
   max-width: var(--max-w);
   margin: 0 auto;
-  padding: var(--space-5) var(--space-4) var(--space-12);
+  padding: var(--space-5) var(--space-6) var(--space-12);
 }
 
 /* ---------- Page d'accueil : hero ---------- */
@@ -350,7 +350,7 @@ ize: var(--text-sm);
   display: flex;
   align-items: center;
   gap: var(--space-4);
-  padding: var(--space-5);
+  padding: var(--space-5) var(--space-6);
   min-height: 72px;
   user-select: none;
   -webkit-tap-highlight-color: transparent;
@@ -393,14 +393,13 @@ ize: var(--text-sm);
 .step[open] .step-chev { transform: rotate(180deg); }
 
 .step-body {
-  padding: 0 var(--space-5) var(--space-6);
+  padding: 0 var(--space-6) var(--space-6);
   margin-left: calc(40px + var(--space-4));
   border-left: 3px solid var(--poste-color);
 }
 @media (max-width: 480px) {
-  .step-body { margin-left: 0; border-left: none; padding: 0 var(--space-4) v
-ar(--space-5); }
-  .step summary { padding: var(--space-4); gap: var(--space-3); }
+  .step-body { margin-left: 0; border-left: none; padding: 0 var(--space-5) var(--space-5); }
+  .step summary { padding: var(--space-4) var(--space-5); gap: var(--space-3); }
   .step-num { width: 34px; height: 34px; font-size: var(--text-base); }
 }
 
@@ -666,7 +665,7 @@ table.data td.ref {
 /* ---------- Responsive ---------- */
 @media (min-width: 768px) {
   :root { --max-w: 860px; }
-  main { padding: var(--space-8) var(--space-6) var(--space-16); }
+  main { padding: var(--space-8) var(--space-8) var(--space-16); }
   .hero h1 { font-size: 2.75rem; }
   .banner h1 { font-size: var(--text-3xl); }
   .poste-name { font-size: var(--text-2xl); }
