@@ -71,6 +71,71 @@
     </div>
   </details>
 
+  <!-- Étape 3 -->
+  <details class="step" open>
+    <summary>
+      <span class="step-num">3</span>
+      <span class="step-title">Équipements de sécurité</span>
+      <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </summary>
+    <div class="step-body">
+      <div class="ppe-badge">
+        <span class="ppe-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+        </span>
+        <div class="ppe-text">
+          <strong>Équipements de protection obligatoires</strong>
+          <ul>
+            <li>Gants (pour déplacer les tôles)</li>
+            <li>Chaussures de sécurité</li>
+            <li>Lunettes de protection contre les fortes lumières (pour regarder le plasma, positionné derrière le pupitre)</li>
+            <li>Gants de protection thermiques (pour récupérer les tôles une fois découpées)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </details>
+
+  <!-- Étape 4 -->
+  <details class="step" open>
+    <summary>
+      <span class="step-num">4</span>
+      <span class="step-title">Créer un fichier de découpe</span>
+      <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </summary>
+    <div class="step-body">
+      <p>La machine ne peut pas utiliser le fichier .DXF directement&nbsp;: il faut le <strong>convertir en .TAP</strong>.</p>
+      <p>Pour cela, démarrez d'abord les 3 logiciels suivants (les lancer tous les 3 avant toute opération limite les bugs par la suite)&nbsp;:</p>
+      <ol>
+        <li>SwiftCNC</li>
+        <li>ProNest - Shortcut</li>
+        <li>ProCam - Shortcut</li>
+      </ol>
+
+      <h3 class="sub">4.1 — ProCam&nbsp;: charger le .DXF et régler la matière</h3>
+      <p>Ouvrez <strong>ProCam</strong>.</p>
+      <figure>
+        <img src="../assets/plasma-procam.jpg" alt="Écran de ProCam&nbsp;: arborescence des fichiers à gauche et contour de la pièce à droite" loading="lazy">
+        <figcaption>ProCam&nbsp;: arborescence à gauche, contour de la pièce à droite.</figcaption>
+      </figure>
+      <p>Choisissez le <strong>répertoire source</strong> en haut à gauche de l'écran et sélectionnez l'emplacement du fichier .DXF à découper. Double-cliquez ensuite sur le fichier dans la liste à gauche&nbsp;: le contour de votre pièce s'affiche.</p>
+      <p>Définissez ensuite le <strong>matériau</strong> et l'<strong>épaisseur de la tôle</strong>&nbsp;: cliquez sur le bouton en haut à droite <strong>«&nbsp;choix de la matière&nbsp;»</strong>, choisissez la matière de votre tôle, restez avec un ampérage de <strong>45A</strong> et choisissez l'épaisseur la plus proche de votre tôle.</p>
+      <p>Exportez ensuite vers ProNest avec le bouton en haut au milieu <strong>«&nbsp;charger dans placement&nbsp;»</strong>.</p>
+
+      <h3 class="sub">4.2 — ProNest&nbsp;: placement et export .TAP</h3>
+      <p>ProNest s'ouvre avec votre contour affiché en haut.</p>
+      <figure>
+        <img src="../assets/plasma-pronest.jpg" alt="Écran de ProNest&nbsp;: contour de la pièce en haut de la page" loading="lazy">
+        <figcaption>ProNest&nbsp;: le contour de la pièce apparaît en haut de la page.</figcaption>
+      </figure>
+      <p>S'il y a un autre contour que le vôtre, supprimez-le (clic droit, ou clic gauche puis touche <strong>Suppr</strong> du clavier).</p>
+      <p>Réglez la <strong>dimension de la tôle</strong>&nbsp;: cliquez sur le bouton <strong>«&nbsp;cadre&nbsp;»</strong> en haut à gauche, mesurez manuellement la tôle et choisissez la bonne dimension si elle existe déjà, sinon créez-en une nouvelle.</p>
+      <p>Cliquez ensuite sur le bouton <strong>«&nbsp;174&nbsp;»</strong> en haut à gauche et définissez le <strong>nombre de pièces</strong> à faire.</p>
+      <p>Lancez le <strong>placement automatique</strong> avec le bouton bleu en bas au milieu&nbsp;: la pièce se place automatiquement avec la bonne quantité.</p>
+      <p>Appuyez enfin sur <strong>sauver</strong> et enregistrez au format <strong>.TAP</strong>, au bon endroit, dans les fichiers découplables.</p>
+    </div>
+  </details>
+
   <a class="back-top" href="../index.html" style="margin-top:var(--space-6)">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
     Choisir un autre poste
