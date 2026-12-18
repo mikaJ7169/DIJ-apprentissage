@@ -1,4 +1,4 @@
-/* DIJ-apprentissage — comportements mobile-first
+/* DIJ-aprentissage — comportements mobile-first
    - header + barre de progression
    - accordéon exclusif (une seule étape ouverte)
    - sommaire des étapes (pastilles + bottom sheet)
@@ -71,7 +71,6 @@
       if (bbLabel) bbLabel.textContent = last ? 'Revenir à l’accueil' : 'Étape suivante';
       if (bbCount) bbCount.textContent = 'Étape ' + (current + 1) + ' / ' + steps.length;
     }
-    // nav prev/next dans chaque étape
     steps.forEach(function (d, k) {
       var nav = d.querySelector('.step-nav');
       if (!nav) return;
@@ -93,7 +92,6 @@
     });
   }
 
-  // Accordéon exclusif : ouvrir une étape ferme les autres
   steps.forEach(function (d, k) {
     d.addEventListener('toggle', function () {
       if (d.open) {
@@ -104,7 +102,6 @@
     });
   });
 
-  // Pastilles du sommaire
   chips.forEach(function (c, k) {
     c.addEventListener('click', function (e) {
       e.preventDefault();
@@ -112,7 +109,6 @@
     });
   });
 
-  // Bottom sheet
   if (sheet) {
     var openBtn = document.querySelector('.bottombar .bb-toc');
     var closeBtn = sheet.querySelector('.sheet-close');
@@ -132,7 +128,6 @@
     });
   }
 
-  // Bouton "suivant" de la bottom bar
   if (bbNext) bbNext.addEventListener('click', nextStep);
 
   /* ---------- Scrollspy ---------- */
