@@ -51,8 +51,8 @@
   }
 
   function sheetHome() {
-    var a = document.querySelector('.back-top');
-    return a ? a.getAttribute('href') : 'index.html';
+    var a = document.querySelector('.bottombar .bb-home');
+    return a ? a.getAttribute('href') : '../index.html';
   }
 
   function updateUI() {
@@ -71,26 +71,6 @@
       if (bbLabel) bbLabel.textContent = last ? 'Revenir à l’accueil' : 'Étape suivante';
       if (bbCount) bbCount.textContent = 'Étape ' + (current + 1) + ' / ' + steps.length;
     }
-    // nav prev/next dans chaque étape
-    steps.forEach(function (d, k) {
-      var nav = d.querySelector('.step-nav');
-      if (!nav) return;
-      var prev = nav.querySelector('.prev');
-      var next = nav.querySelector('.next');
-      if (prev) {
-        prev.style.visibility = k === 0 ? 'hidden' : 'visible';
-        prev.onclick = function (e) { e.preventDefault(); openStep(k - 1); };
-      }
-      if (next) {
-        var isLast = k === steps.length - 1;
-        next.textContent = isLast ? 'Revenir à l’accueil' : 'Étape suivante';
-        next.onclick = function (e) {
-          e.preventDefault();
-          if (isLast) window.location.href = sheetHome();
-          else openStep(k + 1);
-        };
-      }
-    });
   }
 
   // Accordéon exclusif : ouvrir une étape ferme les autres
