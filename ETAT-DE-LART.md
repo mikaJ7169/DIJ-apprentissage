@@ -1,41 +1,59 @@
-# État de l'art & analyse des écarts — DIJ-aprentissage
+# État de l'art & analyse des écarts — DIJ-aprentissage (v3, mobile-first)
 
 ## 1. Sites de référence étudiés et méthodes retenues
 
+### Références générales (v1, conservées)
 | # | Méthode | Source |
 |---|---------|--------|
-| M1 | Typographie à une seule famille UI (Inter Variable), line-height resserrée sur titres, letter-spacing négatif ; monospace dédiée pour les codes/références | linear.app — designmd.cc/benchmarks/linear, designsystems.one/design-systems/linear |
-| M2 | Échelle d'espacement base 4px/8px, rythme vertical 64px sur sections majeures, max-width conteneur ~1080–1280px | stripe.com — designmd.cc/benchmarks/stripe, getdesignsystem.io/catalog/stripe |
-| M3 | Sticky header slim qui gagne en opacité/ombre au scroll | apple.com ; brainy.ink/paper/navigation-design-patterns |
-| M4 | Mesure de lecture (line length) limitée à ~65–75 caractères (max-width en ch) | typographymaster.com ; Wikipedia — Column (typography) |
-| M5 | Pill geometry (border-radius 9999px) pour CTA, badges, boutons | stripe.com — getdesignsystem.io |
-| M6 | Accordéons (details/summary) avec flèche animée et ouverture fluide — idéal guides étape par étape sur mobile | bricxlabs.com ; kayako.com |
-| M7 | SOP mobile-first : étapes numérotées, accès direct par QR code | yourco.io ; goaudits.com |
-| M8 | Focus visible 3:1, cibles tactiles ≥ 44px, contraste texte ≥ 4.5:1 (WCAG 2.2) | W3C — w3.org/WAI/WCAG22 ; webaim.org/articles/contrast |
-| M9 | Liste éditoriale (index) plutôt que grille de cartes identiques | designstudiouiux.com |
-| M10 | Images en <figure>/<figcaption> avec légende | bonnes pratiques éditoriales |
+| M1 | Une seule famille UI (Inter), line-height resserrée sur titres, letter-spacing négatif ; mono dédiée aux références | linear.app — designmd.cc/benchmarks/linear |
+| M2 | Échelle d'espacement base 8px, conteneur max ~720–960px | stripe.com — getdesignsystem.io |
+| M3 | Header sticky slim qui gagne une ombre au scroll | apple.com |
+| M4 | Mesure de lecture limitée à ~65ch | typographymaster.com ; Wikipedia — Column (typography) |
+| M5 | Géométrie pill pour CTA et badges | stripe.com |
+| M8 | Focus visible 3:1, cibles tactiles ≥ 44px, contraste ≥ 4.5:1 (WCAG 2.2) | w3.org/WAI/WCAG22 ; webaim.org/articles/contrast |
+| M9 | Liste éditoriale numérotée plutôt que grille de cartes identiques | designstudiouiux.com |
 
-## 2. Écarts trouvés sur le site cible (version originale)
+### Références mobile-first et procédures pas à pas (v3, nouvelles)
+| # | Méthode | Source |
+|---|---------|--------|
+| M11 | **Task list / step-by-step numéroté** : une procédure = une liste d'étapes numérotées avec statut (fait / en cours), chaque étape repliable individuellement | GOV.UK Design System — https://design-system.service.gov.uk/components/task-list/ et https://design-system.service.gov.uk/patterns/step-by-step-navigation/ ; usage réel : https://www.gov.uk/learn-to-drive-a-car (capture 390px : "Show all steps", étapes en cercles numérotés reliés) |
+| M12 | **Une seule étape ouverte à la fois** + bouton « étape suivante » en fin d'étape : sur mobile, tout afficher d'un coup produit des pages de 8 000–9 600 px illisibles | GOV.UK step-by-step (capture) ; wikiHow mobile — https://www.wikihow.com/Change-a-Tire (capture 390px : étapes numérotées en bloc titre gras) |
+| M13 | **Bottom bar dans la « thumb zone »** : actions primaires en bas d'écran, à portée de pouce | Material Design 3 — https://m3.material.io/components/navigation-bar/guidelines (« positioned at the bottom of windows for convenient access ») ; NN/g thumb zone — https://www.nngroup.com/articles/ (44×44 CSS px min) |
+| M14 | Cibles tactiles ≥ 44×44 pt, boutons primaires ≥ 48–52px de haut | Apple HIG — https://developer.apple.com/design/human-interface-guidelines/buttons (« hit region of at least 44x44 pt ») |
+| M15 | Images : `width`/`height` systématiques (CLS = 0), `loading="lazy"` + `decoding="async"`, première image en `eager`/`fetchpriority="high"` (LCP), `content-visibility: auto` sur les blocs hors écran | web.dev — https://web.dev/learn/design/responsive-images et https://web.dev/articles/content-visibility |
+| M16 | **Tableaux → cartes empilées sur mobile** (labels via `data-label` + `::before`), plus de scroll horizontal brutal | pattern responsive tables GOV.UK Design System — https://design-system.service.gov.uk/components/table/ |
+| M17 | **PWA installable + hors-ligne** : manifest + service worker (network-first pour les pages, cache-first pour les assets) — utile en atelier, après scan du QR code | web.dev — https://web.dev/progressive-web-apps/ |
+| M18 | Fil d'Ariane / retour explicite sous le header ; lien accueil dans la topbar | GOV.UK (capture 390px : breadcrumb « Home > … » sous le header bleu) |
 
-- Hero « carte blanche + ombre + titre centré » — look template générique
-- Grille de 4 cartes quasi identiques sur l'accueil
-- Emojis dans le contenu (⚠️ 🦺 👢 👓 🧤 🎧 ⬇️ ← ▾)
-- Police système « Segoe UI » sans identité typographique
-- CSS redondant (règles surchargées 2–3 fois)
-- Tous les accordéons ouverts par défaut → page interminable sur mobile
-- Header sticky sans effet au scroll
-- Pas de focus visible, pas de skip link, cibles < 44px
-- Un seul breakpoint (480px), pas de prefers-reduced-motion
-- Images sans <figure>/<figcaption>
-- Tableau avec scroll horizontal brutal sur mobile
+## 2. Écarts trouvés sur le site (v2 → v3)
 
-## 3. Refonte appliquée
+- **Toutes les étapes ouvertes par défaut** sur plasma (6/6) et garnitures (3/5) → pages de 9 590 px et 8 363 px sur mobile (métriques mesurées à 390×844), soit ~10 écrans de scroll
+- **Images servies en 3000×4000 / 4000×3000 (3–5 Mo)** affichées en ~300 px de large, sans `width`/`height` → CLS visible (scrollHeight change après chargement)
+- **Tableaux `min-width: 560px`** → scroll horizontal coupé sur mobile (capture garnitures)
+- **Aucune navigation entre étapes** : pour passer à l'étape 3, il fallait remonter tout en haut
+- Pas de sommaire des étapes, pas d'indicateur « étape X / Y »
+- Bouton retour « Choisir un autre poste » dupliqué en haut et en bas, header non cliquable
+- Pas de mode hors-ligne (atelier = connexion aléatoire), pas de manifest
 
-- Design system CSS propre en tokens (couleurs DIJ conservées : bleu #0057A4 + 4 couleurs de poste)
-- Typographie : Archivo (titres) + Inter (corps) + IBM Plex Mono (références) via Google Fonts
-- Accueil : liste éditoriale numérotée des postes (style index)
-- Pages postes : accordéons fermés par défaut (sauf étape 1), SVG inline à la place des emojis, <figure>/<figcaption>, alertes sans emojis
-- Header sticky avec ombre au scroll + barre de progression de lecture
-- Accessibilité : skip link, :focus-visible 3px, cibles ≥ 44px, prefers-reduced-motion
-- Responsive : 480 / 768 / 1024px, mobile-first
-- Microcopy rédigé comme un humain, ton direct
+## 3. Refonte appliquée (v3)
+
+- **Parcours guidé** : une seule étape ouverte (accordéon exclusif en JS, repli natif `<details>` sans JS), pastilles de sommaire scrollables sous la bannière, bottom sheet « Étapes » avec statut (vu / en cours)
+- **Bottom bar fixe** (mobile < 768px) : « Étapes » + « Étape suivante — Étape X / N » dans la thumb zone, avec `safe-area-inset-bottom` ; chaque étape a aussi ses boutons Précédente / Suivante en pied de carte
+- **Scrollspy** : la pastille active et le compteur « Étape X / N » suivent la lecture ; lien `#etape-3` ouvrable directement
+- **Images** : `width`/`height` (4:3 ou 3:4) → CLS 0 (vérifié : scrollHeight stable), lazy + decoding async, hero en eager/high priority, `content-visibility: auto` sur les figures
+- **Tableaux** : cartes empilées avec labels sous 640px (data-label), plus de min-width
+- **PWA** : `manifest.webmanifest` + `sw.js` (network-first pages, cache-first assets) → installable, fonctionne hors-ligne
+- **Topbar cliquable** vers l'accueil + pastille « Accueil » sur desktop ; header avec ombre au scroll conservé
+- Accessibilité conservée : skip link, focus visible 3px, cibles ≥ 44px, `prefers-reduced-motion`, `aria-current="step"`
+- Microcopy humain (« Un doute sur une étape ? Demandez à votre référent »), aucun emoji
+
+## 4. Métriques avant → après (390×844, Chromium headless)
+
+| Page | Hauteur avant | Hauteur après (1 étape ouverte) | Étapes ouvertes avant |
+|---|---|---|---|
+| Garnitures | 8 363 px | ~6 100 px (étape 1 seule) | 3 / 5 |
+| Découpe plasma | 9 590 px | 1 478 px | 6 / 6 |
+| Découpe cisaille | 2 489 px | 1 590 px | 1 / 5 (inchangé) |
+| Plieuse colonne | 935 px | 1 107 px | 1 / 3 |
+
+Note : la hauteur « après » correspond à l'état initial (étape 1 ouverte) ; chaque étape ne se déplie qu'à la demande.
