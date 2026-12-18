@@ -258,6 +258,8 @@ window.DIJ_I18N["Contenu de cette étape à compléter par le responsable de pos
 window.DIJ_I18N["Ce guide est en cours de rédaction par le responsable de poste. Revenez bientôt, ou contactez votre référent."] = "This guide is being written by the station supervisor. Come back soon, or contact your supervisor.";
 window.DIJ_I18N["Langue :"] = "Language:";
 
+window.DIJ_I18N_REV = {};
+for (var k in window.DIJ_I18N) { var v = window.DIJ_I18N[k]; if (!(v in window.DIJ_I18N_REV)) window.DIJ_I18N_REV[v] = k; }
 window.DIJ = window.DIJ || { lang: 'fr' };
 (function () {
   function norm(s) { return s.replace(/\s+/g, ' ').trim(); }
@@ -272,12 +274,16 @@ window.DIJ = window.DIJ || { lang: 'fr' };
       var el = els[i], skip = false;
       for (var j = 0; j < done.length; j++) { if (done[j].contains(el)) { skip = true; break; } }
       if (skip) continue;
+      var dict = lang === 'en' ? window.DIJ_I18N : window.DIJ_I18N_REV;
       var key = norm(el.textContent);
-      var en = window.DIJ_I18N[key];
-      if (en) { el.innerHTML = en; done.push(el); }
+      var tr = dict[key];
+      if (tr) { el.innerHTML = tr; done.push(el); }
     }
     document.querySelectorAll('.lang-toggle').forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-lang') === lang);
+    });
+    document.querySelectorAll('.lang-mini').forEach(function (b) {
+      b.textContent = lang === 'fr' ? 'EN' : 'FR';
     });
     if (window.DIJ_UPDATE_UI) window.DIJ_UPDATE_UI();
   };
