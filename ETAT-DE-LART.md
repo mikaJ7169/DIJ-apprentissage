@@ -57,3 +57,14 @@
 | Plieuse colonne | 935 px | 1 107 px | 1 / 3 |
 
 Note : la hauteur « après » correspond à l'état initial (étape 1 ouverte) ; chaque étape ne se déplie qu'à la demande.
+
+## 5. Itération v4 — dédoublonnage de la navigation (demande utilisateur)
+
+**Problème** : les boutons « Précédente / Suivante » apparaissaient à la fois dans la bottom bar fixe et en bas de chaque étape ouverte, et le bouton « Choisir un autre poste » restait en bas de page après toutes les étapes.
+
+**Changements** :
+- Suppression des `.step-nav` (Précédente/Suivante) dans chaque étape : seule la **bottom bar fixe** navigue entre étapes (testé : 0 `.step-nav` dans le DOM, 0 erreur JS)
+- Suppression du `.back-top` « Choisir un autre poste » (haut et bas de page)
+- **3e bouton « Autre poste »** dans la bottom bar (lien direct vers l'accueil, icône maison), entre « Étapes » et « Étape suivante — Étape X / N »
+- Bottom bar testée à 390 / 360 / 320 px : aucun débordement (icônes masquées sous 420px, tailles de police ajustées), boutons 64px de haut, `safe-area-inset-bottom` conservé
+- Sur la dernière étape, « Étape suivante » devient « Revenir à l'accueil » et renvoie vers l'accueil (vérifié avec `#etape-6`)
