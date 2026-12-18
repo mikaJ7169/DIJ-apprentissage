@@ -9,43 +9,56 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="manifest" href="../manifest.webmanifest">
 <link rel="stylesheet" href="../style.css">
 <style>:root { --poste-color: #8E44AD; --poste-color-dark: #7d3c9a; --poste-color-tint: #f5ebfa; }</style>
 <link rel="icon" type="image/png" href="../assets/logo-dijeau.png">
 </head>
-<body>
+<body class="has-bottombar">
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 <div class="reading-progress" aria-hidden="true"></div>
 
 <header class="topbar">
-  <img src="../assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
-  <div class="brand">DIJ-aprentissage<span>Guides des postes de travail</span></div>
+  <a class="brand-link" href="../index.html" aria-label="Retour à l’accueil DIJ-aprentissage">
+    <img src="../assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
+    <span class="brand">DIJ-aprentissage<span>Guides des postes de travail</span></span>
+  </a>
+  <span class="home-hint">Accueil</span>
 </header>
 
 <main id="contenu">
-  <a class="back-top" href="../index.html">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
-    Choisir un autre poste
-  </a>
-
   <section class="banner">
     <span class="tag">Poste 04</span>
     <h1>Plieuse colonne</h1>
   </section>
 
-  <details class="step" open>
+  
+  <nav class="steps-toc" aria-label="Sommaire des étapes">
+    <p class="toc-label">Sommaire — 3 étapes</p>
+    <ol class="toc-chips">
+      <li><a class="toc-chip" href="#etape-1"><span class="n">1</span><span class="t">Consignes de sécurité</span></a></li>
+      <li><a class="toc-chip" href="#etape-2"><span class="n">2</span><span class="t">Bonnes pratiques</span></a></li>
+      <li><a class="toc-chip" href="#etape-3"><span class="n">3</span><span class="t">Vérifications avant de commencer</span></a></li>
+    </ol>
+  </nav>
+<details class="step" id="etape-1" open>
     <summary>
       <span class="step-num">1</span>
       <span class="step-title">Consignes de sécurité</span>
-      <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg
+      <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
 >
     </summary>
     <div class="step-body">
       <div class="placeholder">Ce guide est en cours de rédaction par le responsable de poste. Revenez bientôt, ou contactez votre référent.</div>
+    
+      <nav class="step-nav" aria-label="Navigation entre les étapes">
+        <a class="btn btn-secondary prev" href="#etape-1"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Précédente</a>
+        <a class="btn next" href="#etape-2">Suivante <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </nav>
     </div>
   </details>
 
-  <details class="step">
+  <details class="step" id="etape-2">
     <summary>
       <span class="step-num">2</span>
       <span class="step-title">Bonnes pratiques</span>
@@ -53,10 +66,15 @@
     </summary>
     <div class="step-body">
       <div class="placeholder">Ce guide est en cours de rédaction par le responsable de poste. Revenez bientôt, ou contactez votre référent.</div>
+    
+      <nav class="step-nav" aria-label="Navigation entre les étapes">
+        <a class="btn btn-secondary prev" href="#etape-1"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Précédente</a>
+        <a class="btn next" href="#etape-3">Suivante <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </nav>
     </div>
   </details>
 
-  <details class="step">
+  <details class="step" id="etape-3">
     <summary>
       <span class="step-num">3</span>
       <span class="step-title">Vérifications avant de commencer</span>
@@ -64,6 +82,11 @@
     </summary>
     <div class="step-body">
       <div class="placeholder">Ce guide est en cours de rédaction par le responsable de poste. Revenez bientôt, ou contactez votre référent.</div>
+    
+      <nav class="step-nav" aria-label="Navigation entre les étapes">
+        <a class="btn btn-secondary prev" href="#etape-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Précédente</a>
+        <a class="btn next" href="#etape-3">Suivante <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </nav>
     </div>
   </details>
 
@@ -77,21 +100,24 @@
   DIJ-aprentissage — Site interne destiné aux intérimaires · Dijeau Adaptations
 </footer>
 
-<script>
-(function () {
-  var header = document.querySelector('.topbar');
-  var bar = document.querySelector('.reading-progress');
-  var onScroll = function () {
-    if (window.scrollY > 8) header.classList.add('scrolled'
-);
-    else header.classList.remove('scrolled');
-    var h = document.documentElement;
-    var max = h.scrollHeight - h.clientHeight;
-    if (bar && max > 0) bar.style.width = (window.scrollY / max * 100) + '%';
-  };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-})();
-</script>
+
+<div class="bottombar" role="navigation" aria-label="Navigation du guide">
+  <button class="bb-btn bb-toc" type="button" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg> Étapes</button>
+  <button class="bb-btn primary bb-next" type="button"><span><span class="bb-next-label">Étape suivante</span> <span class="bb-step">Étape 1 / 3</span></span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div>
+
+<dialog class="sheet" id="toc-sheet" aria-labelledby="toc-title">
+  <div class="sheet-head">
+    <h2 id="toc-title">Étapes du poste</h2>
+    <button class="sheet-close" type="button" aria-label="Fermer le sommaire">✕</button>
+  </div>
+  <ol>
+        <li><a data-step="0" href="#etape-1"><span class="n">1</span><span>Consignes de sécurité</span><span class="state"></span></a></li>
+        <li><a data-step="1" href="#etape-2"><span class="n">2</span><span>Bonnes pratiques</span><span class="state"></span></a></li>
+        <li><a data-step="2" href="#etape-3"><span class="n">3</span><span>Vérifications avant de commencer</span><span class="state"></span></a></li>
+  </ol>
+</dialog>
+
+<script src="../app.js"></script>
 </body>
 </html>
