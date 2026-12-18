@@ -1,4 +1,4 @@
-# État de l'art & analyse des écarts — DIJ-aprentissage (v3, mobile-first)
+# État de l'art & analyse des écarts — DIJ-apprentissage (v3, mobile-first)
 
 ## 1. Sites de référence étudiés et méthodes retenues
 

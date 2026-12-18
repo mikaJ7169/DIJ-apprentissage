@@ -1,4 +1,4 @@
-# DIJ-aprentissage — Guides postes de travail (Dijeau Adaptations)
+# DIJ-apprentissage — Guides postes de travail (Dijeau Adaptations)
 
 Site statique interne destiné aux intérimaires, pensé **mobile-first** : on y accède en scannant le QR code affiché sur le poste de travail. Aucune installation requise : ouvrir `index.html` dans un navigateur, ou héberger tel quel (ex. GitHub Pages).
 
