@@ -1,4 +1,4 @@
-/* DIJ-aprentissage — comportements mobile-first
+/* DIJ-apprentissage — comportements mobile-first
    - header + barre de progression
    - accordéon exclusif (une seule étape ouverte)
    - sommaire des étapes (pastilles en haut de page)
