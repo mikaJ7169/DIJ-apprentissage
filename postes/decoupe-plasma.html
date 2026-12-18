@@ -9,37 +9,48 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="manifest" href="../manifest.webmanifest">
 <link rel="stylesheet" href="../style.css">
 <style>:root { --poste-color: #C0392B; --poste-color-dark: #a93226; --poste-color-tint: #fdeeec; }</style>
 <link rel="icon" type="image/png" href="../assets/logo-dijeau.png">
 </head>
-<body>
+<body class="has-bottombar">
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 <div class="reading-progress" aria-hidden="true"></div>
 
 <header class="topbar">
-  <img src="../assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
-  <div class="brand">DIJ-aprentissage<span>Guides des postes de travail</span></div>
+  <a class="brand-link" href="../index.html" aria-label="Retour à l’accueil DIJ-aprentissage">
+    <img src="../assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
+    <span class="brand">DIJ-aprentissage<span>Guides des postes de travail</span></span>
+  </a>
+  <span class="home-hint">Accueil</span>
 </header>
 
 <main id="contenu">
-  <a class="back-top" href="../index.html">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
-    Choisir un autre poste
-  </a>
-
   <section class="banner">
     <span class="tag">Poste 02</span>
     <h1>Découpe plasma</h1>
   </section>
 
   <figure>
-    <img src="../assets/plasma-vue-ensemble.jpg" alt="Vue d'ensemble de la machine de découpe plasma Swift-Cut" loading="lazy">
+    <img src="../assets/plasma-vue-ensemble.jpg" width="4" height="3" alt="Vue d'ensemble de la machine de découpe plasma Swift-Cut" loading="eager" fetchpriority="high" decoding="async">
     <figcaption>Vue d'ensemble de la machine de découpe plasma.</figcaption>
   </figure>
 
   <!-- Étape 1 -->
-  <details class="step" open>
+  
+  <nav class="steps-toc" aria-label="Sommaire des étapes">
+    <p class="toc-label">Sommaire — 6 étapes</p>
+    <ol class="toc-chips">
+      <li><a class="toc-chip" href="#etape-1"><span class="n">1</span><span class="t">Prérequis</span></a></li>
+      <li><a class="toc-chip" href="#etape-2"><span class="n">2</span><span class="t">Démarrage de la machine</span></a></li>
+      <li><a class="toc-chip" href="#etape-3"><span class="n">3</span><span class="t">Équipements de sécurité</span></a></li>
+      <li><a class="toc-chip" href="#etape-4"><span class="n">4</span><span class="t">Déplacer une tôle sur la machine</span></a></li>
+      <li><a class="toc-chip" href="#etape-5"><span class="n">5</span><span class="t">Créer un fichier de découpe</span></a></li>
+      <li><a class="toc-chip" href="#etape-6"><span class="n">6</span><span class="t">Charger le fichier .TAP et lancer la découpe</span></a></li>
+    </ol>
+  </nav>
+<details class="step" id="etape-1" open>
     <summary>
       <span class="step-num">1</span>
       <span class="step-title">Prérequis</span>
@@ -48,11 +59,16 @@
     <div class="step-body">
       <p>Il vous faut un fichier en <strong>.DXF</strong> au minimum pour pouvoir découper une pièce. Les fichiers .DXF sont <strong>à faire faire au bureau</strong>.</p>
       <p>Fournissez le fichier par l'intermédiaire de la <strong>clé USB</strong> branchée sur le <strong>côté gauche de l'ordinateur</strong> de la découpe plasma.</p>
+    
+      <nav class="step-nav" aria-label="Navigation entre les étapes">
+        <a class="btn btn-secondary prev" href="#etape-1"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Précédente</a>
+        <a class="btn next" href="#etape-2">Suivante <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </nav>
     </div>
   </details>
 
   <!-- Étape 2 -->
-  <details class="step" open>
+  <details class="step" id="etape-2">
     <summary>
       <span class="step-num">2</span>
       <span class="step-title">Démarrage de la machine</span>
@@ -62,22 +78,27 @@
       <h3 class="sub">2.1 — Mise sous tension</h3>
       <p>Pour démarrer l'ordinateur de la machine, vérifiez que la <strong>clé à l'arrière de la machine est bien tournée vers la droite</strong> pour mettre sous tension.</p>
       <figure>
-        <img src="../assets/plasma-cle-electrique.jpg" alt="Boîtier électrique à l'arrière de la machine&nbsp;: clé tournée vers la droite" loading="lazy">
+        <img src="../assets/plasma-cle-electrique.jpg" width="4" height="3" alt="Boîtier électrique à l'arrière de la machine&nbsp;: clé tournée vers la droite" loading="lazy" decoding="async">
         <figcaption>La clé à l'arrière de la machine, tournée vers la droite pour la mise sous tension.</figcaption>
       </figure>
 
       <h3 class="sub">2.2 — Allumage de l'ordinateur</h3>
       <p>Ensuite, appuyez sur le <strong>petit bouton noir situé en dessous de l'arrêt d'urgence</strong> sur le pupitre.</p>
       <figure>
-        <img src="../assets/plasma-pupitre-bouton.jpg" alt="Pupitre de la découpe plasma&nbsp;: écran et bouton d'arrêt d'urgence rouge" loading="lazy">
+        <img src="../assets/plasma-pupitre-bouton.jpg" width="4" height="3" alt="Pupitre de la découpe plasma&nbsp;: écran et bouton d'arrêt d'urgence rouge" loading="lazy" decoding="async">
         <figcaption>Le pupitre&nbsp;: le petit bouton noir se trouve sous l'arrêt d'urgence.</figcaption>
       </figure>
       <p>L'ordinateur s'allume.</p>
+    
+      <nav class="step-nav" aria-label="Navigation entre les étapes">
+        <a class="btn btn-secondary prev" href="#etape-1"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Précédente</a>
+        <a class="btn next" href="#etape-3">Suivante <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </nav>
     </div>
   </details>
 
   <!-- Étape 3 -->
-  <details class="step" open>
+  <details class="step" id="etape-3">
     <summary>
       <span class="step-num">3</span>
       <span class="step-title">Équipements de sécurité</span>
@@ -98,11 +119,16 @@
           </ul>
         </div>
       </div>
+    
+      <nav class="step-nav" aria-label="Navigation entre les étapes">
+        <a class="btn btn-secondary prev" href="#etape-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Précédente</a>
+        <a class="btn next" href="#etape-4">Suivante <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </nav>
     </div>
   </details>
 
   <!-- Étape 4 -->
-  <details class="step" open>
+  <details class="step" id="etape-4">
     <summary>
       <span class="step-num">4</span>
       <span class="step-title">Déplacer une tôle sur la machine</span>
@@ -111,7 +137,7 @@
     <div class="step-body">
       <p>Pour déplacer une tôle sur la machine, allez voir dans les <strong>rangements bleus à roulettes</strong> et choisissez la tôle que vous voulez.</p>
       <figure>
-        <img src="../assets/plasma-rangements.jpg" alt="Tôles stockées dans les rangements bleus à roulettes" loading="lazy">
+        <img src="../assets/plasma-rangements.jpg" width="4" height="3" alt="Tôles stockées dans les rangements bleus à roulettes" loading="lazy" decoding="async">
         <figcaption>Les tôles sont stockées dans les rangements bleus à roulettes.</figcaption>
       </figure>
       <div class="alert-warning">
@@ -120,19 +146,24 @@
       </div>
       <p>Vous pouvez aussi utiliser le <strong>petit chariot à roulettes</strong> pour vous aider.</p>
       <figure>
-        <img src="../assets/plasma-chariot.jpg" alt="Petit chariot à roulettes utilisé pour déplacer les tôles" loading="lazy">
+        <img src="../assets/plasma-chariot.jpg" width="4" height="3" alt="Petit chariot à roulettes utilisé pour déplacer les tôles" loading="lazy" decoding="async">
         <figcaption>Le petit chariot à roulettes facilite le transport des tôles.</figcaption>
       </figure>
       <p>Une fois la tôle placée sur la <strong>zone de découpe</strong>, vérifiez qu'elle touche les différentes <strong>butées en métal</strong> et qu'elle est bien droite.</p>
       <figure>
-        <img src="../assets/plasma-tole-butee.jpg" alt="Tôle en butée contre les butées métalliques sur la zone de découpe" loading="lazy">
+        <img src="../assets/plasma-tole-butee.jpg" width="4" height="3" alt="Tôle en butée contre les butées métalliques sur la zone de découpe" loading="lazy" decoding="async">
         <figcaption>La tôle doit toucher les butées métalliques et être bien droite.</figcaption>
       </figure>
+    
+      <nav class="step-nav" aria-label="Navigation entre les étapes">
+        <a class="btn btn-secondary prev" href="#etape-3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Précédente</a>
+        <a class="btn next" href="#etape-5">Suivante <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </nav>
     </div>
   </details>
 
   <!-- Étape 5 -->
-  <details class="step" open>
+  <details class="step" id="etape-5">
     <summary>
       <span class="step-num">5</span>
       <span class="step-title">Créer un fichier de découpe</span>
@@ -150,7 +181,7 @@
       <h3 class="sub">5.1 — ProCam&nbsp;: charger le .DXF et régler la matière</h3>
       <p>Ouvrez <strong>ProCam</strong>.</p>
       <figure>
-        <img src="../assets/plasma-procam.jpg" alt="Écran de ProCam&nbsp;: arborescence des fichiers à gauche et contour de la pièce à droite" loading="lazy">
+        <img src="../assets/plasma-procam.jpg" width="4" height="3" alt="Écran de ProCam&nbsp;: arborescence des fichiers à gauche et contour de la pièce à droite" loading="lazy" decoding="async">
         <figcaption>ProCam&nbsp;: arborescence à gauche, contour de la pièce à droite.</figcaption>
       </figure>
       <p>Choisissez le <strong>répertoire source</strong> en haut à gauche de l'écran et sélectionnez l'emplacement du fichier .DXF à découper. Double-cliquez ensuite sur le fichier dans la liste à gauche&nbsp;: le contour de votre pièce s'affiche.</p>
@@ -160,7 +191,7 @@
       <h3 class="sub">5.2 — ProNest&nbsp;: placement et export .TAP</h3>
       <p>ProNest s'ouvre avec votre contour affiché en haut.</p>
       <figure>
-        <img src="../assets/plasma-pronest.jpg" alt="Écran de ProNest&nbsp;: contour de la pièce en haut de la page" loading="lazy">
+        <img src="../assets/plasma-pronest.jpg" width="4" height="3" alt="Écran de ProNest&nbsp;: contour de la pièce en haut de la page" loading="lazy" decoding="async">
         <figcaption>ProNest&nbsp;: le contour de la pièce apparaît en haut de la page.</figcaption>
       </figure>
       <p>S'il y a un autre contour que le vôtre, supprimez-le (clic droit, ou clic gauche puis touche <strong>Suppr</strong> du clavier).</p>
@@ -169,11 +200,16 @@
       <p>Lancez le <strong>placement automatique</strong> avec le bouton bleu en bas au milieu&nbsp;: la pièce se place automatiquement avec la bonne quantité.</p>
       <p>Avant de sauvegarder, <strong>vérifiez le matériau et l'épaisseur</strong> dans ProNest et changez-les si nécessaire.</p>
       <p>Appuyez enfin sur <strong>sauver</strong> et enregistrez au format <strong>.TAP</strong>, au bon endroit, dans les fichiers découplables.</p>
+    
+      <nav class="step-nav" aria-label="Navigation entre les étapes">
+        <a class="btn btn-secondary prev" href="#etape-4"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Précédente</a>
+        <a class="btn next" href="#etape-6">Suivante <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </nav>
     </div>
   </details>
 
   <!-- Étape 6 -->
-  <details class="step" open>
+  <details class="step" id="etape-6">
     <summary>
       <span class="step-num">6</span>
       <span class="step-title">Charger le fichier .TAP et lancer la découpe</span>
@@ -183,13 +219,13 @@
       <h3 class="sub">6.1 — SwiftCNC&nbsp;: activer la machine et placer l'origine</h3>
       <p>Lancez le logiciel <strong>SwiftCNC</strong>. Au moment de lancer le logiciel, vérifiez que l'<strong>arrêt d'urgence est désarmé</strong>.</p>
       <figure>
-        <img src="../assets/plasma-swiftcnc.jpg" alt="Écran du logiciel SwiftCNC (Pro Series)&nbsp;: onglets G-Code, panneau Coordonnées, onglet Jog" loading="lazy">
+        <img src="../assets/plasma-swiftcnc.jpg" width="4" height="3" alt="Écran du logiciel SwiftCNC (Pro Series)&nbsp;: onglets G-Code, panneau Coordonnées, onglet Jog" loading="lazy" decoding="async">
         <figcaption>Le logiciel SwiftCNC&nbsp;: onglet Jog à gauche, coordonnées et zéros en haut.</figcaption>
       </figure>
       <p>Activez la machine avec le <strong>gros bouton en bas à droite</strong>, puis faites les références en <strong>X, Y et Z</strong> avec les boutons en haut au milieu&nbsp;: la machine calibre ses origines automatiquement.</p>
       <p>Définissez ensuite l'<strong>origine du programme</strong>&nbsp;: allez dans l'onglet <strong>JOG</strong> à gauche. Vous pouvez déplacer manuellement la buse avec les boutons ou les flèches directionnelles du clavier. Placez votre origine en vous aidant du <strong>laser sous la buse</strong>, à environ <strong>1 à 2 cm du bord droit</strong> et du <strong>bord côté pupitre</strong> — le but est de gagner un maximum de place pour les prochaines découpes.</p>
       <figure>
-        <img src="../assets/plasma-origine.jpg" alt="Point d'origine laser (point bleu) positionné sur la tôle" loading="lazy">
+        <img src="../assets/plasma-origine.jpg" width="3" height="4" alt="Point d'origine laser (point bleu) positionné sur la tôle" loading="lazy" decoding="async">
         <figcaption>Sur l'exemple, l'origine se placerait au niveau du point bleu.</figcaption>
       </figure>
       <p>Faites les <strong>zéros en X, Y et Z</strong> avec les boutons en haut au milieu&nbsp;: votre origine est placée.</p>
@@ -198,12 +234,12 @@
       <h3 class="sub">6.2 — Lancer la découpe</h3>
       <p>Démarrez l'<strong>aspiration</strong> avec le bouton <strong>vert</strong> sur le petit boîtier derrière la machine.</p>
       <figure>
-        <img src="../assets/plasma-boitier-aspiration.jpg" alt="Petit boîtier de commande avec bouton vert (aspiration) et bouton rouge" loading="lazy">
+        <img src="../assets/plasma-boitier-aspiration.jpg" width="4" height="3" alt="Petit boîtier de commande avec bouton vert (aspiration) et bouton rouge" loading="lazy" decoding="async">
         <figcaption>Le petit boîtier derrière la machine&nbsp;: bouton vert pour l'aspiration.</figcaption>
       </figure>
       <p>Allumez ensuite le <strong>plasma</strong> en tournant la molette à l'arrière du caisson.</p>
       <figure>
-        <img src="../assets/plasma-caisson-arriere.jpg" alt="Arrière du caisson plasma&nbsp;: la molette sert à démarrer le plasma" loading="lazy">
+        <img src="../assets/plasma-caisson-arriere.jpg" width="4" height="3" alt="Arrière du caisson plasma&nbsp;: la molette sert à démarrer le plasma" loading="lazy" decoding="async">
         <figcaption>L'arrière du caisson&nbsp;: la molette sert à démarrer le plasma.</figcaption>
       </figure>
       <p>Le <strong>réglage de l'ampérage se fait à l'avant</strong> de la machine&nbsp;: vérifiez qu'il est réglé à <strong>45A</strong>.</p>
@@ -213,6 +249,11 @@
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
         <span><strong>Attention&nbsp;:</strong> la pièce est <strong>chaude</strong> et nécessite de l'<strong>ébavurer</strong>. Attendez qu'elle refroidisse et prenez-la avec des <strong>gants</strong> pour ne pas vous brûler et vous écorcher.</span>
       </div>
+    
+      <nav class="step-nav" aria-label="Navigation entre les étapes">
+        <a class="btn btn-secondary prev" href="#etape-5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Précédente</a>
+        <a class="btn next" href="#etape-6">Suivante <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </nav>
     </div>
   </details>
 
@@ -226,20 +267,27 @@
   DIJ-aprentissage — Site interne destiné aux intérimaires · Dijeau Adaptations
 </footer>
 
-<script>
-(function () {
-  var header = document.querySelector('.topbar');
-  var bar = document.querySelector('.reading-progress');
-  var onScroll = function () {
-    if (window.scrollY > 8) header.classList.add('scrolled');
-    else header.classList.remove('scrolled');
-    var h = document.documentElement;
-    var max = h.scrollHeight - h.clientHeight;
-    if (bar && max > 0) bar.style.width = (window.scrollY / max * 100) + '%';
-  };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-})();
-</script>
+
+<div class="bottombar" role="navigation" aria-label="Navigation du guide">
+  <button class="bb-btn bb-toc" type="button" aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg> Étapes</button>
+  <button class="bb-btn primary bb-next" type="button"><span><span class="bb-next-label">Étape suivante</span> <span class="bb-step">Étape 1 / 6</span></span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</div>
+
+<dialog class="sheet" id="toc-sheet" aria-labelledby="toc-title">
+  <div class="sheet-head">
+    <h2 id="toc-title">Étapes du poste</h2>
+    <button class="sheet-close" type="button" aria-label="Fermer le sommaire">✕</button>
+  </div>
+  <ol>
+        <li><a data-step="0" href="#etape-1"><span class="n">1</span><span>Prérequis</span><span class="state"></span></a></li>
+        <li><a data-step="1" href="#etape-2"><span class="n">2</span><span>Démarrage de la machine</span><span class="state"></span></a></li>
+        <li><a data-step="2" href="#etape-3"><span class="n">3</span><span>Équipements de sécurité</span><span class="state"></span></a></li>
+        <li><a data-step="3" href="#etape-4"><span class="n">4</span><span>Déplacer une tôle sur la machine</span><span class="state"></span></a></li>
+        <li><a data-step="4" href="#etape-5"><span class="n">5</span><span>Créer un fichier de découpe</span><span class="state"></span></a></li>
+        <li><a data-step="5" href="#etape-6"><span class="n">6</span><span>Charger le fichier .TAP et lancer la découpe</span><span class="state"></span></a></li>
+  </ol>
+</dialog>
+
+<script src="../app.js"></script>
 </body>
 </html>

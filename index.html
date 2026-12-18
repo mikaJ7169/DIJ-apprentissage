@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#0057A4">
 <meta name="description" content="Guides des postes de travail chez Dijeau Adaptations — consultez la procédure de votre poste depuis votre téléphone.">
 <title>DIJ-aprentissage — Guides des postes de travail</title>
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -14,18 +15,26 @@
 </head>
 <body>
 <a class="skip-link" href="#contenu">Aller au contenu</a>
+<div class="reading-progress" aria-hidden="true"></div>
 
 <header class="topbar">
-  <img src="assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
-  <div class="brand">DIJ-aprentissage<span>Guides des postes de travail</span></div>
+  <span class="brand-link">
+    <img src="assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
+    <span class="brand">DIJ-aprentissage<span>Guides des postes de travail</span></span>
+  </span>
 </header>
 
 <main id="contenu">
   <section class="hero">
     <p class="hero-kicker">Dijeau Adaptations — Accueil intérimaires</p>
     <h1>Quel est votre poste aujourd'hui&nbsp;?</h1>
-    <p>Scannez le code QR affiché sur votre poste de travail, ou choisissez votre poste dans la liste ci-dessous pour accéder à la procédure étape par étape.</p>
+    <p>Scannez le code QR affiché sur votre poste de travail, ou choisissez votre poste dans la liste ci-dessous pour dérouler la procédure étape par étape.</p>
   </section>
+
+  <div class="howto">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M17.5 14v7M14 17.5h7"/></svg>
+    <span><strong>Le QR code de votre poste</strong> vous amène directement sur sa page. Ce site fonctionne aussi <strong>sans connexion</strong> une fois ouvert une première fois — pratique en atelier.</span>
+  </div>
 
   <ol class="poste-list">
     <li>
@@ -34,10 +43,10 @@
         <span class="poste-info">
           <span class="poste-name">Garnitures</span>
           <span class="poste-desc">Choix du gabarit, découpe isorel/bois, collage et installation dans le véhicule.</span>
+          <span class="poste-meta">5 étapes</span>
         </span>
         <span class="poste-arrow" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" st
-roke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </span>
       </a>
     </li>
@@ -46,10 +55,11 @@ roke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         <span class="poste-num">02</span>
         <span class="poste-info">
           <span class="poste-name">Découpe plasma</span>
-          <span class="poste-desc">Mise en route, réglages et découpe des tôles au plasma en sécurité.</span>
+          <span class="poste-desc">Prérequis (.DXF, clé USB), démarrage, EPI, chargement du fichier .TAP et découpe.</span>
+          <span class="poste-meta">6 étapes</span>
         </span>
         <span class="poste-arrow" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </span>
       </a>
     </li>
@@ -59,9 +69,10 @@ roke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         <span class="poste-info">
           <span class="poste-name">Découpe cisaille</span>
           <span class="poste-desc">Mise en place de la pièce, EPI, mise en route, découpe et arrêt de la cisaille.</span>
+          <span class="poste-meta">5 étapes</span>
         </span>
         <span class="poste-arrow" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </span>
       </a>
     </li>
@@ -71,10 +82,10 @@ roke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         <span class="poste-info">
           <span class="poste-name">Plieuse colonne</span>
           <span class="poste-desc">Consignes de sécurité, réglages et pliage des tôles sur la plieuse colonne.</span>
+          <span class="poste-meta">3 étapes · en cours de rédaction</span>
         </span>
         <span class="poste-arrow" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 
-6"/></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </span>
       </a>
     </li>
@@ -82,20 +93,10 @@ roke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
 </main>
 
 <footer class="site-footer">
-  DIJ-aprentissage — Site interne destiné aux intérimaires · Dijeau Adaptations
+  DIJ-aprentissage — site interne destiné aux intérimaires · Dijeau Adaptations<br>
+  Un doute sur une étape&nbsp;? Demandez à votre référent avant de commencer.
 </footer>
 
-<script>
-// Header : ombre au scroll
-(function () {
-  var header = document.querySelector('.topbar');
-  var onScroll = function () {
-    if (window.scrollY > 8) header.classList.add('scrolled');
-    else header.classList.remove('scrolled');
-  };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-})();
-</script>
+<script src="app.js"></script>
 </body>
 </html>

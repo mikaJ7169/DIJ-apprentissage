@@ -1,0 +1,76 @@
+/* DIJ-apprentissage — service worker v3
+   Stratégie : network-first pour les pages HTML (contenu toujours à jour),
+   cache-first pour les assets statiques (CSS, JS, images, fonts). */
+var CACHE = 'dij-v3';
+var PRECACHE = [
+  './',
+  './index.html',
+  './style.css',
+  './app.js',
+  './manifest.webmanifest',
+  './postes/garnitures.html',
+  './postes/decoupe-plasma.html',
+  './postes/decoupe-cisaille.html',
+  './postes/plieuse-colonne.html',
+  './assets/logo-dijeau.png'
+];
+
+self.addEventListener('install', function (e) {
+  e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(PRECACHE); }).then(function () { return self.skipWaiting(); }));
+});
+
+self.addEventListener('activate', function (e) {
+  e.waitUntil(
+    caches.keys().then(function (keys) {
+      return Promise.all(keys.map(function (k) { if (k !== CACHE) return caches.delete(k); }));
+    }).then(function () { return self.clients.claim(); })
+  );
+});
+
+self.addEventListener('fetch', function (e) {
+  var req = e.request;
+  if (req.method !== 'GET') return;
+  var url = new URL(req.url);
+
+  // Pages HTML : réseau d'abord, repli sur le cache
+  if (req.mode === 'navigate' || (url.pathname.endsWith('.html'))) {
+    e.respondWith(
+      fetch(req).then(function (res) {
+        var copy = res.clone();
+        caches.open(CACHE).then(function (c) { c.put(req, copy); });
+        return res;
+      }).catch(function () {
+        return caches.match(req).then(function (r) { return r || caches.match('./index.html'); });
+      })
+    );
+    return;
+  }
+
+  // Assets même origine : cache d'abord
+  if (url.origin === location.origin) {
+    e.respondWith(
+      caches.match(req).then(function (r) {
+        if (r) return r;
+        return fetch(req).then(function (res) {
+          if (res && res.ok) {
+            var copy = res.clone();
+            caches.open(CACHE).then(function (c) { c.put(req, copy); });
+          }
+          return res;
+        });
+      })
+    );
+    return;
+  }
+
+  // Cross-origin (Google Fonts) : réseau d'abord, repli cache
+  e.respondWith(
+    fetch(req).then(function (res) {
+      if (res && res.ok) {
+        var copy = res.clone();
+        caches.open(CACHE).then(function (c) { c.put(req, copy); });
+      }
+      return res;
+    }).catch(function () { return caches.match(req); })
+  );
+});

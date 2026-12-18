@@ -1,0 +1,20 @@
+{
+  "name": "DIJ-apprentissage — Guides des postes de travail",
+  "short_name": "DIJ-apprentissage",
+  "description": "Procédures étape par étape des postes de travail chez Dijeau Adaptations, consultables sur téléphone, même hors-ligne.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f4f8",
+  "theme_color": "#0057A4",
+  "icons": [
+    {
+      "src": "assets/logo-dijeau.png",
+      "sizes": "499x544",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
