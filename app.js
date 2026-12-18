@@ -1,8 +1,8 @@
 /* DIJ-aprentissage — comportements mobile-first
    - header + barre de progression
    - accordéon exclusif (une seule étape ouverte)
-   - sommaire des étapes (pastilles + bottom sheet)
-   - navigation étape suivante / précédente
+   - sommaire des étapes (pastilles en haut de page)
+   - bottom bar : « Autre poste » + « Étape suivante — Étape X / N »
    - service worker (hors-ligne)
 */
 (function () {
@@ -27,8 +27,6 @@
   if (!steps.length) { onScroll(); registerSW(); return; }
 
   var chips = Array.prototype.slice.call(document.querySelectorAll('.toc-chip'));
-  var sheet = document.getElementById('toc-sheet');
-  var sheetLinks = sheet ? Array.prototype.slice.call(sheet.querySelectorAll('a[data-step]')) : [];
   var bbNext = document.querySelector('.bottombar .bb-next');
   var bbLabel = bbNext ? bbNext.querySelector('.bb-next-label') : null;
   var bbCount = bbNext ? bbNext.querySelector('.bb-step') : null;
@@ -47,10 +45,10 @@
 
   function nextStep() {
     if (current < steps.length - 1) openStep(current + 1);
-    else window.location.href = sheetHome();
+    else window.location.href = homeUrl();
   }
 
-  function sheetHome() {
+  function homeUrl() {
     var a = document.querySelector('.bottombar .bb-home');
     return a ? a.getAttribute('href') : '../index.html';
   }
@@ -60,11 +58,6 @@
       c.classList.toggle('active', k === current);
       c.classList.toggle('done', k < current);
       c.setAttribute('aria-current', k === current ? 'step' : 'false');
-    });
-    sheetLinks.forEach(function (a, k) {
-      a.classList.toggle('active', k === current);
-      var st = a.querySelector('.state');
-      if (st) st.textContent = k === current ? 'en cours' : (k < current ? 'vu' : '');
     });
     if (bbNext) {
       var last = current >= steps.length - 1;
@@ -91,26 +84,6 @@
       openStep(k);
     });
   });
-
-  // Bottom sheet
-  if (sheet) {
-    var openBtn = document.querySelector('.bottombar .bb-toc');
-    var closeBtn = sheet.querySelector('.sheet-close');
-    if (openBtn) openBtn.addEventListener('click', function () {
-      if (sheet.showModal) sheet.showModal(); else sheet.setAttribute('open', '');
-    });
-    if (closeBtn) closeBtn.addEventListener('click', function () { sheet.close ? sheet.close() : sheet.removeAttribute('open'); });
-    sheet.addEventListener('click', function (e) {
-      if (e.target === sheet) { sheet.close ? sheet.close() : sheet.removeAttribute('open'); }
-    });
-    sheetLinks.forEach(function (a, k) {
-      a.addEventListener('click', function (e) {
-        e.preventDefault();
-        sheet.close ? sheet.close() : sheet.removeAttribute('open');
-        openStep(k);
-      });
-    });
-  }
 
   // Bouton "suivant" de la bottom bar
   if (bbNext) bbNext.addEventListener('click', nextStep);
