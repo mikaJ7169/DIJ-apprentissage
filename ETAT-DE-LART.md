@@ -68,3 +68,19 @@ Note : la hauteur « après » correspond à l'état initial (étape 1 ouverte) 
 - **3e bouton « Autre poste »** dans la bottom bar (lien direct vers l'accueil, icône maison), entre « Étapes » et « Étape suivante — Étape X / N »
 - Bottom bar testée à 390 / 360 / 320 px : aucun débordement (icônes masquées sous 420px, tailles de police ajustées), boutons 64px de haut, `safe-area-inset-bottom` conservé
 - Sur la dernière étape, « Étape suivante » devient « Revenir à l'accueil » et renvoie vers l'accueil (vérifié avec `#etape-6`)
+
+## 6. Itération v5 — la barre du bas passe à 2 boutons (demande utilisateur)
+
+**Problème** : le bouton « Étapes » de la barre fixe ouvrait une feuille (bottom sheet) redondante avec les pastilles du sommaire (`.toc-chip`) affichées en haut de page.
+
+**Changements** :
+- Suppression du bouton `.bb-toc` de la bottom bar et de toute la bottom sheet (`dialog#toc-sheet`, `.sheet`, liens et JS associés) : la barre fixe ne contient plus que **« Autre poste »** (`.bb-home`) et **« Étape suivante — Étape X / N »** (`.bb-next`)
+- `app.js` : variables `sheet`/`sheetLinks` et tout le bloc « Bottom sheet » supprimés ; `sheetHome()` renommée `homeUrl()`
+- `style.css` : section `.sheet` entièrement supprimée ; bottom bar rééquilibrée sur 2 boutons (`bb-home` flex 1, `bb-next` flex 1.5), testée à 390 px et 320 px
+- Postes régénérés : 0 `.bb-toc`, 0 `.sheet`, 1 `.bb-home` + 1 `.bb-next` par page, pastilles du sommaire intactes
+
+**Tests (Playwright headless, 390 px et 320 px, page Découpe plasma)** :
+- 0 erreur JS (pageerror / console.error)
+- 2 boutons, aucun débordement de texte à 390 px ni 320 px (141+205 px et 114+166 px, hauteur 64 px)
+- Navigation fonctionnelle : clic pastille « étape 3 » puis « Étape suivante » → étape 4 ouverte, pastille 4 active, bouton libellé « Étape 4 / 6 »
+- Capture `v5-plasma-top.jpg` (390 px) : barre du bas conforme
