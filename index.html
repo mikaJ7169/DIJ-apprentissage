@@ -29,6 +29,11 @@
     <p class="hero-kicker">Dijeau Adaptations — Accueil intérimaires</p>
     <h1>Quel est votre poste aujourd'hui&nbsp;?</h1>
     <p>Scannez le code QR affiché sur votre poste de travail, ou choisissez votre poste dans la liste ci-dessous pour dérouler la procédure étape par étape.</p>
+    <div class="lang-switch" role="group" aria-label="Langue / Language">
+      <span class="lang-label">Langue :</span>
+      <button type="button" class="lang-toggle active" data-lang="fr" onclick="setLang('fr')">Français</button>
+      <button type="button" class="lang-toggle" data-lang="en" onclick="setLang('en')">English</button>
+    </div>
   </section>
 
   <div class="howto">
@@ -97,6 +102,7 @@
   Un doute sur une étape&nbsp;? Demandez à votre référent avant de commencer.
 </footer>
 
+<script src="i18n.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

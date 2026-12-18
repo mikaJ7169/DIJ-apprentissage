@@ -826,3 +826,15 @@ body.has-bottombar .bottombar { display: flex; }
   }
   html { scroll-behavior: auto; }
 }
+
+/* ---------- Sélecteur de langue ---------- */
+.lang-switch { display: flex; align-items: center; gap: var(--space-2); margin-top: var(--space-5); flex-wrap: wrap; }
+.lang-label { font-weight: 600; font-size: var(--text-sm); color: var(--text-soft); }
+.lang-toggle {
+  font: inherit; font-weight: 600; font-size: var(--text-sm);
+  padding: 8px 18px; border-radius: var(--radius-pill);
+  border: 2px solid var(--dij-blue); background: var(--surface); color: var(--dij-blue);
+  cursor: pointer; transition: background var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+.lang-toggle.active { background: var(--dij-blue); color: #fff; }
+.lang-mini { padding: 6px 12px; margin-left: var(--space-2); }
