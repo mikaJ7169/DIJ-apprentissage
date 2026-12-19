@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#C0392B">
 <meta name="description" content="Guide du poste Découpe plasma chez Dijeau Adaptations&nbsp;: prérequis (.DXF, clé USB) et démarrage de la machine.">
-<title>Découpe plasma — Guide du poste de travail | DIJ-aprentissage</title>
+<title>Découpe plasma — Guide du poste de travail | DIJ-apprentissage</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -19,36 +19,41 @@
 <div class="reading-progress" aria-hidden="true"></div>
 
 <header class="topbar">
-  <a class="brand-link" href="../index.html" aria-label="Retour à l’accueil DIJ-aprentissage">
+  <a class="brand-link" href="../index.html">
     <img src="../assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
-    <span class="brand">DIJ-aprentissage<span>Guides des postes de travail</span></span>
+    <span class="brand">DIJ-apprentissage<span>Guides des postes de travail</span></span>
   </a>
-  <span class="home-hint">Accueil</span>
-  <button type="button" class="lang-toggle lang-mini" data-lang="en" onclick="setLang(window.DIJ.lang === 'en' ? 'fr' : 'en')">EN</button>
+  <a class="home-hint" href="../index.html">Accueil</a>
+  <button type="button" class="lang-toggle lang-mini" data-lang="en" aria-label="EN — Passer en anglais" title="Passer en anglais" onclick="setLang(window.DIJ.lang === 'en' ? 'fr' : 'en')">EN</button>
 </header>
 
 <main id="contenu">
+  <a class="back-link" href="../index.html">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+    Tous les postes
+  </a>
   <section class="banner">
     <span class="tag">Poste 02</span>
     <h1>Découpe plasma</h1>
+    <p class="banner-meta"><span>6 étapes</span><span aria-hidden="true">·</span><span>Guide étape par étape</span></p>
   </section>
 
-  <figure>
+  <figure class="guide-hero">
     <img src="../assets/plasma-vue-ensemble.jpg" width="4" height="3" alt="Vue d'ensemble de la machine de découpe plasma Swift-Cut" loading="eager" fetchpriority="high" decoding="async">
     <figcaption>Vue d'ensemble de la machine de découpe plasma.</figcaption>
   </figure>
 
   <!-- Étape 1 -->
-  
+
   <nav class="steps-toc" aria-label="Sommaire des étapes">
     <p class="toc-label">Sommaire — 6 étapes</p>
     <ol class="toc-chips">
-      <li><a class="toc-chip" href="#etape-1"><span class="n">1</span><span class="t">Prérequis</span></a></li>
-      <li><a class="toc-chip" href="#etape-2"><span class="n">2</span><span class="t">Démarrage de la machine</span></a></li>
-      <li><a class="toc-chip" href="#etape-3"><span class="n">3</span><span class="t">Équipements de sécurité</span></a></li>
-      <li><a class="toc-chip" href="#etape-4"><span class="n">4</span><span class="t">Déplacer une tôle sur la machine</span></a></li>
-      <li><a class="toc-chip" href="#etape-5"><span class="n">5</span><span class="t">Créer un fichier de découpe</span></a></li>
-      <li><a class="toc-chip" href="#etape-6"><span class="n">6</span><span class="t">Charger le fichier .TAP et lancer la découpe</span></a></li>
+      <li><a class="toc-chip" href="#etape-1" aria-controls="etape-1" aria-current="step"><span class="n">1</span><span class="t">Prérequis</span></a></li>
+      <li><a class="toc-chip" href="#etape-2" aria-controls="etape-2"><span class="n">2</span><span class="t">Démarrage de la machine</span></a></li>
+      <li><a class="toc-chip" href="#etape-3" aria-controls="etape-3"><span class="n">3</span><span class="t">Équipements de sécurité</span></a></li>
+      <li><a class="toc-chip" href="#etape-4" aria-controls="etape-4"><span class="n">4</span><span class="t">Déplacer une tôle sur la machine</span></a></li>
+      <li><a class="toc-chip" href="#etape-5" aria-controls="etape-5"><span class="n">5</span><span class="t">Créer un fichier de découpe</span></a></li>
+      <li><a class="toc-chip" href="#etape-6" aria-controls="etape-6"><span class="n">6</span><span class="t">Charger le fichier .TAP et lancer la découpe</span></a></li>
     </ol>
   </nav>
 <details class="step" id="etape-1" open>
@@ -180,7 +185,7 @@
       <p>Cliquez ensuite sur le bouton <strong>«&nbsp;174&nbsp;»</strong> en haut à gauche et définissez le <strong>nombre de pièces</strong> à faire.</p>
       <p>Lancez le <strong>placement automatique</strong> avec le bouton bleu en bas au milieu&nbsp;: la pièce se place automatiquement avec la bonne quantité.</p>
       <p>Avant de sauvegarder, <strong>vérifiez le matériau et l'épaisseur</strong> dans ProNest et changez-les si nécessaire.</p>
-      <p>Appuyez enfin sur <strong>sauver</strong> et enregistrez au format <strong>.TAP</strong>, au bon endroit, dans les fichiers découplables.</p>
+      <p>Appuyez enfin sur <strong>sauver</strong> et enregistrez au format <strong>.TAP</strong>, au bon endroit, dans les fichiers de découpe.</p>
     </div>
   </details>
 
@@ -223,7 +228,7 @@
       <p>Une fois la découpe faite, vous pouvez appuyer sur <strong>parking</strong>, éteindre l'<strong>aspiration</strong> en appuyant sur le bouton <strong>rouge</strong> sur le boîtier sur le mur, et <strong>désarmer le plasma</strong> à l'arrière du caisson.</p>
       <div class="alert-warning">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-        <span><strong>Attention&nbsp;:</strong> la pièce est <strong>chaude</strong> et nécessite de l'<strong>ébavurer</strong>. Attendez qu'elle refroidisse et prenez-la avec des <strong>gants</strong> pour ne pas vous brûler et vous écorcher.</span>
+        <span><strong>Attention&nbsp;:</strong> la pièce est <strong>chaude</strong> et doit être <strong>ébavurée</strong>. Attendez qu'elle refroidisse et prenez-la avec des <strong>gants</strong> pour ne pas vous brûler et vous écorcher.</span>
       </div>
     </div>
   </details>
@@ -231,14 +236,14 @@
   </main>
 
 <footer class="site-footer">
-  DIJ-aprentissage — Site interne destiné aux intérimaires · Dijeau Adaptations
+  DIJ-apprentissage — Site interne destiné aux intérimaires · Dijeau Adaptations
 </footer>
 
 
-<div class="bottombar" role="navigation" aria-label="Navigation du guide">
+<nav class="bottombar" aria-label="Navigation du guide">
   <a class="bb-btn bb-home" href="../index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg> Autre poste</a>
-  <button class="bb-btn primary bb-next" type="button"><span><span class="bb-next-label">Étape suivante</span> <span class="bb-step">Étape 1 / 6</span></span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-</div>
+  <button class="bb-btn primary bb-next" type="button" aria-label="Navigation entre les étapes"><span><span class="bb-next-label">Étape suivante</span> <span class="bb-step" aria-live="polite">Étape 1 / 6</span></span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</nav>
 
 <script src="../i18n.js"></script>
 <script src="../app.js"></script>

@@ -1,8 +1,8 @@
-/* DIJ-aprentissage — dictionnaire FR -> EN.
-   Les libellés machines/logiciels (ex. « choix de la matière », « charger dans placement », « cadre », « 174 », charger G-Code, parking, JOG, marche, arrêt, sectionneur, arrêt d'urgence, scie lame, scie à cloche, répertoire source, sauver, .DXF, .TAP, références STEL/REN/FOR) restent en français : ils sont affichés en français sur le poste.
+/* DIJ-apprentissage — dictionnaire FR -> EN.
+   Les libellés machines/logiciels (ex. « choix de la matière », « charger dans placement », « cadre », « 174 », charger G-Code, parking, JOG, marche, arrêt, sectionneur, arrêt d'urgence, scie à lame, scie à cloche, répertoire source, sauver, .DXF, .TAP, références STEL/REN/FOR) restent en français : ils sont affichés en français sur le poste.
 */
 window.DIJ_I18N = {
- "DIJ-aprentissage — Guides des postes de travail": "DIJ-aprentissage — Workstation guides",
+ "DIJ-apprentissage — Guides des postes de travail": "DIJ-apprentissage — Workstation guides",
  "Aller au contenu": "Skip to content",
  "Guides des postes de travail": "Workstation guides",
  "Accueil": "Home",
@@ -35,7 +35,7 @@ window.DIJ_I18N = {
  "Mise en place de la pièce, EPI, mise en route, découpe et arrêt de la cisaille.": "Part positioning, PPE, startup, cutting and stopping the shear.",
  "Plieuse colonne": "Column bending machine",
  "Consignes de sécurité, réglages et pliage des tôles sur la plieuse colonne.": "Safety instructions, settings and sheet bending on the column bending machine.",
- "Garnitures — Guide du poste de travail | DIJ-aprentissage": "Trim — Workstation guide | DIJ-aprentissage",
+ "Garnitures — Guide du poste de travail | DIJ-apprentissage": "Trim — Workstation guide | DIJ-apprentissage",
  "Choix du gabarit": "Template selection",
  "Découpe de l'isorel ou du bois": "Cutting the isorel or wood",
  "Découpe de la garniture": "Cutting the trim",
@@ -104,8 +104,6 @@ window.DIJ_I18N = {
  "Lunettes de protection": "Safety glasses",
  "Gants de protection": "Protective gloves",
  "Protection auditive": "Hearing protection",
- "Prenez une scie lame (scie sabre) et raccordez-la au circuit d'air comprimé.": "Take a scie lame (reciprocating saw) and connect it to the compressed air system.",
- "La scie lame, raccordée au circuit d'air comprimé.": "The scie lame, connected to the compressed air system.",
  "Actionnez la gâchette pour démarrer la scie, puis découpez en suivant le contour tracé.": "Press the trigger to start the saw, then cut along the drawn outline.",
  "Attention : ne mettez jamais votre main (ni aucun objet) sur la trajectoire de la lame.": "Warning: never put your hand (or any object) in the blade's path.",
  "Position des mains pendant la découpe : toujours à l'écart de la lame.": "Hand position while cutting: always away from the blade.",
@@ -127,7 +125,7 @@ window.DIJ_I18N = {
  "pièce découpée précédemment": "previously cut part",
  "forme rectangulaire": "rectangular shape",
  "3 cm du bord": "3 cm from the edge",
- "Découpe plasma — Guide du poste de travail | DIJ-aprentissage": "Plasma cutting — Workstation guide | DIJ-aprentissage",
+ "Découpe plasma — Guide du poste de travail | DIJ-apprentissage": "Plasma cutting — Workstation guide | DIJ-apprentissage",
  "Vue d'ensemble de la machine de découpe plasma.": "Overview of the plasma cutting machine.",
  "Prérequis": "Prerequisites",
  "Démarrage de la machine": "Starting the machine",
@@ -187,7 +185,6 @@ window.DIJ_I18N = {
  "placement automatique": "automatic placement",
  "Avant de sauvegarder, vérifiez le matériau et l'épaisseur dans ProNest et changez-les si nécessaire.": "Before saving, check the material and thickness in ProNest and change them if needed.",
  "vérifiez le matériau et l'épaisseur": "check the material and thickness",
- "Appuyez enfin sur sauver et enregistrez au format .TAP , au bon endroit, dans les fichiers découplables.": "Finally press sauver and save in .TAP format, in the right place, in the cuttable files.",
  "6.1 — SwiftCNC : activer la machine et placer l'origine": "6.1 — SwiftCNC: enable the machine and set the origin",
  "Lancez le logiciel SwiftCNC . Au moment de lancer le logiciel, vérifiez que l' arrêt d'urgence est désarmé .": "Launch the SwiftCNC software. When launching, check that the arrêt d'urgence is released.",
  "arrêt d'urgence est désarmé": "arrêt d'urgence is released",
@@ -218,11 +215,10 @@ window.DIJ_I18N = {
  "Une fois la découpe faite, vous pouvez appuyer sur parking , éteindre l' aspiration en appuyant sur le bouton rouge sur le boîtier sur le mur, et désarmer le plasma à l'arrière du caisson.": "Once the cut is done, you can press parking, switch off the extraction with the red button on the wall box, and switch off the plasma at the back of the cabinet.",
  "rouge": "red",
  "désarmer le plasma": "switch off the plasma",
- "Attention : la pièce est chaude et nécessite de l' ébavurer . Attendez qu'elle refroidisse et prenez-la avec des gants pour ne pas vous brûler et vous écorcher.": "Warning: the part is hot and needs deburring. Wait for it to cool down and pick it up with gloves so you don't burn or cut yourself.",
  "chaude": "hot",
  "ébavurer": "deburring",
  "gants": "gloves",
- "Découpe cisaille — Guide du poste de travail | DIJ-aprentissage": "Shear cutting — Workstation guide | DIJ-aprentissage",
+ "Découpe cisaille — Guide du poste de travail | DIJ-apprentissage": "Shear cutting — Workstation guide | DIJ-apprentissage",
  "Mise en place de la pièce": "Positioning the part",
  "Mise en route de la machine": "Starting the machine",
  "Découpe": "Cutting",
@@ -246,51 +242,237 @@ window.DIJ_I18N = {
  "serre-tôle est en position haute": "hold-down is in the upper position",
  "Appuyez sur le bouton arrêt (situé sous le bouton marche), puis réactivez l'arrêt d'urgence.": "Press the arrêt button (located under the marche button), then re-engage the arrêt d'urgence.",
  "Le bouton arrêt et le sectionneur, sur le coffret électrique.": "The arrêt button and the sectionneur, on the electrical cabinet.",
- "Plieuse colonne — Guide du poste de travail | DIJ-aprentissage": "Column bending machine — Workstation guide | DIJ-aprentissage",
+ "Plieuse colonne — Guide du poste de travail | DIJ-apprentissage": "Column bending machine — Workstation guide | DIJ-apprentissage",
  "Consignes de sécurité": "Safety instructions",
  "Bonnes pratiques": "Best practices",
  "Vérifications avant de commencer": "Checks before starting"
 };
 
 
-window.DIJ_I18N["DIJ-aprentissage — site interne destiné aux intérimaires · Dijeau Adaptations Un doute sur une étape ? Demandez à votre référent avant de commencer."] = "DIJ-aprentissage — internal site for temporary workers · Dijeau Adaptations Unsure about a step? Ask your supervisor before starting.";
+window.DIJ_I18N["DIJ-apprentissage — site interne destiné aux intérimaires · Dijeau Adaptations Un doute sur une étape ? Demandez à votre référent avant de commencer."] = "DIJ-apprentissage — internal site for temporary workers · Dijeau Adaptations Unsure about a step? Ask your supervisor before starting.";
 window.DIJ_I18N["Contenu de cette étape à compléter par le responsable de poste."] = "Content of this step to be completed by the station supervisor.";
 window.DIJ_I18N["Ce guide est en cours de rédaction par le responsable de poste. Revenez bientôt, ou contactez votre référent."] = "This guide is being written by the station supervisor. Come back soon, or contact your supervisor.";
 window.DIJ_I18N["Langue :"] = "Language:";
+
+Object.assign(window.DIJ_I18N, {
+  "Choisissez votre poste": "Choose your workstation",
+  "Tous les postes": "All workstations",
+  "Guide étape par étape": "Step-by-step guide",
+  "En cours de rédaction": "Being written",
+  "Navigation entre les étapes": "Step navigation",
+  "Navigation du guide": "Guide navigation",
+  "Sommaire des étapes": "Step contents",
+  "Retour à l’accueil DIJ-apprentissage": "Back to DIJ-apprentissage home",
+  "Accueil DIJ-apprentissage": "DIJ-apprentissage home",
+  "Passer en anglais": "Switch to English",
+  "Passer en français": "Switch to French",
+  "Revenir à l’accueil": "Back to home",
+  "Logo Dijeau Adaptations": "Dijeau Adaptations logo",
+  "DIJ-apprentissage — site interne destiné aux intérimaires · Dijeau Adaptations": "DIJ-apprentissage — internal site for temporary workers · Dijeau Adaptations",
+  "DIJ-apprentissage — Site interne destiné aux intérimaires · Dijeau Adaptations": "DIJ-apprentissage — Internal site for temporary workers · Dijeau Adaptations",
+  "Un doute sur une étape ? Demandez à votre référent avant de commencer.": "Unsure about a step? Ask your supervisor before starting.",
+  "Prenez une scie à lame (scie sabre) et raccordez-la au circuit d'air comprimé.": "Take a scie à lame (reciprocating saw) and connect it to the compressed air system.",
+  "La scie à lame, raccordée au circuit d'air comprimé.": "The scie à lame, connected to the compressed air system.",
+  "Scie à lame à raccorder au circuit d'air comprimé": "Scie à lame to connect to the compressed air system",
+  "Appuyez enfin sur sauver et enregistrez au format .TAP, au bon endroit, dans les fichiers de découpe.": "Finally press sauver and save in .TAP format, in the right place, in the cutting files.",
+  "Appuyez enfin sur sauver et enregistrez au format .TAP , au bon endroit, dans les fichiers de découpe.": "Finally press sauver and save in .TAP format, in the right place, in the cutting files.",
+  "Attention : la pièce est chaude et doit être ébavurée. Attendez qu'elle refroidisse et prenez-la avec des gants pour ne pas vous brûler et vous écorcher.": "Warning: the part is hot and must be deburred. Wait for it to cool down and pick it up with gloves so you do not burn or cut yourself.",
+  "Attention : la pièce est chaude et doit être ébavurée . Attendez qu'elle refroidisse et prenez-la avec des gants pour ne pas vous brûler et vous écorcher.": "Warning: the part is hot and must be deburred. Wait for it to cool down and pick it up with gloves so you do not burn or cut yourself.",
+  "clé à l'arrière de la machine est bien tournée vers la droite": "key at the back of the machine is turned fully to the right",
+  "petit bouton noir situé en dessous de l'arrêt d'urgence": "small black button below the arrêt d'urgence",
+  "ébavurée": "deburred",
+  "Non précisé": "Not specified"
+});
 
 window.DIJ_I18N_REV = {};
 for (var k in window.DIJ_I18N) { var v = window.DIJ_I18N[k]; if (!(v in window.DIJ_I18N_REV)) window.DIJ_I18N_REV[v] = k; }
 window.DIJ = window.DIJ || { lang: 'fr' };
 (function () {
-  function norm(s) { return s.replace(/\s+/g, ' ').trim(); }
+  function norm(s) {
+    return s.replace(/\s+/g, ' ')
+      .replace(/\s+([,;:!?»]|\.(?![A-Za-z0-9]))/g, '$1')
+      .replace(/«\s+/g, '«')
+      .replace(/([’'])\s+/g, '$1')
+      .trim();
+  }
+  var lookup = {};
+  Object.keys(window.DIJ_I18N).forEach(function (key) { lookup[norm(key)] = window.DIJ_I18N[key]; });
   window.DIJ_NORM = norm;
+  var textNodes = [];
+  var attrNodes = [];
+  var mixedElements = [];
+  var selector = 'h1,h2,h3,h4,p,li,th,td,figcaption,span,strong,em,button,footer,a,summary';
+
+  function rememberText() {
+    var walker = document.createTreeWalker(document.documentElement, NodeFilter.SHOW_TEXT, null);
+    var node;
+    while ((node = walker.nextNode())) {
+      if (!norm(node.nodeValue) || node.__dijFr !== undefined) continue;
+      var tag = node.parentElement ? node.parentElement.tagName : '';
+      if (tag === 'SCRIPT' || tag === 'STYLE') continue;
+      node.__dijFr = node.nodeValue;
+      textNodes.push(node);
+    }
+  }
+
+  function rememberAttributes() {
+    document.querySelectorAll('[aria-label], [alt], [title]').forEach(function (el) {
+      ['aria-label', 'alt', 'title'].forEach(function (name) {
+        if (!el.hasAttribute(name)) return;
+        if (!el.__dijAttrs) el.__dijAttrs = {};
+        if (el.__dijAttrs[name] !== undefined) return;
+        el.__dijAttrs[name] = el.getAttribute(name);
+        attrNodes.push({ el: el, name: name });
+      });
+    });
+  }
+
+  function rememberMixedElements() {
+    var elements = Array.prototype.slice.call(document.querySelectorAll(selector));
+    elements.forEach(function (el) { el.__dijFrText = norm(el.textContent); });
+    elements.reverse().forEach(function (el) {
+      if (!el.children.length || el.querySelector('br')) return;
+      if (lookup[el.__dijFrText]) mixedElements.push(el);
+    });
+  }
+
+  function translateMixed(el) {
+    var target = norm(lookup[el.__dijFrText]);
+    var children = Array.prototype.slice.call(el.childNodes);
+    var assignments = [];
+    var replacements = [];
+    var buffer = [];
+    var cursor = 0;
+
+    function meaning(nodes) {
+      return nodes.filter(function (node) { return node.nodeType === 3 && norm(node.__dijFr || ''); });
+    }
+
+    function assignBefore(value) {
+      var nodes = meaning(buffer);
+      if (nodes.length > 1 || (!nodes.length && norm(value))) return false;
+      if (nodes.length === 1) assignments.push({ node: nodes[0], value: value });
+      buffer = [];
+      return true;
+    }
+
+    function fuzzyMatch(node, anchor) {
+      if (node.children.length) return null;
+      var words = anchor.split(' ').filter(Boolean);
+      if (words.length < 2) return null;
+      var lowerTarget = target.toLowerCase();
+      var starts = [words.slice(0, Math.min(3, words.length - 1)).join(' '), words[0]];
+      for (var i = 0; i < starts.length; i++) {
+        var startWord = starts[i];
+        var start = lowerTarget.indexOf(startWord.toLowerCase(), cursor);
+        if (start < 0) continue;
+        var lastWord = words[words.length - 1];
+        var end = lowerTarget.indexOf(lastWord.toLowerCase(), start + startWord.length);
+        if (end < 0) continue;
+        end += lastWord.length;
+        if (end - start > anchor.length * 2 + 40) continue;
+        var text = meaning(Array.prototype.slice.call(node.childNodes));
+        if (text.length !== 1) return null;
+        return { index: start, anchor: target.slice(start, end), node: text[0] };
+      }
+      return null;
+    }
+
+    for (var i = 0; i < children.length; i++) {
+      var node = children[i];
+      if (node.nodeType === 3) {
+        buffer.push(node);
+        continue;
+      }
+      if (node.nodeType !== 1) continue;
+      var anchor = norm(node.textContent);
+      if (anchor === node.__dijFrText && lookup[node.__dijFrText]) {
+        anchor = norm(lookup[node.__dijFrText]);
+      }
+      if (!anchor) continue;
+      var index = target.toLowerCase().indexOf(anchor.toLowerCase(), cursor);
+      var replacement = null;
+      if (index < 0) {
+        replacement = fuzzyMatch(node, anchor);
+        if (replacement) {
+          index = replacement.index;
+          anchor = replacement.anchor;
+        }
+      }
+      if (index < 0 || !assignBefore(target.slice(cursor, index))) return;
+      if (replacement) replacements.push({ node: replacement.node, value: replacement.anchor });
+      cursor = index + anchor.length;
+    }
+
+    if (!assignBefore(target.slice(cursor))) return;
+    assignments.concat(replacements).forEach(function (assignment) {
+      assignment.node.nodeValue = assignment.value;
+      assignment.node.__dijDone = true;
+    });
+  }
+
+  function translateNode(node) {
+    if (node.__dijDone) return;
+    var translation = lookup[norm(node.__dijFr)];
+    if (!translation) return;
+    var leading = node.__dijFr.match(/^\s*/)[0];
+    var trailing = node.__dijFr.match(/\s*$/)[0];
+    node.nodeValue = leading + translation + trailing;
+    node.__dijDone = true;
+  }
+
+  function updateLangButtons(lang) {
+    document.querySelectorAll('.lang-toggle[data-lang]').forEach(function (button) {
+      if (button.classList.contains('lang-mini')) {
+        var target = lang === 'fr' ? 'en' : 'fr';
+        var value = target === 'en' ? 'EN' : 'FR';
+        var action = lang === 'fr' ? 'Passer en anglais' : 'Switch to French';
+        var label = value + ' — ' + action;
+        button.setAttribute('data-lang', target);
+        button.setAttribute('aria-label', label);
+        button.setAttribute('title', action);
+        if (button.firstChild && button.firstChild.nodeType === 3) button.firstChild.nodeValue = value;
+        else button.textContent = value;
+        return;
+      }
+      var active = button.getAttribute('data-lang') === lang;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', active ? 'true' : 'false');
+      button.setAttribute('aria-label', button.getAttribute('data-lang') === 'fr' ? 'Français' : 'English');
+    });
+  }
+
   window.applyLang = function (lang) {
     window.DIJ.lang = lang;
     document.documentElement.lang = lang;
     try { localStorage.setItem('dij-lang', lang); } catch (e) {}
-    var els = document.querySelectorAll('title,h1,h2,h3,h4,p,li,th,td,figcaption,span,strong,em,button,footer');
-    var done = [];
-    for (var i = 0; i < els.length; i++) {
-      var el = els[i], skip = false;
-      for (var j = 0; j < done.length; j++) { if (done[j].contains(el)) { skip = true; break; } }
-      if (skip) continue;
-      var dict = lang === 'en' ? window.DIJ_I18N : window.DIJ_I18N_REV;
-      var key = norm(el.textContent);
-      var tr = dict[key];
-      if (tr) { el.innerHTML = tr; done.push(el); }
+    textNodes.forEach(function (node) {
+      node.nodeValue = node.__dijFr;
+      node.__dijDone = false;
+    });
+    attrNodes.forEach(function (item) {
+      item.el.setAttribute(item.name, item.el.__dijAttrs[item.name]);
+    });
+    if (lang === 'en') {
+      mixedElements.forEach(translateMixed);
+      textNodes.forEach(translateNode);
+      attrNodes.forEach(function (item) {
+        var original = item.el.__dijAttrs[item.name];
+        var translation = lookup[norm(original)];
+        if (translation) item.el.setAttribute(item.name, translation);
+      });
     }
-    document.querySelectorAll('.lang-toggle').forEach(function (b) {
-      b.classList.toggle('active', b.getAttribute('data-lang') === lang);
-    });
-    document.querySelectorAll('.lang-mini').forEach(function (b) {
-      b.textContent = lang === 'fr' ? 'EN' : 'FR';
-    });
+    updateLangButtons(lang);
     if (window.DIJ_UPDATE_UI) window.DIJ_UPDATE_UI();
   };
+
   window.setLang = function (lang) { window.applyLang(lang); };
+  rememberText();
+  rememberAttributes();
+  rememberMixedElements();
   document.addEventListener('DOMContentLoaded', function () {
     var lang = 'fr';
     try { lang = localStorage.getItem('dij-lang') || 'fr'; } catch (e) {}
-    if (lang === 'en') window.applyLang('en');
+    window.applyLang(lang === 'en' ? 'en' : 'fr');
   });
 })();

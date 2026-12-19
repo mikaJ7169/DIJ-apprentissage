@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0057A4">
 <meta name="description" content="Guides des postes de travail chez Dijeau Adaptations — consultez la procédure de votre poste depuis votre téléphone.">
-<title>DIJ-aprentissage — Guides des postes de travail</title>
+<title>DIJ-apprentissage — Guides des postes de travail</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,10 +18,10 @@
 <div class="reading-progress" aria-hidden="true"></div>
 
 <header class="topbar">
-  <span class="brand-link">
+  <a class="brand-link" href="index.html">
     <img src="assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
-    <span class="brand">DIJ-aprentissage<span>Guides des postes de travail</span></span>
-  </span>
+    <span class="brand">DIJ-apprentissage<span>Guides des postes de travail</span></span>
+  </a>
 </header>
 
 <main id="contenu">
@@ -31,8 +31,8 @@
     <p>Scannez le code QR affiché sur votre poste de travail, ou choisissez votre poste dans la liste ci-dessous pour dérouler la procédure étape par étape.</p>
     <div class="lang-switch" role="group" aria-label="Langue / Language">
       <span class="lang-label">Langue :</span>
-      <button type="button" class="lang-toggle active" data-lang="fr" onclick="setLang('fr')">Français</button>
-      <button type="button" class="lang-toggle" data-lang="en" onclick="setLang('en')">English</button>
+      <button type="button" class="lang-toggle active" data-lang="fr" aria-pressed="true" onclick="setLang('fr')">Français</button>
+      <button type="button" class="lang-toggle" data-lang="en" aria-pressed="false" onclick="setLang('en')">English</button>
     </div>
   </section>
 
@@ -41,9 +41,10 @@
     <span><strong>Le QR code de votre poste</strong> vous amène directement sur sa page. Ce site fonctionne aussi <strong>sans connexion</strong> une fois ouvert une première fois — pratique en atelier.</span>
   </div>
 
+  <h2 class="section-title">Choisissez votre poste</h2>
   <ol class="poste-list">
     <li>
-      <a class="poste-link" style="--pc:#E67E22" href="postes/garnitures.html">
+      <a class="poste-link" style="--pc:#E67E22; --pc-dark:#A85410; --pc-tint:#fef0e6" href="postes/garnitures.html">
         <span class="poste-num">01</span>
         <span class="poste-info">
           <span class="poste-name">Garnitures</span>
@@ -56,7 +57,7 @@
       </a>
     </li>
     <li>
-      <a class="poste-link" style="--pc:#C0392B" href="postes/decoupe-plasma.html">
+      <a class="poste-link" style="--pc:#C0392B; --pc-dark:#a93226; --pc-tint:#fdeeec" href="postes/decoupe-plasma.html">
         <span class="poste-num">02</span>
         <span class="poste-info">
           <span class="poste-name">Découpe plasma</span>
@@ -69,7 +70,7 @@
       </a>
     </li>
     <li>
-      <a class="poste-link" style="--pc:#16A085" href="postes/decoupe-cisaille.html">
+      <a class="poste-link" style="--pc:#16A085; --pc-dark:#0f7a64; --pc-tint:#e6f6f2" href="postes/decoupe-cisaille.html">
         <span class="poste-num">03</span>
         <span class="poste-info">
           <span class="poste-name">Découpe cisaille</span>
@@ -82,7 +83,7 @@
       </a>
     </li>
     <li>
-      <a class="poste-link" style="--pc:#8E44AD" href="postes/plieuse-colonne.html">
+      <a class="poste-link" style="--pc:#8E44AD; --pc-dark:#7d3c9a; --pc-tint:#f5ebfa" href="postes/plieuse-colonne.html">
         <span class="poste-num">04</span>
         <span class="poste-info">
           <span class="poste-name">Plieuse colonne</span>
@@ -98,7 +99,7 @@
 </main>
 
 <footer class="site-footer">
-  DIJ-aprentissage — site interne destiné aux intérimaires · Dijeau Adaptations<br>
+  DIJ-apprentissage — site interne destiné aux intérimaires · Dijeau Adaptations<br>
   Un doute sur une étape&nbsp;? Demandez à votre référent avant de commencer.
 </footer>
 
