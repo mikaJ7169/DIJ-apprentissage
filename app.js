@@ -61,8 +61,9 @@
     });
     if (bbNext) {
       var last = current >= steps.length - 1;
-      if (bbLabel) bbLabel.textContent = last ? 'Revenir à l’accueil' : 'Étape suivante';
-      if (bbCount) bbCount.textContent = 'Étape ' + (current + 1) + ' / ' + steps.length;
+      var en = window.DIJ && window.DIJ.lang === 'en';
+      if (bbLabel) bbLabel.textContent = last ? (en ? 'Back to home' : 'Revenir à l’accueil') : (en ? 'Next step' : 'Étape suivante');
+      if (bbCount) bbCount.textContent = (en ? 'Step ' : 'Étape ') + (current + 1) + ' / ' + steps.length;
     }
   }
 
@@ -106,6 +107,7 @@
   }
 
   updateUI();
+  window.DIJ_UPDATE_UI = updateUI;
   onScroll();
 
   /* ---------- Service worker (hors-ligne) ---------- */
