@@ -84,3 +84,26 @@ Note : la hauteur « après » correspond à l'état initial (étape 1 ouverte) 
 - 2 boutons, aucun débordement de texte à 390 px ni 320 px (141+205 px et 114+166 px, hauteur 64 px)
 - Navigation fonctionnelle : clic pastille « étape 3 » puis « Étape suivante » → étape 4 ouverte, pastille 4 active, bouton libellé « Étape 4 / 6 »
 - Capture `v5-plasma-top.jpg` (390 px) : barre du bas conforme
+
+## 7. Itération v7 — lisibilité, contrastes et traduction (demande utilisateur)
+
+**Problème** : l'accueil manquait de hiérarchie, les teintes orange et turquoise étaient trop claires pour du texte blanc, certains libellés du sommaire étaient tronqués et la barre mobile pouvait masquer le bas du contenu. La traduction FR/EN remplaçait aussi le HTML des éléments traduits, ce qui pouvait supprimer leur mise en forme.
+
+**Changements** :
+- Accueil compacté : en-tête clair mettant le logo en valeur, introduction réduite et quatre cartes alignées, sur une colonne mobile et deux colonnes dès 768 px
+- Couleurs d'identité conservées, avec des variantes foncées accessibles pour les fonds et textes : orange `#A85410`, rouge `#A93226`, turquoise `#0F7A64`, violet `#7D3C9A`
+- Guides harmonisés : nombre d'étapes dans la bannière, lien « Tous les postes » visible sur desktop, sous-titres de contenu hiérarchisés et images prioritaires toujours rendues
+- Sommaire en pastilles avec libellés complets passant à la ligne ; navigation mobile convertie en `<nav>` natif et dégagement de 96 px sous la barre fixe
+- `i18n.js` : traduction des nœuds de texte et des attributs `alt`/`aria-label`/`title` sans écraser le HTML ; clés normalisées pour les espaces et la punctuation, restaurations françaises à l'identique et états `aria-pressed`/`aria-label` des sélecteurs
+- Nettoyage HTML : attributs SVG normalisés et espaces excédentaires supprimés
+- Service worker passé au cache `dij-v7`, avec la photo principale plasma précachée
+
+**Vérifications** :
+- `node --check app.js`, `node --check i18n.js`, `node --check sw.js` : syntaxe valide
+- `html-validate index.html postes/*.html` : 5 pages valides, 0 erreur
+- Playwright/Chromium : 30 contrôles de mise en page sur 5 pages à 320, 360, 390, 768, 1440 et 1920 px — 0 débordement, 0 cible tactile sous 44 px, 0 image prioritaire cassée et 0 erreur JavaScript
+- Navigation vérifiée : ouverture directe de `#etape-6`, clic sur une pastille puis « Étape suivante », état `aria-current` et libellé ARIA synchronisés
+- Traduction vérifiée dans les deux sens : nouveaux libellés, phrases avec `<strong>`, badges EPI, alertes, attributs et pied de page conservés
+- axe-core : 14 analyses mobile/desktop en FR et EN, 0 violation WCAG testée
+- Revue visuelle par viewport à 320, 390, 1440 et 1920 px, y compris photos et tableaux mobiles à 320/390 px
+- Mode hors-ligne vérifié sur serveur local : 12 URL dans `dij-v7`, accueil, guide, CSS, JS, traduction et photo plasma disponibles sans réseau

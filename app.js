@@ -31,9 +31,11 @@
   var bbLabel = bbNext ? bbNext.querySelector('.bb-next-label') : null;
   var bbCount = bbNext ? bbNext.querySelector('.bb-step') : null;
   var current = 0;
+  var hashLock = false;
 
   function openStep(i, scroll) {
     if (i < 0 || i >= steps.length) return;
+    hashLock = false;
     steps.forEach(function (d, k) { if (k !== i) d.open = false; });
     steps[i].open = true;
     current = i;
@@ -57,13 +59,17 @@
     chips.forEach(function (c, k) {
       c.classList.toggle('active', k === current);
       c.classList.toggle('done', k < current);
-      c.setAttribute('aria-current', k === current ? 'step' : 'false');
+      if (k === current) c.setAttribute('aria-current', 'step');
+      else c.removeAttribute('aria-current');
     });
     if (bbNext) {
       var last = current >= steps.length - 1;
       var en = window.DIJ && window.DIJ.lang === 'en';
-      if (bbLabel) bbLabel.textContent = last ? (en ? 'Back to home' : 'Revenir à l’accueil') : (en ? 'Next step' : 'Étape suivante');
-      if (bbCount) bbCount.textContent = (en ? 'Step ' : 'Étape ') + (current + 1) + ' / ' + steps.length;
+      var label = last ? (en ? 'Back to home' : 'Revenir à l’accueil') : (en ? 'Next step' : 'Étape suivante');
+      var count = (en ? 'Step ' : 'Étape ') + (current + 1) + ' / ' + steps.length;
+      if (bbLabel) bbLabel.textContent = label;
+      if (bbCount) bbCount.textContent = count;
+      bbNext.setAttribute('aria-label', label + ' — ' + count);
     }
   }
 
@@ -82,8 +88,14 @@
   chips.forEach(function (c, k) {
     c.addEventListener('click', function (e) {
       e.preventDefault();
+      hashLock = false;
       openStep(k);
     });
+  });
+
+  steps.forEach(function (d) {
+    var summary = d.querySelector('summary');
+    if (summary) summary.addEventListener('click', function () { hashLock = false; });
   });
 
   // Bouton "suivant" de la bottom bar
@@ -91,7 +103,7 @@
 
   /* ---------- Scrollspy ---------- */
   function spy() {
-    if (!steps.length) return;
+    if (!steps.length || hashLock) return;
     var pos = window.scrollY + (header ? header.offsetHeight : 0) + 120;
     var idx = 0;
     steps.forEach(function (d, k) { if (d.offsetTop <= pos) idx = k; });
@@ -104,6 +116,7 @@
     var i = Math.min(steps.length - 1, Math.max(0, parseInt(m[1], 10) - 1));
     steps.forEach(function (d, k) { d.open = k === i; });
     current = i;
+    hashLock = true;
   }
 
   updateUI();

@@ -19,41 +19,46 @@
 <div class="reading-progress" aria-hidden="true"></div>
 
 <header class="topbar">
-  <a class="brand-link" href="../index.html" aria-label="Retour à l’accueil DIJ-apprentissage">
+  <a class="brand-link" href="../index.html">
     <img src="../assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
     <span class="brand">DIJ-apprentissage<span>Guides des postes de travail</span></span>
   </a>
-  <span class="home-hint">Accueil</span>
-  <button type="button" class="lang-toggle lang-mini" data-lang="en" onclick="setLang(window.DIJ.lang === 'en' ? 'fr' : 'en')">EN</button>
+  <a class="home-hint" href="../index.html">Accueil</a>
+  <button type="button" class="lang-toggle lang-mini" data-lang="en" aria-label="EN — Passer en anglais" title="Passer en anglais" onclick="setLang(window.DIJ.lang === 'en' ? 'fr' : 'en')">EN</button>
 </header>
 
 <main id="contenu">
+  <a class="back-link" href="../index.html">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+    Tous les postes
+  </a>
   <section class="banner">
     <span class="tag">Poste 03</span>
     <h1>Découpe cisaille</h1>
+    <p class="banner-meta"><span>5 étapes</span><span aria-hidden="true">·</span><span>Guide étape par étape</span></p>
   </section>
 
-  <figure>
+  <figure class="guide-hero">
     <img src="../assets/cisaille-vue-ensemble.jpg" width="4" height="3" alt="Vue d'ensemble de la cisaille électrique" loading="eager" fetchpriority="high" decoding="async">
     <figcaption>Vue d'ensemble de la cisaille électrique.</figcaption>
   </figure>
 
   <!-- Étape 1 -->
-  
+
   <nav class="steps-toc" aria-label="Sommaire des étapes">
     <p class="toc-label">Sommaire — 5 étapes</p>
     <ol class="toc-chips">
-      <li><a class="toc-chip" href="#etape-1"><span class="n">1</span><span class="t">Mise en place de la pièce</span></a></li>
-      <li><a class="toc-chip" href="#etape-2"><span class="n">2</span><span class="t">Équipements de sécurité</span></a></li>
-      <li><a class="toc-chip" href="#etape-3"><span class="n">3</span><span class="t">Mise en route de la machine</span></a></li>
-      <li><a class="toc-chip" href="#etape-4"><span class="n">4</span><span class="t">Découpe</span></a></li>
-      <li><a class="toc-chip" href="#etape-5"><span class="n">5</span><span class="t">Arrêt de la machine</span></a></li>
+      <li><a class="toc-chip" href="#etape-1" aria-controls="etape-1" aria-current="step"><span class="n">1</span><span class="t">Mise en place de la pièce</span></a></li>
+      <li><a class="toc-chip" href="#etape-2" aria-controls="etape-2"><span class="n">2</span><span class="t">Équipements de sécurité</span></a></li>
+      <li><a class="toc-chip" href="#etape-3" aria-controls="etape-3"><span class="n">3</span><span class="t">Mise en route de la machine</span></a></li>
+      <li><a class="toc-chip" href="#etape-4" aria-controls="etape-4"><span class="n">4</span><span class="t">Découpe</span></a></li>
+      <li><a class="toc-chip" href="#etape-5" aria-controls="etape-5"><span class="n">5</span><span class="t">Arrêt de la machine</span></a></li>
     </ol>
   </nav>
 <details class="step" id="etape-1" open>
     <summary>
       <span class="step-num">1</span>
-      
+
 <span class="step-title">Mise en place de la pièce</span>
       <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </summary>
@@ -88,7 +93,7 @@
         </span>
         <div class="ppe-text">
           <strong>Équipements de protection obligatoires</strong>
-         
+
  <ul>
             <li>Chaussures de sécurité</li>
             <li>Lunettes de protection</li>
@@ -134,7 +139,7 @@
       <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </summary>
     <div class="step-body">
-      <p>Pour lancer la découpe, appuyez sur la <strong>pédale</strong> et maintenez-la enfoncée&nbsp;: la machine découpe tant que 
+      <p>Pour lancer la découpe, appuyez sur la <strong>pédale</strong> et maintenez-la enfoncée&nbsp;: la machine découpe tant que
 la pédale est actionnée.</p>
 
       <figure>
@@ -174,10 +179,10 @@ la pédale est actionnée.</p>
 </footer>
 
 
-<div class="bottombar" role="navigation" aria-label="Navigation du guide">
+<nav class="bottombar" aria-label="Navigation du guide">
   <a class="bb-btn bb-home" href="../index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg> Autre poste</a>
-  <button class="bb-btn primary bb-next" type="button"><span><span class="bb-next-label">Étape suivante</span> <span class="bb-step">Étape 1 / 5</span></span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-</div>
+  <button class="bb-btn primary bb-next" type="button" aria-label="Navigation entre les étapes"><span><span class="bb-next-label">Étape suivante</span> <span class="bb-step" aria-live="polite">Étape 1 / 5</span></span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</nav>
 
 <script src="../i18n.js"></script>
 <script src="../app.js"></script>
