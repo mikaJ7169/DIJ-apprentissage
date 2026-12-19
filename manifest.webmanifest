@@ -7,8 +7,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f2f4f8",
-  "theme_color": "#0057A4",
+  "background_color": "#F4F7F9",
+  "theme_color": "#0157A4",
   "icons": [
     {
       "src": "assets/logo-dijeau.png",

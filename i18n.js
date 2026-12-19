@@ -256,6 +256,7 @@ window.DIJ_I18N["Langue :"] = "Language:";
 
 Object.assign(window.DIJ_I18N, {
   "Choisissez votre poste": "Choose your workstation",
+  "Postes": "Stations",
   "Tous les postes": "All workstations",
   "Guide étape par étape": "Step-by-step guide",
   "En cours de rédaction": "Being written",

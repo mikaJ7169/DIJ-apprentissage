@@ -1,7 +1,7 @@
-/* DIJ-apprentissage — service worker v7
+/* DIJ-apprentissage — service worker v8
    Stratégie : network-first pour les pages HTML (contenu toujours à jour),
    cache-first pour les assets statiques (CSS, JS, images, fonts). */
-var CACHE = 'dij-v7';
+var CACHE = 'dij-v8';
 var PRECACHE = [
   './',
   './index.html',
