@@ -2,7 +2,7 @@
    - header + barre de progression
    - accordéon exclusif (une seule étape ouverte)
    - sommaire des étapes (pastilles en haut de page)
-   - bottom bar : « Postes » + « Étape suivante — Étape X / N »
+   - bottom bar : « Autre poste » + « Étape suivante — Étape X / N »
    - service worker (hors-ligne)
 */
 (function () {
@@ -27,8 +27,6 @@
   if (!steps.length) { onScroll(); registerSW(); return; }
 
   var chips = Array.prototype.slice.call(document.querySelectorAll('.toc-chip'));
-  var tocLabel = document.querySelector('.toc-label');
-  var bbHome = document.querySelector('.bottombar .bb-home');
   var bbNext = document.querySelector('.bottombar .bb-next');
   var bbLabel = bbNext ? bbNext.querySelector('.bb-next-label') : null;
   var bbCount = bbNext ? bbNext.querySelector('.bb-step') : null;
@@ -57,26 +55,18 @@
     return a ? a.getAttribute('href') : '../index.html';
   }
 
-  function stepTitle(i) {
-    var title = steps[i].querySelector('.step-title');
-    return title ? title.textContent : '';
-  }
-
   function updateUI() {
-    var en = window.DIJ && window.DIJ.lang === 'en';
-    var count = (en ? 'Step ' : 'Étape ') + (current + 1) + ' / ' + steps.length;
     chips.forEach(function (c, k) {
       c.classList.toggle('active', k === current);
       c.classList.toggle('done', k < current);
-      c.setAttribute('aria-label', (k + 1) + ' ' + stepTitle(k));
       if (k === current) c.setAttribute('aria-current', 'step');
       else c.removeAttribute('aria-current');
     });
-    if (tocLabel) tocLabel.textContent = count + ' — ' + stepTitle(current);
-    if (bbHome) bbHome.setAttribute('aria-label', en ? 'Stations — choose another station' : 'Postes — choisir un autre poste');
     if (bbNext) {
       var last = current >= steps.length - 1;
-      var label = last ? (en ? 'Home' : 'Accueil') : (en ? 'Next step' : 'Étape suivante');
+      var en = window.DIJ && window.DIJ.lang === 'en';
+      var label = last ? (en ? 'Back to home' : 'Revenir à l’accueil') : (en ? 'Next step' : 'Étape suivante');
+      var count = (en ? 'Step ' : 'Étape ') + (current + 1) + ' / ' + steps.length;
       if (bbLabel) bbLabel.textContent = label;
       if (bbCount) bbCount.textContent = count;
       bbNext.setAttribute('aria-label', label + ' — ' + count);
