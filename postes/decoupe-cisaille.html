@@ -5,44 +5,60 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#16A085">
 <meta name="description" content="Guide du poste Découpe cisaille chez Dijeau Adaptations&nbsp;: mise en place, EPI, mise en route, découpe et arrêt.">
-<title>Découpe cisaille — Guide du poste de travail | DIJ-aprentissage</title>
+<title>Découpe cisaille — Guide du poste de travail | DIJ-apprentissage</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="manifest" href="../manifest.webmanifest">
 <link rel="stylesheet" href="../style.css">
 <style>:root { --poste-color: #16A085; --poste-color-dark: #0f7a64; --poste-color-tint: #e6f6f2; }</style>
 <link rel="icon" type="image/png" href="../assets/logo-dijeau.png">
 </head>
-<body>
+<body class="has-bottombar">
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 <div class="reading-progress" aria-hidden="true"></div>
 
 <header class="topbar">
-  <img src="../assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
-  <div class="brand">DIJ-aprentissage<span>Guides des postes de travail</span></div>
+  <a class="brand-link" href="../index.html">
+    <img src="../assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
+    <span class="brand">DIJ-apprentissage<span>Guides des postes de travail</span></span>
+  </a>
+  <a class="home-hint" href="../index.html">Accueil</a>
+  <button type="button" class="lang-toggle lang-mini" data-lang="en" aria-label="EN — Passer en anglais" title="Passer en anglais" onclick="setLang(window.DIJ.lang === 'en' ? 'fr' : 'en')">EN</button>
 </header>
 
 <main id="contenu">
-  <a class="back-top" href="../index.html">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
-    Choisir un autre poste
+  <a class="back-link" href="../index.html">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+    Tous les postes
   </a>
-
   <section class="banner">
     <span class="tag">Poste 03</span>
     <h1>Découpe cisaille</h1>
+    <p class="banner-meta"><span>5 étapes</span><span aria-hidden="true">·</span><span>Guide étape par étape</span></p>
   </section>
 
-  <figure>
-    <img src="../assets/cisaille-vue-ensemble.jpg" alt="Vue d'ensemble de la cisaille électrique" loading="lazy">
+  <figure class="guide-hero">
+    <img src="../assets/cisaille-vue-ensemble.jpg" width="4" height="3" alt="Vue d'ensemble de la cisaille électrique" loading="eager" fetchpriority="high" decoding="async">
     <figcaption>Vue d'ensemble de la cisaille électrique.</figcaption>
   </figure>
 
   <!-- Étape 1 -->
-  <details class="step" open>
+
+  <nav class="steps-toc" aria-label="Sommaire des étapes">
+    <p class="toc-label">Sommaire — 5 étapes</p>
+    <ol class="toc-chips">
+      <li><a class="toc-chip" href="#etape-1" aria-controls="etape-1" aria-current="step"><span class="n">1</span><span class="t">Mise en place de la pièce</span></a></li>
+      <li><a class="toc-chip" href="#etape-2" aria-controls="etape-2"><span class="n">2</span><span class="t">Équipements de sécurité</span></a></li>
+      <li><a class="toc-chip" href="#etape-3" aria-controls="etape-3"><span class="n">3</span><span class="t">Mise en route de la machine</span></a></li>
+      <li><a class="toc-chip" href="#etape-4" aria-controls="etape-4"><span class="n">4</span><span class="t">Découpe</span></a></li>
+      <li><a class="toc-chip" href="#etape-5" aria-controls="etape-5"><span class="n">5</span><span class="t">Arrêt de la machine</span></a></li>
+    </ol>
+  </nav>
+<details class="step" id="etape-1" open>
     <summary>
       <span class="step-num">1</span>
-      
+
 <span class="step-title">Mise en place de la pièce</span>
       <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </summary>
@@ -50,21 +66,21 @@
       <p>Pour découper une tôle ou une plaque de bois/isorel, positionnez d'abord votre pièce pour que le trait de coupe soit aligné avec la lame.</p>
 
       <figure>
-        <img src="../assets/cisaille-lame.jpg" alt="Zone de coupe&nbsp;: rainure et serre-tôle de la cisaille" loading="lazy">
+        <img src="../assets/cisaille-lame.jpg" width="4" height="3" alt="Zone de coupe&nbsp;: rainure et serre-tôle de la cisaille" loading="lazy" decoding="async">
         <figcaption>La zone de coupe&nbsp;: rainure de guidage et serre-tôle.</figcaption>
       </figure>
 
       <p>Vous pouvez vérifier l'alignement le long de la lame avec une règle ou un morceau de tôle, en regardant depuis le dessus de la machine.</p>
 
       <figure>
-        <img src="../assets/cisaille-regle-alignement.jpg" alt="Vérification de l'alignement avec une règle depuis le dessus de la machine" loading="lazy">
+        <img src="../assets/cisaille-regle-alignement.jpg" width="4" height="3" alt="Vérification de l'alignement avec une règle depuis le dessus de la machine" loading="lazy" decoding="async">
         <figcaption>Vérification de l'alignement à la règle depuis le dessus.</figcaption>
       </figure>
     </div>
   </details>
 
   <!-- Étape 2 -->
-  <details class="step">
+  <details class="step" id="etape-2">
     <summary>
       <span class="step-num">2</span>
       <span class="step-title">Équipements de sécurité</span>
@@ -77,7 +93,7 @@
         </span>
         <div class="ppe-text">
           <strong>Équipements de protection obligatoires</strong>
-         
+
  <ul>
             <li>Chaussures de sécurité</li>
             <li>Lunettes de protection</li>
@@ -90,7 +106,7 @@
   </details>
 
   <!-- Étape 3 -->
-  <details class="step">
+  <details class="step" id="etape-3">
     <summary>
       <span class="step-num">3</span>
       <span class="step-title">Mise en route de la machine</span>
@@ -100,14 +116,14 @@
       <p>Désactivez l'arrêt d'urgence (tournez le bouton pour le réarmer).</p>
 
       <figure>
-        <img src="../assets/cisaille-arret-urgence.jpg" alt="Bouton d'arrêt d'urgence de la cisaille" loading="lazy">
+        <img src="../assets/cisaille-arret-urgence.jpg" width="4" height="3" alt="Bouton d'arrêt d'urgence de la cisaille" loading="lazy" decoding="async">
         <figcaption>Le bouton d'arrêt d'urgence — à réarmer avant la mise en route.</figcaption>
       </figure>
 
       <p>Appuyez sur le bouton <strong>marche</strong>.</p>
 
       <figure>
-        <img src="../assets/cisaille-sectionneur.jpg" alt="Coffret électrique avec sectionneur, voyant et boutons de commande" loading="lazy">
+        <img src="../assets/cisaille-sectionneur.jpg" width="4" height="3" alt="Coffret électrique avec sectionneur, voyant et boutons de commande" loading="lazy" decoding="async">
         <figcaption>Le coffret électrique&nbsp;: sectionneur, voyant et boutons de commande.</figcaption>
       </figure>
 
@@ -116,18 +132,18 @@
   </details>
 
   <!-- Étape 4 -->
-  <details class="step">
+  <details class="step" id="etape-4">
     <summary>
       <span class="step-num">4</span>
       <span class="step-title">Découpe</span>
       <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </summary>
     <div class="step-body">
-      <p>Pour lancer la découpe, appuyez sur la <strong>pédale</strong> et maintenez-la enfoncée&nbsp;: la machine découpe tant que 
+      <p>Pour lancer la découpe, appuyez sur la <strong>pédale</strong> et maintenez-la enfoncée&nbsp;: la machine découpe tant que
 la pédale est actionnée.</p>
 
       <figure>
-        <img src="../assets/cisaille-boutons.jpg" alt="Boîtier de commande&nbsp;: bouton marche et bouton arrêt" loading="lazy">
+        <img src="../assets/cisaille-boutons.jpg" width="4" height="3" alt="Boîtier de commande&nbsp;: bouton marche et bouton arrêt" loading="lazy" decoding="async">
         <figcaption>Le boîtier de commande&nbsp;: marche (noir) et arrêt (rouge).</figcaption>
       </figure>
 
@@ -139,7 +155,7 @@ la pédale est actionnée.</p>
   </details>
 
   <!-- Étape 5 -->
-  <details class="step">
+  <details class="step" id="etape-5">
     <summary>
       <span class="step-num">5</span>
       <span class="step-title">Arrêt de la machine</span>
@@ -150,37 +166,25 @@ la pédale est actionnée.</p>
       <p>Appuyez sur le bouton <strong>arrêt</strong> (situé sous le bouton marche), puis réactivez l'arrêt d'urgence.</p>
 
       <figure>
-        <img src="../assets/cisaille-sectionneur.jpg" alt="Coffret électrique de la cisaille&nbsp;: bouton arrêt et sectionneur" loading="lazy">
+        <img src="../assets/cisaille-sectionneur.jpg" width="4" height="3" alt="Coffret électrique de la cisaille&nbsp;: bouton arrêt et sectionneur" loading="lazy" decoding="async">
         <figcaption>Le bouton arrêt et le sectionneur, sur le coffret électrique.</figcaption>
       </figure>
     </div>
   </details>
 
-  <a class="back-top" href="../index.html" style="margin-top:var(--space-6)">
-    <svg width="16" height=
-"16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
-    Choisir un autre poste
-  </a>
-</main>
+  </main>
 
 <footer class="site-footer">
-  DIJ-aprentissage — Site interne destiné aux intérimaires · Dijeau Adaptations
+  DIJ-apprentissage — site interne destiné aux intérimaires · Dijeau Adaptations
 </footer>
 
-<script>
-(function () {
-  var header = document.querySelector('.topbar');
-  var bar = document.querySelector('.reading-progress');
-  var onScroll = function () {
-    if (window.scrollY > 8) header.classList.add('scrolled');
-    else header.classList.remove('scrolled');
-    var h = document.documentElement;
-    var max = h.scrollHeight - h.clientHeight;
-    if (bar && max > 0) bar.style.width = (window.scrollY / max * 100) + '%';
-  };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-})();
-</script>
+
+<nav class="bottombar" aria-label="Navigation du guide">
+  <a class="bb-btn bb-home" href="../index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg> Autre poste</a>
+  <button class="bb-btn primary bb-next" type="button" aria-label="Navigation entre les étapes"><span><span class="bb-next-label">Étape suivante</span> <span class="bb-step" aria-live="polite">Étape 1 / 5</span></span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</nav>
+
+<script src="../i18n.js"></script>
+<script src="../app.js"></script>
 </body>
 </html>

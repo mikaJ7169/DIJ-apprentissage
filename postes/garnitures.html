@@ -5,48 +5,63 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#E67E22">
 <meta name="description" content="Guide du poste Garnitures chez Dijeau Adaptations&nbsp;: choix du gabarit, découpe, collage et installation.">
-<title>Garnitures — Guide du poste de travail | DIJ-aprentissage</title>
+<title>Garnitures — Guide du poste de travail | DIJ-apprentissage</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="manifest" href="../manifest.webmanifest">
 <link rel="stylesheet" href="../style.css">
-<style>:root { --poste-color: #E67E22; --poste-color-dark: #ca6a1a; --poste-color-tint: #fef0e6; }</style>
+<style>:root { --poste-color: #E67E22; --poste-color-dark: #A85410; --poste-color-tint: #fef0e6; }</style>
 <link rel="icon" type="image/png" href="../assets/logo-dijeau.png">
 </head>
-<body>
+<body class="has-bottombar">
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 <div class="reading-progress" aria-hidden="true"></div>
 
 <header class="topbar">
-  <img src="../assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
-  <div class="brand">DIJ-aprentissage<span>Guides des postes de travail</span></div>
+  <a class="brand-link" href="../index.html">
+    <img src="../assets/logo-dijeau.png" alt="Logo Dijeau Adaptations">
+    <span class="brand">DIJ-apprentissage<span>Guides des postes de travail</span></span>
+  </a>
+  <a class="home-hint" href="../index.html">Accueil</a>
+  <button type="button" class="lang-toggle lang-mini" data-lang="en" aria-label="EN — Passer en anglais" title="Passer en anglais" onclick="setLang(window.DIJ.lang === 'en' ? 'fr' : 'en')">EN</button>
 </header>
 
 <main id="contenu">
-  <a class="back-top" href="../index.html">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
-    Choisir un autre poste
+  <a class="back-link" href="../index.html">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+    Tous les postes
   </a>
-
   <section class="banner">
     <span class="tag">Poste 01</span>
     <h1>Garnitures</h1>
+    <p class="banner-meta"><span>5 étapes</span><span aria-hidden="true">·</span><span>Guide étape par étape</span></p>
   </section>
 
   <!-- Étape 1 -->
-  <details class="step" open>
+
+  <nav class="steps-toc" aria-label="Sommaire des étapes">
+    <p class="toc-label">Sommaire — 5 étapes</p>
+    <ol class="toc-chips">
+      <li><a class="toc-chip" href="#etape-1" aria-controls="etape-1" aria-current="step"><span class="n">1</span><span class="t">Choix du gabarit</span></a></li>
+      <li><a class="toc-chip" href="#etape-2" aria-controls="etape-2"><span class="n">2</span><span class="t">Découpe de l'isorel ou du bois</span></a></li>
+      <li><a class="toc-chip" href="#etape-3" aria-controls="etape-3"><span class="n">3</span><span class="t">Découpe de la garniture</span></a></li>
+      <li><a class="toc-chip" href="#etape-4" aria-controls="etape-4"><span class="n">4</span><span class="t">Collage</span></a></li>
+      <li><a class="toc-chip" href="#etape-5" aria-controls="etape-5"><span class="n">5</span><span class="t">Installation dans le véhicule</span></a></li>
+    </ol>
+  </nav>
+<details class="step" id="etape-1" open>
     <summary>
       <span class="step-num">1</span>
       <span class="step-title">Choix du gabarit</span>
-      <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6
- 9l6 6 6-6"/></svg>
+      <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </summary>
     <div class="step-body">
       <p>Rendez-vous dans la zone de stockage des gabarits et aidez-vous du tableau ci-dessous pour trouver celui qu'il vous faut.</p>
       <p>La <strong>référence</strong> de chaque gabarit est indiquée sur <strong>l'étiquette située en bas du gabarit</strong>.</p>
 
-      <figure>
-        <img src="../assets/zone-gabarits.jpg" alt="Zone de stockage des gabarits, avec étiquettes de référence" loading="lazy">
+      <figure class="guide-hero">
+        <img src="../assets/zone-gabarits.jpg" width="3" height="4" alt="Zone de stockage des gabarits, avec étiquettes de référence" loading="eager" fetchpriority="high" decoding="async">
         <figcaption>La zone de stockage des gabarits — chaque emplacement porte sa référence.</figcaption>
       </figure>
 
@@ -62,15 +77,15 @@
         <table class="data">
           <thead><tr><th>Segment</th><th>Exemple</th><th>Signification</th></tr></thead>
           <tbody>
-            <tr><td>Marque (3 ou 4 lettres)</td><td class="ref">STEL</td><td>STEL = Stellantis · REN = Renault · FOR = Ford</td></tr>
-            <tr><td>N° d'emplacement (1 chiffre)</td><td class="ref">2</td><td>Numéro du rangement dans la zone</td></tr>
-            <tr><td>Zone d'habillage (1 lettre)</td><td class="ref">L</td><td>P = plancher · L = latéral</td></tr>
-            <tr><td>N° de slot (2 chiffres)</td><td class="ref">05</td><td>Position du gabarit dans l'emplacement</td></tr>
+            <tr><td data-label="Segment">Marque (3 ou 4 lettres)</td><td class="ref" data-label="Exemple">STEL</td><td data-label="Signification">STEL = Stellantis · REN = Renault · FOR = Ford</td></tr>
+            <tr><td data-label="Segment">N° d'emplacement (1 chiffre)</td><td class="ref" data-label="Exemple">2</td><td data-label="Signification">Numéro du rangement dans la zone</td></tr>
+            <tr><td data-label="Segment">Zone d'habillage (1 lettre)</td><td class="ref" data-label="Exemple">L</td><td data-label="Signification">P = plancher · L = latéral</td></tr>
+            <tr><td data-label="Segment">N° de slot (2 chiffres)</td><td class="ref" data-label="Exemple">05</td><td data-label="Signification">Position du gabarit dans l'emplacement</td></tr>
           </tbody>
         </table>
       </div>
 
-     
+
  <h3>Inventaire des gabarits</h3>
       <p>Le tableau complet des gabarits est disponible dans le fichier Excel à télécharger ci-dessous. Ouvrez-le pour trouver la référence correspondant à la zone à habiller.</p>
 
@@ -78,28 +93,28 @@
         <table class="data">
           <thead><tr><th>Référence</th><th>Zone à habiller</th><th>Spécificité</th></tr></thead>
           <tbody>
-            <tr><td class="ref">STEL 1-P01</td><td>Plancher avant gauche/droite</td><td></td></tr>
-            <tr><td class="ref">STEL 1-P02</td><td>Plancher arrière gauche/droite</td><td></td></tr>
-            <tr><td class="ref">STEL 1-P03</td><td>Plancher avant gauche/droite</td><td></td></tr>
-            <tr><td class="ref">STEL 2-L01</td><td>Arrière gauche haut</td><td></td></tr>
-            <tr><td class="ref">STEL 2-L02</td><td>Arrière gauche/droite milieu</td><td>Orléan</td></tr>
-            <tr><td class="ref">STEL 2-L03</td><td>Arrière droit haut</td><td></td></tr>
-            <tr><td class="ref">STEL 2-L04</td><td>Arrière droit haut</td><td></td></tr>
-            <tr><td class="ref">STEL 2-L05</td><td>Avant gauche</td><td></td></tr>
-            <tr><td class="ref">STEL 2-L06</td><td>Avant gauche bas</td><td></td></tr>
-            <tr><td class="ref">STEL 2-L07</td><td>Avant gauche haut</td><td></td></tr>
-            <tr><td class="ref">STEL 2-L08</td><td>Passage climatisation</td><td></td></tr>
-            <tr><td class="ref">STEL 2-L09</td><td>Passage de roue gauche/droite</td><td></td></tr>
-            <tr><td class="ref">STEL 2-L10</td><td>Passage de roue gauche/droite</td><td>Tribus</td></tr>
-            <tr><td class="ref">STEL 2-L11</td><td>Passage de roue gauche/droite</td><td>Orléan</td></tr>
-            <tr><td class="ref">STEL 2-L12</td><td>Porte arrière haut gauche/droite</td><td></td></tr>
-            <tr><td class="ref">STEL 2-L13</td><td>Porte latérale haut</td><td></td></tr>
-            <tr><td class="ref">STEL 2-L14</td><td>Passage de roue gauche/droite</td><td>Orléan</td></tr>
-            <tr><td class="ref">REN 3-L01</td><td>Gauche droite</td><td></td></tr>
-            <tr><td class="ref">REN 3-L02</td><td>Passage sortie climatisation</td><td></td></tr>
-            <tr><td class="ref">REN 3-L03</td><td>Porte arrière droite</td><td></td></tr>
-            <tr><td class="ref">FOR 4-L01</td><td>Marche</td><td>Découpe marche</td></tr>
-            <tr><td class="ref">FOR 4-P01</td><td>Sol</td><td>Gabarit perçage</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 1-P01</td><td data-label="Zone à habiller">Plancher avant gauche/droite</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 1-P02</td><td data-label="Zone à habiller">Plancher arrière gauche/droite</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 1-P03</td><td data-label="Zone à habiller">Plancher avant gauche/droite</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L01</td><td data-label="Zone à habiller">Arrière gauche haut</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L02</td><td data-label="Zone à habiller">Arrière gauche/droite milieu</td><td data-label="Spécificité">Orléan</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L03</td><td data-label="Zone à habiller">Arrière droit haut</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L04</td><td data-label="Zone à habiller">Arrière droit haut</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L05</td><td data-label="Zone à habiller">Avant gauche</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L06</td><td data-label="Zone à habiller">Avant gauche bas</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L07</td><td data-label="Zone à habiller">Avant gauche haut</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L08</td><td data-label="Zone à habiller">Passage climatisation</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L09</td><td data-label="Zone à habiller">Passage de roue gauche/droite</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L10</td><td data-label="Zone à habiller">Passage de roue gauche/droite</td><td data-label="Spécificité">Tribus</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L11</td><td data-label="Zone à habiller">Passage de roue gauche/droite</td><td data-label="Spécificité">Orléan</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L12</td><td data-label="Zone à habiller">Porte arrière haut gauche/droite</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L13</td><td data-label="Zone à habiller">Porte latérale haut</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L14</td><td data-label="Zone à habiller">Passage de roue gauche/droite</td><td data-label="Spécificité">Orléan</td></tr>
+            <tr><td class="ref" data-label="Référence">REN 3-L01</td><td data-label="Zone à habiller">Gauche/droite</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">REN 3-L02</td><td data-label="Zone à habiller">Passage sortie climatisation</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">REN 3-L03</td><td data-label="Zone à habiller">Porte arrière droite</td><td data-label="Spécificité"></td></tr>
+            <tr><td class="ref" data-label="Référence">FOR 4-L01</td><td data-label="Zone à habiller">Marche</td><td data-label="Spécificité">Découpe marche</td></tr>
+            <tr><td class="ref" data-label="Référence">FOR 4-P01</td><td data-label="Zone à habiller">Sol</td><td data-label="Spécificité">Gabarit perçage</td></tr>
           </tbody>
         </table>
       </div>
@@ -117,7 +132,7 @@
   </details>
 
   <!-- Étape 2 -->
-  <details class="step">
+  <details class="step" id="etape-2">
     <summary>
       <span class="step-num">2</span>
       <span class="step-title">Découpe de l'isorel ou du bois</span>
@@ -130,7 +145,7 @@
 </p>
 
       <figure>
-        <img src="../assets/etape2-tracage-feutre.jpg" alt="Tracé du contour du gabarit au feutre sur la plaque" loading="lazy">
+        <img src="../assets/etape2-tracage-feutre.jpg" width="4" height="3" alt="Tracé du contour du gabarit au feutre sur la plaque" loading="lazy" decoding="async">
         <figcaption>Tracé du contour au feutre sur la plaque d'isorel.</figcaption>
       </figure>
 
@@ -140,7 +155,7 @@
       </div>
 
       <figure>
-        <img src="../assets/etape2-forme-a-ne-pas-tracer.jpg" alt="Forme oblongue à ne pas tracer&nbsp;: continuer la ligne droite" loading="lazy">
+        <img src="../assets/etape2-forme-a-ne-pas-tracer.jpg" width="4" height="3" alt="Forme oblongue à ne pas tracer&nbsp;: continuer la ligne droite" loading="lazy" decoding="async">
         <figcaption>Cette fente oblongue (accroche de rangement) ne doit pas être tracée.</figcaption>
       </figure>
 
@@ -162,11 +177,11 @@
         </div>
       </div>
 
-      <p>Prenez une <strong>scie lame</strong> (scie sabre) et raccordez-la au circuit d'air comprimé.</p>
+      <p>Prenez une <strong>scie à lame</strong> (scie sabre) et raccordez-la au circuit d'air comprimé.</p>
 
       <figure>
-        <img src="../assets/etape2-scie-lame.jpg" alt="Scie lame à raccorder au circuit d'air comprimé" loading="lazy">
-        <figcaption>La scie lame, raccordée au circuit d'air comprimé.</figcaption>
+        <img src="../assets/etape2-scie-lame.jpg" width="4" height="3" alt="Scie à lame à raccorder au circuit d'air comprimé" loading="lazy" decoding="async">
+        <figcaption>La scie à lame, raccordée au circuit d'air comprimé.</figcaption>
       </figure>
 
       <p>Actionnez la gâchette pour démarrer la scie, puis découpez en suivant le contour tracé.</p>
@@ -177,48 +192,116 @@
       </div>
 
       <figure>
-        <img src="../assets/etape2-mains-trajectoire.jpg" alt="Découpe en cours&nbsp;: mains à l'écart de la trajectoire de la lame" loading="lazy">
+        <img src="../assets/etape2-mains-trajectoire.jpg" width="3" height="4" alt="Découpe en cours&nbsp;: mains à l'écart de la trajectoire de la lame" loading="lazy" decoding="async">
         <figcaption>Position des mains pendant la découpe&nbsp;: toujours à l'écart de la lame.</figcaption>
       </figure>
 
       <p><strong>Découpe de cercles&nbsp;:</strong> pour découper des cercles à l'intérieur du contour (ex. gabarit <span class="ref">STEL 2-L08</span>), utilisez une <strong>scie à cloche</strong> au diamètre adapté.</p>
       <p><strong>Pour aller plus vite&nbsp;:</strong> pour des découpes en ligne droite, vous pouvez utiliser la cisaille.</p>
-      <p><a class="btn btn-secondary" href="decoupe-cisaille.html">Voir le guide Découpe cisaille</a></p>
+      <p><a class="btn" href="decoupe-cisaille.html">Voir le guide Découpe cisaille</a></p>
+      <p>Après la découpe de l'isorel, <strong>testez si la pièce passe correctement à son emplacement</strong>.</p>
 
       <div class="alert-info">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1=
-"8" x2="12.01" y2="8"/></svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
         <span>Une fois la découpe terminée, rangez le gabarit à son emplacement en vous basant sur sa référence (voir étape 1).</span>
       </div>
     </div>
   </details>
 
   <!-- Étape 3 -->
-  <details class="step">
+  <details class="step" id="etape-3">
     <summary>
       <span class="step-num">3</span>
       <span class="step-title">Découpe de la garniture</span>
       <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </summary>
     <div class="step-body">
-      <div class="placeholder">Contenu de cette étape à compléter par le responsable de poste.</div>
+      <p>Se rendre à <strong>l'étage</strong> et prendre la <strong>garniture qui convient</strong> avec l'habillage voulu (voir le tableau ci-dessous).</p>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>Référence</th><th>Zone à habiller</th><th>Type de garniture</th></tr></thead>
+          <tbody>
+            <tr><td class="ref" data-label="Référence">STEL 1-P01</td><td data-label="Zone à habiller">Plancher avant gauche/droite</td><td data-label="Type de garniture">Non précisé (plancher)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 1-P02</td><td data-label="Zone à habiller">Plancher arrière gauche/droite</td><td data-label="Type de garniture">Non précisé (plancher)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 1-P03</td><td data-label="Zone à habiller">Plancher avant gauche/droite</td><td data-label="Type de garniture">Non précisé (plancher)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L01</td><td data-label="Zone à habiller">Arrière gauche haut</td><td data-label="Type de garniture">Moquette grise claire (garniture haute)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L02</td><td data-label="Zone à habiller">Arrière gauche/droite milieu</td><td data-label="Type de garniture">Similicuir noir (garniture basse)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L03</td><td data-label="Zone à habiller">Arrière droit haut</td><td data-label="Type de garniture">Moquette grise claire (garniture haute)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L04</td><td data-label="Zone à habiller">Arrière droit haut</td><td data-label="Type de garniture">Moquette grise claire (garniture haute)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L05</td><td data-label="Zone à habiller">Avant gauche</td><td data-label="Type de garniture">Similicuir noir (garniture basse)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L06</td><td data-label="Zone à habiller">Avant gauche bas</td><td data-label="Type de garniture">Similicuir noir (garniture basse)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L07</td><td data-label="Zone à habiller">Avant gauche haut</td><td data-label="Type de garniture">Moquette grise claire (garniture haute)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L08</td><td data-label="Zone à habiller">Passage climatisation</td><td data-label="Type de garniture">Moquette grise claire (passage clim)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L09</td><td data-label="Zone à habiller">Passage de roue gauche/droite</td><td data-label="Type de garniture">Similicuir noir (passage de roue)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L10</td><td data-label="Zone à habiller">Passage de roue gauche/droite</td><td data-label="Type de garniture">Similicuir noir (passage de roue)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L11</td><td data-label="Zone à habiller">Passage de roue gauche/droite</td><td data-label="Type de garniture">Similicuir noir (passage de roue)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L12</td><td data-label="Zone à habiller">Porte arrière haut gauche/droite</td><td data-label="Type de garniture">Moquette noire (garniture de porte)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L13</td><td data-label="Zone à habiller">Porte latérale haut</td><td data-label="Type de garniture">Moquette noire (garniture de porte)</td></tr>
+            <tr><td class="ref" data-label="Référence">STEL 2-L14</td><td data-label="Zone à habiller">Passage de roue gauche/droite</td><td data-label="Type de garniture">Similicuir noir (passage de roue)</td></tr>
+            <tr><td class="ref" data-label="Référence">REN 3-L01</td><td data-label="Zone à habiller">Gauche/droite</td><td data-label="Type de garniture">Similicuir noir (garniture basse)</td></tr>
+            <tr><td class="ref" data-label="Référence">REN 3-L02</td><td data-label="Zone à habiller">Passage sortie climatisation</td><td data-label="Type de garniture">Moquette grise claire (passage clim)</td></tr>
+            <tr><td class="ref" data-label="Référence">REN 3-L03</td><td data-label="Zone à habiller">Porte arrière droite</td><td data-label="Type de garniture">Moquette noire (garniture de porte)</td></tr>
+            <tr><td class="ref" data-label="Référence">FOR 4-L01</td><td data-label="Zone à habiller">Marche</td><td data-label="Type de garniture">Non précisé</td></tr>
+            <tr><td class="ref" data-label="Référence">FOR 4-P01</td><td data-label="Zone à habiller">Sol</td><td data-label="Type de garniture">Non précisé (plancher)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Répartir la <strong>moquette</strong> sur la table.</p>
+      <figure>
+        <img src="../assets/garniture-moquette-table.jpg" width="4" height="3" alt="Moquette répartie à plat sur la table de travail" loading="lazy" decoding="async">
+        <figcaption>La moquette est étalée à plat sur la table.</figcaption>
+      </figure>
+      <p>Placer la <strong>pièce découpée précédemment</strong> dessus, et découper en <strong>forme rectangulaire</strong> autour de la pièce à environ <strong>3&nbsp;cm du bord</strong>, pour pouvoir replier derrière au moment de coller.</p>
     </div>
   </details>
 
   <!-- Étape 4 -->
-  <details class="step">
+  <details class="step" id="etape-4">
     <summary>
       <span class="step-num">4</span>
       <span class="step-title">Collage</span>
       <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </summary>
     <div class="step-body">
-      <div class="placeholder">Contenu de cette étape à compléter par le responsable de poste.</div>
+      <h3 class="sub">4.1 — Préparation du matériel</h3>
+      <p>Munissez-vous du <strong>spray à colle néoprène</strong> et de sa <strong>bonbonne</strong>, et branchez-la à une <strong>arrivée d'air</strong>.</p>
+      <figure>
+        <img src="../assets/collage-pistolet.jpg" alt="Pistolet à colle néoprène bleu (Kremlin HPA) en entier" loading="lazy">
+        <figcaption>Le spray à colle néoprène (pistolet bleu).</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/collage-bonbonne.jpg" alt="Bonbonne de colle néoprène avec manomètres et tuyaux" loading="lazy">
+        <figcaption>La bonbonne de colle néoprène, branchée à l'arrivée d'air.</figcaption>
+      </figure>
+
+      <h3 class="sub">4.2 — Mise en place</h3>
+      <p>Placez à plat sur une table en faisant attention de bien laisser <strong>vers le haut le bon côté à coller</strong>, et en <strong>écartant au maximum le tissu de l'isorel</strong> à coller — l'air peut déplacer le tissu ou le faire tomber de la table si les deux sont trop proches.</p>
+
+      <h3 class="sub">4.3 — Utilisation de la colle néoprène</h3>
+      <p>La colle néoprène nécessite d'en <strong>répartir sur les deux surfaces</strong> à coller ensemble, puis de la <strong>faire sécher 5 à 10 min</strong> avant de mettre en contact les deux surfaces.</p>
+
+      <h3 class="sub">4.4 — Utilisation du spray à colle</h3>
+      <p>Assurez-vous d'abord que la <strong>buse n'est pas encrassée</strong> : si c'est le cas, nettoyez-la avec un <strong>pinceau et du dissolvant</strong>.</p>
+      <figure>
+        <img src="../assets/collage-buse.jpg" alt="Gros plan sur la buse métallique du pistolet à colle" loading="lazy">
+        <figcaption>La buse du pistolet — à nettoyer si elle est encrassée.</figcaption>
+      </figure>
+      <p>Pour l'utiliser, placez le spray <strong>légèrement au-dessus de la surface à coller, à environ 30 à 50 cm</strong>. Appuyez sur la gâchette <strong>de manière mesurée</strong> : si le débit de colle est trop élevé, la buse a tendance à s'encrasser et la colle se répartit par « paquets », ce qui est à éviter car cela peut humidifier et être visible une fois collé.</p>
+      <figure>
+        <img src="../assets/collage-pulverisation-1.jpg" alt="Opérateur pulvérisant la colle sur un panneau" loading="lazy">
+        <figcaption>Répartition de la colle au spray, à 30–50 cm de la surface.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/collage-pulverisation-2.jpg" alt="Opérateur répartissant la colle néoprène sur la mousse" loading="lazy">
+        <figcaption>La colle doit être répartie uniformément, sans paquets.</figcaption>
+      </figure>
+      <p>Attendez <strong>5 à 10 min de séchage</strong>, puis mettez en contact les deux surfaces en <strong>plaquant l'isorel sur la garniture</strong> posée à plat sur la table.</p>
+      <p>Ensuite, mettez de la colle <strong>le long des bords de l'isorel</strong> avec le spray ou un pinceau pour pouvoir <strong>rabattre ce qui dépasse de garniture</strong>. Attendez à nouveau le séchage, puis rabattez les bords. Vous pouvez aussi <strong>prédécouper la garniture aux endroits avec des angles ou des arrondis</strong> pour éviter de se retrouver avec des plis à l'arrière.</p>
     </div>
   </details>
 
   <!-- Étape 5 -->
-  <details class="step">
+  <details class="step" id="etape-5">
     <summary>
       <span class="step-num">5</span>
       <span class="step-title">Installation dans le véhicule</span>
@@ -229,32 +312,19 @@
     </div>
   </details>
 
-  <a class="back-top" href="../index.html" style="margin-top:var(--space-6)">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
- aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
-    Choisir un autre poste
-  </a>
-</main>
+  </main>
 
 <footer class="site-footer">
-  DIJ-aprentissage — Site interne destiné aux intérimaires · Dijeau Adaptations
+  DIJ-apprentissage — site interne destiné aux intérimaires · Dijeau Adaptations
 </footer>
 
-<script>
-// Header : ombre au scroll + progression de lecture
-(function () {
-  var header = document.querySelector('.topbar');
-  var bar = document.querySelector('.reading-progress');
-  var onScroll = function () {
-    if (window.scrollY > 8) header.classList.add('scrolled');
-    else header.classList.remove('scrolled');
-    var h = document.documentElement;
-    var max = h.scrollHeight - h.clientHeight;
-    if (bar && max > 0) bar.style.width = (window.scrollY / max * 100) + '%';
-  };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-})();
-</script>
+
+<nav class="bottombar" aria-label="Navigation du guide">
+  <a class="bb-btn bb-home" href="../index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg> Autre poste</a>
+  <button class="bb-btn primary bb-next" type="button" aria-label="Navigation entre les étapes"><span><span class="bb-next-label">Étape suivante</span> <span class="bb-step" aria-live="polite">Étape 1 / 5</span></span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</nav>
+
+<script src="../i18n.js"></script>
+<script src="../app.js"></script>
 </body>
 </html>
