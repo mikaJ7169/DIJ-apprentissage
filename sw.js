@@ -1,13 +1,14 @@
-/* DIJ-apprentissage — service worker v7
+/* DIJ-apprentissage — service worker v8
    Stratégie : network-first pour les pages HTML (contenu toujours à jour),
    cache-first pour les assets statiques (CSS, JS, images, fonts). */
-var CACHE = 'dij-v7';
+var CACHE = 'dij-v8';
 var PRECACHE = [
   './',
   './index.html',
   './style.css',
   './app.js',
   './i18n.js',
+  './plieuse.js',
   './manifest.webmanifest',
   './postes/habillages.html',
   './postes/decoupe-plasma.html',
@@ -35,7 +36,7 @@ self.addEventListener('fetch', function (e) {
   var url = new URL(req.url);
 
   // Pages HTML : réseau d'abord, repli sur le cache
-  var isCode = url.pathname.endsWith('/app.js') || url.pathname.endsWith('/i18n.js') || url.pathname.endsWith('/sw.js') || url.pathname.endsWith('.webmanifest');
+  var isCode = url.pathname.endsWith('/app.js') || url.pathname.endsWith('/i18n.js') || url.pathname.endsWith('/plieuse.js') || url.pathname.endsWith('/sw.js') || url.pathname.endsWith('.webmanifest');
   if (req.mode === 'navigate' || url.pathname.endsWith('.html') || isCode) {
     e.respondWith(
       fetch(req).then(function (res) {
