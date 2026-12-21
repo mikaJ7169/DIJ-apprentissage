@@ -24,7 +24,7 @@ window.DIJ_I18N = {
  "Le QR code de votre poste": "Your workstation's QR code",
  "sans connexion": "offline",
  "Le QR code de votre poste vous amène directement sur sa page. Ce site fonctionne aussi sans connexion une fois ouvert une première fois — pratique en atelier.": "Your workstation's QR code takes you straight to its page. This site also works offline once it has been opened once — handy in the workshop.",
- "Garnitures": "Trim",
+ "Habillages": "Coverings",
  "Choix du gabarit, découpe isorel/bois, collage et installation dans le véhicule.": "Template selection, isorel/wood cutting, gluing and installation in the vehicle.",
  "5 étapes": "5 steps",
  "6 étapes": "6 steps",
@@ -35,7 +35,7 @@ window.DIJ_I18N = {
  "Mise en place de la pièce, EPI, mise en route, découpe et arrêt de la cisaille.": "Part positioning, PPE, startup, cutting and stopping the shear.",
  "Plieuse colonne": "Column bending machine",
  "Consignes de sécurité, réglages et pliage des tôles sur la plieuse colonne.": "Safety instructions, settings and sheet bending on the column bending machine.",
- "Garnitures — Guide du poste de travail | DIJ-apprentissage": "Trim — Workstation guide | DIJ-apprentissage",
+ "Habillages — Guide du poste de travail | DIJ-apprentissage": "Coverings — Workstation guide | DIJ-apprentissage",
  "Choix du gabarit": "Template selection",
  "Découpe de l'isorel ou du bois": "Cutting the isorel or wood",
  "Découpe de la garniture": "Cutting the trim",
@@ -246,6 +246,14 @@ window.DIJ_I18N = {
  "Consignes de sécurité": "Safety instructions",
  "Bonnes pratiques": "Best practices",
  "Vérifications avant de commencer": "Checks before starting"
+ "Placez l'habillage à son emplacement dans le véhicule, puis percez avec un foret de diamètre 3 mm à travers l'habillage et la tôle.": "Place the covering in its position in the vehicle, then drill with a 3 mm drill bit through the covering and the sheet metal.",
+ "Perçage à travers l'habillage et la tôle avec un foret de 3 mm.": "Drilling through the covering and the sheet metal with a 3 mm drill bit.",
+ "Opérateur perçant l'habillage et la tôle avec un foret de 3 mm": "Operator drilling the covering and the sheet metal with a 3 mm drill bit",
+ "Vissez maintenant une vis noire de diamètre 4,2 mm.": "Now screw in a black screw with a diameter of 4.2 mm.",
+ "Vissage d'une vis noire de 4,2 mm.": "Screwing in a black 4.2 mm screw.",
+ "Opérateur vissant une vis noire de 4,2 mm dans l'habillage": "Operator screwing a black 4.2 mm screw into the covering",
+ "Répétez l'opération de manière à avoir environ 5 ou 6 vis par habillage, voire plus si nécessaire.": "Repeat the operation to have about 5 or 6 screws per covering, or more if necessary.",
+
 };
 
 
