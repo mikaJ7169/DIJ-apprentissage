@@ -9,7 +9,7 @@ var PRECACHE = [
   './app.js',
   './i18n.js',
   './manifest.webmanifest',
-  './postes/garnitures.html',
+  './postes/habillages.html',
   './postes/decoupe-plasma.html',
   './postes/decoupe-cisaille.html',
   './postes/plieuse-colonne.html',
