@@ -284,6 +284,22 @@ Object.assign(window.DIJ_I18N, {
   "Non précisé": "Not specified"
 });
 
+window.DIJ_I18N["4.1 — Préparation du matériel"] = "4.1 — Preparing the equipment";
+window.DIJ_I18N["Munissez-vous du spray à colle néoprène et de sa bonbonne , et branchez-la à une arrivée d'air ."] = "Get the néoprène glue spray and its tank, and connect it to an air supply.";
+window.DIJ_I18N["Le spray à colle néoprène (pistolet bleu)."] = "The néoprène glue spray (blue gun).";
+window.DIJ_I18N["La bonbonne de colle néoprène, branchée à l'arrivée d'air."] = "The néoprène glue tank, connected to the air supply.";
+window.DIJ_I18N["4.2 — Mise en place"] = "4.2 — Setup";
+window.DIJ_I18N["Placez à plat sur une table en faisant attention de bien laisser vers le haut le bon côté à coller , et en écartant au maximum le tissu de l'isorel à coller — l'air peut déplacer le tissu ou le faire tomber de la table si les deux sont trop proches."] = "Lay it flat on a table, making sure the side to be glued faces up, and keep the fabric as far as possible from the isorel to be glued — the air can move the fabric or knock it off the table if they are too close.";
+window.DIJ_I18N["4.3 — Utilisation de la colle néoprène"] = "4.3 — Using néoprène glue";
+window.DIJ_I18N["La colle néoprène nécessite d'en répartir sur les deux surfaces à coller ensemble, puis de la faire sécher 5 à 10 min avant de mettre en contact les deux surfaces."] = "Néoprène glue must be spread on both surfaces to be joined, then left to dry for 5 to 10 min before bringing the two surfaces into contact.";
+window.DIJ_I18N["4.4 — Utilisation du spray à colle"] = "4.4 — Using the glue spray";
+window.DIJ_I18N["Assurez-vous d'abord que la buse n'est pas encrassée : si c'est le cas, nettoyez-la avec un pinceau et du dissolvant ."] = "First make sure the nozzle is not clogged: if it is, clean it with a brush and solvent.";
+window.DIJ_I18N["La buse du pistolet — à nettoyer si elle est encrassée."] = "The gun nozzle — clean it if clogged.";
+window.DIJ_I18N["Pour l'utiliser, placez le spray légèrement au-dessus de la surface à coller, à environ 30 à 50 cm . Appuyez sur la gâchette de manière mesurée : si le débit de colle est trop élevé, la buse a tendance à s'encrasser et la colle se répartit par « paquets », ce qui est à éviter car cela peut humidifier et être visible une fois collé."] = "To use it, hold the spray slightly above the surface to be glued, about 30 to 50 cm away. Press the trigger in a measured way: if the glue flow is too high, the nozzle tends to clog and the glue spreads in blobs, which must be avoided as it can soak in and be visible once glued.";
+window.DIJ_I18N["Répartition de la colle au spray, à 30–50 cm de la surface."] = "Spraying the glue, 30–50 cm from the surface.";
+window.DIJ_I18N["La colle doit être répartie uniformément, sans paquets."] = "The glue must be spread evenly, without blobs.";
+window.DIJ_I18N["Attendez 5 à 10 min de séchage , puis mettez en contact les deux surfaces en plaquant l'isorel sur la garniture posée à plat sur la table."] = "Wait 5 to 10 min for drying, then bring the two surfaces into contact by pressing the isorel onto the trim laid flat on the table.";
+window.DIJ_I18N["Ensuite, mettez de la colle le long des bords de l'isorel avec le spray ou un pinceau pour pouvoir rabattre ce qui dépasse de garniture . Attendez à nouveau le séchage, puis rabattez les bords. Vous pouvez aussi prédécouper la garniture aux endroits avec des angles ou des arrondis pour éviter de se retrouver avec des plis à l'arrière."] = "Then apply glue along the edges of the isorel with the spray or a brush so you can fold back the trim that sticks out. Wait for drying again, then fold the edges back. You can also pre-cut the trim at corners or rounded areas to avoid getting wrinkles at the back.";
 window.DIJ_I18N_REV = {};
 for (var k in window.DIJ_I18N) { var v = window.DIJ_I18N[k]; if (!(v in window.DIJ_I18N_REV)) window.DIJ_I18N_REV[v] = k; }
 window.DIJ = window.DIJ || { lang: 'fr' };
