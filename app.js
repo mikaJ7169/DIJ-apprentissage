@@ -1,7 +1,6 @@
 /* DIJ-apprentissage — comportements mobile-first
    - header + barre de progression
    - accordéon exclusif (une seule étape ouverte)
-   - sommaire des étapes (pastilles en haut de page)
    - bottom bar : « Autre poste » + « Étape suivante — Étape X / N »
    - service worker (hors-ligne)
 */
@@ -26,7 +25,6 @@
   var steps = Array.prototype.slice.call(document.querySelectorAll('details.step'));
   if (!steps.length) { onScroll(); registerSW(); return; }
 
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.toc-chip'));
   var bbNext = document.querySelector('.bottombar .bb-next');
   var bbLabel = bbNext ? bbNext.querySelector('.bb-next-label') : null;
   var bbCount = bbNext ? bbNext.querySelector('.bb-step') : null;
@@ -56,12 +54,6 @@
   }
 
   function updateUI() {
-    chips.forEach(function (c, k) {
-      c.classList.toggle('active', k === current);
-      c.classList.toggle('done', k < current);
-      if (k === current) c.setAttribute('aria-current', 'step');
-      else c.removeAttribute('aria-current');
-    });
     if (bbNext) {
       var last = current >= steps.length - 1;
       var en = window.DIJ && window.DIJ.lang === 'en';
@@ -81,15 +73,6 @@
         current = k;
         updateUI();
       }
-    });
-  });
-
-  // Pastilles du sommaire
-  chips.forEach(function (c, k) {
-    c.addEventListener('click', function (e) {
-      e.preventDefault();
-      hashLock = false;
-      openStep(k);
     });
   });
 
