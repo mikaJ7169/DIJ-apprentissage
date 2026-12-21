@@ -27,9 +27,9 @@
 
 ## 2. Écarts trouvés sur le site (v2 → v3)
 
-- **Toutes les étapes ouvertes par défaut** sur plasma (6/6) et garnitures (3/5) → pages de 9 590 px et 8 363 px sur mobile (métriques mesurées à 390×844), soit ~10 écrans de scroll
+- **Toutes les étapes ouvertes par défaut** sur plasma (6/6) et habillages (3/5) → pages de 9 590 px et 8 363 px sur mobile (métriques mesurées à 390×844), soit ~10 écrans de scroll
 - **Images servies en 3000×4000 / 4000×3000 (3–5 Mo)** affichées en ~300 px de large, sans `width`/`height` → CLS visible (scrollHeight change après chargement)
-- **Tableaux `min-width: 560px`** → scroll horizontal coupé sur mobile (capture garnitures)
+- **Tableaux `min-width: 560px`** → scroll horizontal coupé sur mobile (capture habillages)
 - **Aucune navigation entre étapes** : pour passer à l'étape 3, il fallait remonter tout en haut
 - Pas de sommaire des étapes, pas d'indicateur « étape X / Y »
 - Bouton retour « Choisir un autre poste » dupliqué en haut et en bas, header non cliquable
@@ -51,7 +51,7 @@
 
 | Page | Hauteur avant | Hauteur après (1 étape ouverte) | Étapes ouvertes avant |
 |---|---|---|---|
-| Garnitures | 8 363 px | ~6 100 px (étape 1 seule) | 3 / 5 |
+| Habillages | 8 363 px | ~6 100 px (étape 1 seule) | 3 / 5 |
 | Découpe plasma | 9 590 px | 1 478 px | 6 / 6 |
 | Découpe cisaille | 2 489 px | 1 590 px | 1 / 5 (inchangé) |
 | Plieuse colonne | 935 px | 1 107 px | 1 / 3 |
