@@ -4,7 +4,7 @@ Site statique interne destiné aux intérimaires, pensé **mobile-first** : on y
 
 ## Parcours utilisateur
 
-1. L'intérimaire **scanne le QR code** du poste → il arrive directement sur la page du poste (ex. `postes/garnitures.html`).
+1. L'intérimaire **scanne le QR code** du poste → il arrive directement sur la page du poste (ex. `postes/habillages.html`).
 2. Sans QR code, il choisit son poste dans la liste de l'accueil.
 3. Sur la page du poste, il déroule la procédure **étape par étape** : une seule étape ouverte à la fois, pastilles de sommaire en haut, barre fixe en bas avec « Autre poste » et « Étape suivante — Étape X / N ».
 
@@ -21,7 +21,7 @@ Site statique interne destiné aux intérimaires, pensé **mobile-first** : on y
 ## Structure
 
 - `index.html` — accueil compact, quatre cartes de postes alignées (nombre d'étapes affiché)
-- `postes/garnitures.html` — poste **Garnitures** (orange `#E67E22`), 5 étapes
+- `postes/habillages.html` — poste **Habillages** (orange `#E67E22`), 5 étapes
 - `postes/decoupe-plasma.html` — poste **Découpe plasma** (rouge `#C0392B`), 6 étapes
 - `postes/decoupe-cisaille.html` — poste **Découpe cisaille** (turquoise `#16A085`), 5 étapes
 - `postes/plieuse-colonne.html` — poste **Plieuse colonne** (violet `#8E44AD`), 3 étapes (en cours de rédaction)

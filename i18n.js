@@ -245,14 +245,16 @@ window.DIJ_I18N = {
  "Plieuse colonne — Guide du poste de travail | DIJ-apprentissage": "Column bending machine — Workstation guide | DIJ-apprentissage",
  "Consignes de sécurité": "Safety instructions",
  "Bonnes pratiques": "Best practices",
- "Vérifications avant de commencer": "Checks before starting"
+ "Vérifications avant de commencer": "Checks before starting",
  "Placez l'habillage à son emplacement dans le véhicule, puis percez avec un foret de diamètre 3 mm à travers l'habillage et la tôle.": "Place the covering in its position in the vehicle, then drill with a 3 mm drill bit through the covering and the sheet metal.",
  "Perçage à travers l'habillage et la tôle avec un foret de 3 mm.": "Drilling through the covering and the sheet metal with a 3 mm drill bit.",
  "Opérateur perçant l'habillage et la tôle avec un foret de 3 mm": "Operator drilling the covering and the sheet metal with a 3 mm drill bit",
  "Vissez maintenant une vis noire de diamètre 4,2 mm.": "Now screw in a black screw with a diameter of 4.2 mm.",
+ "vis noire de diamètre 4,2 mm": "black screw with a diameter of 4.2 mm",
  "Vissage d'une vis noire de 4,2 mm.": "Screwing in a black 4.2 mm screw.",
  "Opérateur vissant une vis noire de 4,2 mm dans l'habillage": "Operator screwing a black 4.2 mm screw into the covering",
  "Répétez l'opération de manière à avoir environ 5 ou 6 vis par habillage, voire plus si nécessaire.": "Repeat the operation to have about 5 or 6 screws per covering, or more if necessary.",
+ "5 ou 6 vis par habillage": "5 or 6 screws per covering",
 
 };
 
