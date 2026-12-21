@@ -13,7 +13,7 @@ Site statique interne destiné aux intérimaires, pensé **mobile-first** : on y
 - **Une seule étape ouverte à la fois** (accordéon exclusif) : une page de 6 étapes ne fait plus 9 600 px de haut.
 - **Bottom bar** dans la thumb zone (boutons ≥ 56px, safe-area iOS) : « Autre poste » + étape suivante, avec 96px de dégagement pour ne masquer aucun contenu.
 - **Sommaire lisible** : les pastilles passent à la ligne et affichent le libellé complet de chaque étape, sans troncature horizontale.
-- **PWA hors-ligne** : `manifest.webmanifest` + `sw.js` (cache `dij-v7`) → « Ajouter à l'écran d'accueil », le site fonctionne sans réseau une fois chargé (pratique en atelier).
+- **PWA hors-ligne** : `manifest.webmanifest` + `sw.js` (cache `dij-v8`) → « Ajouter à l'écran d'accueil », le site fonctionne sans réseau une fois chargé (pratique en atelier).
 - Grandes zones tactiles (min 44px, cf. Apple HIG), texte 16px+, images avec `width`/`height` (pas de saut de mise en page), `lazy` + `decoding="async"`, première image en priorité haute.
 - Tableaux transformés en **cartes empilées** sous 640px (pas de scroll horizontal).
 - En-tête sticky clair qui met le logo en valeur, barre de progression de lecture, `theme-color` par poste, `viewport-fit=cover`.
@@ -24,11 +24,12 @@ Site statique interne destiné aux intérimaires, pensé **mobile-first** : on y
 - `postes/habillages.html` — poste **Habillages** (orange `#E67E22`), 5 étapes
 - `postes/decoupe-plasma.html` — poste **Découpe plasma** (rouge `#C0392B`), 6 étapes
 - `postes/decoupe-cisaille.html` — poste **Découpe cisaille** (turquoise `#16A085`), 5 étapes
-- `postes/plieuse-colonne.html` — poste **Plieuse colonne** (violet `#8E44AD`), 3 étapes (en cours de rédaction)
+- `postes/plieuse-colonne.html` — poste **Plieuse colonne** (violet `#8E44AD`), 4 étapes avec tableaux de réglages interactifs
 - `style.css` — design system commun (tokens, composants, responsive, accessibilité)
 - `app.js` — comportements : accordéon exclusif, sommaire, navigation entre étapes, scrollspy, progression, service worker
+- `plieuse.js` — sauvegarde locale des angles mesurés et export CSV des tableaux de pliage
 - `i18n.js` — traduction FR/EN préservant le HTML, les attributs ARIA et le retour au français
-- `manifest.webmanifest` + `sw.js` — PWA (installable, cache hors-ligne `dij-v7`)
+- `manifest.webmanifest` + `sw.js` — PWA (installable, cache hors-ligne `dij-v8`)
 - `assets/` — photos des postes, logo, inventaire Excel
 - `ETAT-DE-LART.md` — méthodes de design retenues (avec sources et captures) et analyse des écarts
 

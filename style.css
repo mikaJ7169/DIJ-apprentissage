@@ -636,6 +636,19 @@ figcaption {
 }
 .btn-secondary:hover { background: var(--poste-color-tint, var(--dij-blue-tint)); color: var(--poste-color-dark); }
 
+.pliage-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin: var(--space-4) 0; }
+.pliage-statut { min-height: 1.5em; color: var(--text-soft); font-size: var(--text-sm); }
+.pliage-table-group { margin: 0 0 var(--space-3); border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); overflow: hidden; }
+.pliage-table-group > summary { min-height: 56px; padding: var(--space-4); cursor: pointer; color: var(--dij-blue-darker); font-weight: 700; }
+.pliage-table-group[open] > summary { background: var(--poste-color-tint); border-bottom: 1px solid var(--border); }
+.pliage-table-group .table-wrap { margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+.pliage-input { width: 100%; min-width: 7rem; min-height: 44px; padding: var(--space-2); border: 2px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); font: inherit; }
+.pliage-input:focus-visible { outline: 3px solid var(--poste-color-dark); outline-offset: 2px; }
+@media (max-width: 640px) {
+  .pliage-input { min-width: 0; }
+  .pliage-table-group .table-wrap { margin: var(--space-3); }
+}
+
 /* ---------- Carte téléchargement ---------- */
 .dl-card {
   display: flex;

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#8E44AD">
-<meta name="description" content="Guide du poste Plieuse colonne chez Dijeau Adaptations — procédure en cours de rédaction.">
+<meta name="description" content="Guide du poste Plieuse colonne chez Dijeau Adaptations : réglages, sécurité, démarrage, pliage et arrêt.">
 <title>Plieuse colonne — Guide du poste de travail | DIJ-apprentissage</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,64 +35,261 @@
   <section class="banner">
     <span class="tag">Poste 04</span>
     <h1>Plieuse colonne</h1>
-    <p class="banner-meta"><span>3 étapes</span><span aria-hidden="true">·</span><span>En cours de rédaction</span></p>
+    <p class="banner-meta"><span>4 étapes</span><span aria-hidden="true">·</span><span>Guide étape par étape</span></p>
   </section>
 
-
   <nav class="steps-toc" aria-label="Sommaire des étapes">
-    <p class="toc-label">Sommaire — 3 étapes</p>
+    <p class="toc-label">Sommaire — 4 étapes</p>
     <ol class="toc-chips">
-      <li><a class="toc-chip" href="#etape-1" aria-controls="etape-1" aria-current="step"><span class="n">1</span><span class="t">Consignes de sécurité</span></a></li>
-      <li><a class="toc-chip" href="#etape-2" aria-controls="etape-2"><span class="n">2</span><span class="t">Bonnes pratiques</span></a></li>
-      <li><a class="toc-chip" href="#etape-3" aria-controls="etape-3"><span class="n">3</span><span class="t">Vérifications avant de commencer</span></a></li>
+      <li><a class="toc-chip" href="#etape-1" aria-controls="etape-1" aria-current="step"><span class="n">1</span><span class="t">Réglages de la machine</span></a></li>
+      <li><a class="toc-chip" href="#etape-2" aria-controls="etape-2"><span class="n">2</span><span class="t">Équipements de sécurité</span></a></li>
+      <li><a class="toc-chip" href="#etape-3" aria-controls="etape-3"><span class="n">3</span><span class="t">Démarrage et utilisation</span></a></li>
+      <li><a class="toc-chip" href="#etape-4" aria-controls="etape-4"><span class="n">4</span><span class="t">Arrêt de la machine</span></a></li>
     </ol>
   </nav>
-<details class="step" id="etape-1" open>
+
+  <details class="step" id="etape-1" open>
     <summary>
       <span class="step-num">1</span>
-      <span class="step-title">Consignes de sécurité</span>
+      <span class="step-title">Réglages de la machine</span>
       <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </summary>
     <div class="step-body">
-      <div class="placeholder">Ce guide est en cours de rédaction par le responsable de poste. Revenez bientôt, ou contactez votre référent.</div>
+      <figure class="guide-hero">
+        <img src="../assets/plieuse-vue-ensemble.jpg" width="4" height="3" alt="Vue d’ensemble de la plieuse colonne Promecam" loading="eager" fetchpriority="high" decoding="async">
+        <figcaption>La plieuse colonne Promecam et ses manivelles de réglage.</figcaption>
+      </figure>
+
+      <h3 class="sub">1.1 — Régler l’angle et l’épaisseur de tôle</h3>
+      <p>Réglez d’abord la machine pour l’angle et l’épaisseur de tôle à plier en tournant la manivelle cylindrique grise, parallèle à l’axe de pliage, selon les réglages indiqués sur les feuilles fixées sur la machine ou dans les tableaux ci-dessous.</p>
+      <figure>
+        <img src="../assets/plieuse-manivelle-reglage.jpg" width="3" height="4" alt="Manivelle cylindrique grise de réglage de la plieuse" loading="lazy" decoding="async">
+        <figcaption>La manivelle cylindrique grise utilisée pour le réglage angle et épaisseur.</figcaption>
+      </figure>
+
+      <div class="alert-warning">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        <span>L’état des mors varie fortement selon l’endroit utilisé : prenez ces réglages avec précaution. Si aucun réglage n’a été testé pour votre épaisseur, faites un essai, mesurez l’angle obtenu et transmettez-le au bureau.</span>
+      </div>
+
+      <h3 class="sub">Tableaux de réglages de pliage</h3>
+      <p>Après un essai, saisissez l’angle obtenu dans la 3e colonne. Les mesures sont enregistrées automatiquement sur cet appareil ; exportez le tableau CSV pour les transmettre au bureau.</p>
+      <div class="pliage-actions">
+        <button class="btn" id="exporter-mesures" type="button">Exporter les mesures (CSV)</button>
+        <a class="btn btn-secondary" href="../assets/reglages-de-pliage-v35.pdf" download>Télécharger le PDF d’origine</a>
+      </div>
+      <p class="pliage-statut" id="statut-mesures" role="status" aria-live="polite"></p>
+            <details class="pliage-table-group">
+        <summary>Épaisseur 1 mm</summary>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th scope="col">Angle intérieur visé</th><th scope="col">Réglage</th><th scope="col">Angle mesuré (°)</th></tr></thead>
+            <tbody>
+              <tr data-reglage="≈ 65,36"><td class="ref" data-label="Angle intérieur visé">165°</td><td data-label="Réglage">≈ 65,36</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1-165" data-epaisseur="1" data-angle="165" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 67,74"><td class="ref" data-label="Angle intérieur visé">150°</td><td data-label="Réglage">≈ 67,74</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1-150" data-epaisseur="1" data-angle="150" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 70,30"><td class="ref" data-label="Angle intérieur visé">135°</td><td data-label="Réglage">≈ 70,30</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1-135" data-epaisseur="1" data-angle="135" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 73,16"><td class="ref" data-label="Angle intérieur visé">120°</td><td data-label="Réglage">≈ 73,16</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1-120" data-epaisseur="1" data-angle="120" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 76,48"><td class="ref" data-label="Angle intérieur visé">105°</td><td data-label="Réglage">≈ 76,48</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1-105" data-epaisseur="1" data-angle="105" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 80,55"><td class="ref" data-label="Angle intérieur visé">90°</td><td data-label="Réglage">≈ 80,55</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1-90" data-epaisseur="1" data-angle="90" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 82,15"><td class="ref" data-label="Angle intérieur visé">85°</td><td data-label="Réglage">≈ 82,15</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1-85" data-epaisseur="1" data-angle="85" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 85,86"><td class="ref" data-label="Angle intérieur visé">75°</td><td data-label="Réglage">≈ 85,86</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1-75" data-epaisseur="1" data-angle="75" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 93,37"><td class="ref" data-label="Angle intérieur visé">60°</td><td data-label="Réglage">≈ 93,37</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1-60" data-epaisseur="1" data-angle="60" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 96,67"><td class="ref" data-label="Angle intérieur visé">55°</td><td data-label="Réglage">≈ 96,67</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1-55" data-epaisseur="1" data-angle="55" aria-label="Angle mesuré"></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="pliage-table-group">
+        <summary>Épaisseur 1,5 mm</summary>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th scope="col">Angle intérieur visé</th><th scope="col">Réglage</th><th scope="col">Angle mesuré (°)</th></tr></thead>
+            <tbody>
+              <tr data-reglage="≈ 64,87"><td class="ref" data-label="Angle intérieur visé">165°</td><td data-label="Réglage">≈ 64,87</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1.5-165" data-epaisseur="1,5" data-angle="165" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 67,26"><td class="ref" data-label="Angle intérieur visé">150°</td><td data-label="Réglage">≈ 67,26</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1.5-150" data-epaisseur="1,5" data-angle="150" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 69,82"><td class="ref" data-label="Angle intérieur visé">135°</td><td data-label="Réglage">≈ 69,82</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1.5-135" data-epaisseur="1,5" data-angle="135" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 72,67"><td class="ref" data-label="Angle intérieur visé">120°</td><td data-label="Réglage">≈ 72,67</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1.5-120" data-epaisseur="1,5" data-angle="120" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 75,99"><td class="ref" data-label="Angle intérieur visé">105°</td><td data-label="Réglage">≈ 75,99</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1.5-105" data-epaisseur="1,5" data-angle="105" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 80,07"><td class="ref" data-label="Angle intérieur visé">90°</td><td data-label="Réglage">≈ 80,07</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1.5-90" data-epaisseur="1,5" data-angle="90" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 81,66"><td class="ref" data-label="Angle intérieur visé">85°</td><td data-label="Réglage">≈ 81,66</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1.5-85" data-epaisseur="1,5" data-angle="85" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 85,37"><td class="ref" data-label="Angle intérieur visé">75°</td><td data-label="Réglage">≈ 85,37</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1.5-75" data-epaisseur="1,5" data-angle="75" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 92,88"><td class="ref" data-label="Angle intérieur visé">60°</td><td data-label="Réglage">≈ 92,88</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1.5-60" data-epaisseur="1,5" data-angle="60" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 96,18"><td class="ref" data-label="Angle intérieur visé">55°</td><td data-label="Réglage">≈ 96,18</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="1.5-55" data-epaisseur="1,5" data-angle="55" aria-label="Angle mesuré"></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="pliage-table-group">
+        <summary>Épaisseur 2 mm</summary>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th scope="col">Angle intérieur visé</th><th scope="col">Réglage</th><th scope="col">Angle mesuré (°)</th></tr></thead>
+            <tbody>
+              <tr data-reglage="≈ 66,76"><td class="ref" data-label="Angle intérieur visé">165°</td><td data-label="Réglage">≈ 66,76</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="2-165" data-epaisseur="2" data-angle="165" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 68,78"><td class="ref" data-label="Angle intérieur visé">150°</td><td data-label="Réglage">≈ 68,78</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="2-150" data-epaisseur="2" data-angle="150" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 70,93"><td class="ref" data-label="Angle intérieur visé">135°</td><td data-label="Réglage">≈ 70,93</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="2-135" data-epaisseur="2" data-angle="135" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="73,34"><td class="ref" data-label="Angle intérieur visé">120°</td><td data-label="Réglage">73,34</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="2-120" data-epaisseur="2" data-angle="120" aria-label="Angle mesuré" value="120"></td></tr>
+              <tr data-reglage="≈ 76,15"><td class="ref" data-label="Angle intérieur visé">105°</td><td data-label="Réglage">≈ 76,15</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="2-105" data-epaisseur="2" data-angle="105" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="79,58"><td class="ref" data-label="Angle intérieur visé">90°</td><td data-label="Réglage">79,58</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="2-90" data-epaisseur="2" data-angle="90" aria-label="Angle mesuré" value="90"></td></tr>
+              <tr data-reglage="≈ 81,17"><td class="ref" data-label="Angle intérieur visé">85°</td><td data-label="Réglage">≈ 81,17</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="2-85" data-epaisseur="2" data-angle="85" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 84,87"><td class="ref" data-label="Angle intérieur visé">75°</td><td data-label="Réglage">≈ 84,87</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="2-75" data-epaisseur="2" data-angle="75" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 92,35"><td class="ref" data-label="Angle intérieur visé">60°</td><td data-label="Réglage">≈ 92,35</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="2-60" data-epaisseur="2" data-angle="60" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 95,65"><td class="ref" data-label="Angle intérieur visé">55°</td><td data-label="Réglage">≈ 95,65</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="2-55" data-epaisseur="2" data-angle="55" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 99,55"><td class="ref" data-label="Angle intérieur visé">50°</td><td data-label="Réglage">≈ 99,55</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="2-50" data-epaisseur="2" data-angle="50" aria-label="Angle mesuré"></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="pliage-table-group">
+        <summary>Épaisseur 3 mm</summary>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th scope="col">Angle intérieur visé</th><th scope="col">Réglage</th><th scope="col">Angle mesuré (°)</th></tr></thead>
+            <tbody>
+              <tr data-reglage="≈ 63,41"><td class="ref" data-label="Angle intérieur visé">165°</td><td data-label="Réglage">≈ 63,41</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="3-165" data-epaisseur="3" data-angle="165" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 65,79"><td class="ref" data-label="Angle intérieur visé">150°</td><td data-label="Réglage">≈ 65,79</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="3-150" data-epaisseur="3" data-angle="150" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 68,35"><td class="ref" data-label="Angle intérieur visé">135°</td><td data-label="Réglage">≈ 68,35</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="3-135" data-epaisseur="3" data-angle="135" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 71,21"><td class="ref" data-label="Angle intérieur visé">120°</td><td data-label="Réglage">≈ 71,21</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="3-120" data-epaisseur="3" data-angle="120" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 74,53"><td class="ref" data-label="Angle intérieur visé">105°</td><td data-label="Réglage">≈ 74,53</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="3-105" data-epaisseur="3" data-angle="105" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="78,60"><td class="ref" data-label="Angle intérieur visé">90°</td><td data-label="Réglage">78,60</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="3-90" data-epaisseur="3" data-angle="90" aria-label="Angle mesuré" value="90"></td></tr>
+              <tr data-reglage="80,20"><td class="ref" data-label="Angle intérieur visé">85°</td><td data-label="Réglage">80,20</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="3-85" data-epaisseur="3" data-angle="85" aria-label="Angle mesuré" value="85"></td></tr>
+              <tr data-reglage="≈ 83,91"><td class="ref" data-label="Angle intérieur visé">75°</td><td data-label="Réglage">≈ 83,91</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="3-75" data-epaisseur="3" data-angle="75" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 91,41"><td class="ref" data-label="Angle intérieur visé">60°</td><td data-label="Réglage">≈ 91,41</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="3-60" data-epaisseur="3" data-angle="60" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 94,72"><td class="ref" data-label="Angle intérieur visé">55°</td><td data-label="Réglage">≈ 94,72</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="3-55" data-epaisseur="3" data-angle="55" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 98,63"><td class="ref" data-label="Angle intérieur visé">50°</td><td data-label="Réglage">≈ 98,63</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="3-50" data-epaisseur="3" data-angle="50" aria-label="Angle mesuré"></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="pliage-table-group">
+        <summary>Épaisseur 5 mm</summary>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th scope="col">Angle intérieur visé</th><th scope="col">Réglage</th><th scope="col">Angle mesuré (°)</th></tr></thead>
+            <tbody>
+              <tr data-reglage="≈ 61,45"><td class="ref" data-label="Angle intérieur visé">165°</td><td data-label="Réglage">≈ 61,45</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="5-165" data-epaisseur="5" data-angle="165" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 63,84"><td class="ref" data-label="Angle intérieur visé">150°</td><td data-label="Réglage">≈ 63,84</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="5-150" data-epaisseur="5" data-angle="150" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 66,40"><td class="ref" data-label="Angle intérieur visé">135°</td><td data-label="Réglage">≈ 66,40</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="5-135" data-epaisseur="5" data-angle="135" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 69,25"><td class="ref" data-label="Angle intérieur visé">120°</td><td data-label="Réglage">≈ 69,25</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="5-120" data-epaisseur="5" data-angle="120" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 72,58"><td class="ref" data-label="Angle intérieur visé">105°</td><td data-label="Réglage">≈ 72,58</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="5-105" data-epaisseur="5" data-angle="105" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 76,65"><td class="ref" data-label="Angle intérieur visé">90°</td><td data-label="Réglage">≈ 76,65</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="5-90" data-epaisseur="5" data-angle="90" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 78,25"><td class="ref" data-label="Angle intérieur visé">85°</td><td data-label="Réglage">≈ 78,25</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="5-85" data-epaisseur="5" data-angle="85" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 81,96"><td class="ref" data-label="Angle intérieur visé">75°</td><td data-label="Réglage">≈ 81,96</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="5-75" data-epaisseur="5" data-angle="75" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 89,46"><td class="ref" data-label="Angle intérieur visé">60°</td><td data-label="Réglage">≈ 89,46</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="5-60" data-epaisseur="5" data-angle="60" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 92,77"><td class="ref" data-label="Angle intérieur visé">55°</td><td data-label="Réglage">≈ 92,77</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="5-55" data-epaisseur="5" data-angle="55" aria-label="Angle mesuré"></td></tr>
+              <tr data-reglage="≈ 96,68"><td class="ref" data-label="Angle intérieur visé">50°</td><td data-label="Réglage">≈ 96,68</td><td data-label="Angle mesuré (°)"><input class="pliage-input" type="number" min="0" max="180" step="0.1" inputmode="decimal" data-mesure-pliage="5-50" data-epaisseur="5" data-angle="50" aria-label="Angle mesuré"></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+
+      <h3 class="sub">1.2 — Vérifier la position des cales</h3>
+      <p>La distance au pli est la distance entre le bord de la tôle et le rayon du pli. Pour la régler, passez d’abord à l’arrière de la machine pour vérifier la position des cales en largeur et en hauteur.</p>
+      <figure>
+        <img src="../assets/plieuse-cales-arriere.jpg" width="3" height="4" alt="Cales et molettes de réglage à l’arrière de la plieuse" loading="lazy" decoding="async">
+        <figcaption>Les cales et leurs molettes de réglage à l’arrière de la machine.</figcaption>
+      </figure>
+      <ul>
+        <li>Réglez la largeur avec la molette du bas pour serrer ou desserrer les cales sur le rail.</li>
+        <li>Réglez la hauteur avec la molette du haut si nécessaire.</li>
+        <li>Placez les cales aussi largement que possible selon la taille du côté de la tôle à plier, en tenant compte de l’état des mors, très abîmés à certains endroits.</li>
+      </ul>
+
+      <h3 class="sub">1.3 — Régler la distance au pli</h3>
+      <p>Revenez à l’avant et réglez la distance au pli avec la grande manivelle à poignée noire. Le compteur se trouve derrière les mors, à gauche, près des deux manivelles.</p>
+      <figure>
+        <img src="../assets/plieuse-face-arrets.jpg" width="3" height="4" alt="Grande manivelle à poignée noire sur le devant de la plieuse" loading="lazy" decoding="async">
+        <figcaption>La grande manivelle à poignée noire ; le compteur est derrière les mors, à gauche.</figcaption>
+      </figure>
     </div>
   </details>
 
   <details class="step" id="etape-2">
     <summary>
       <span class="step-num">2</span>
-      <span class="step-title">Bonnes pratiques</span>
+      <span class="step-title">Équipements de sécurité</span>
       <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </summary>
     <div class="step-body">
-      <div class="placeholder">Ce guide est en cours de rédaction par le responsable de poste. Revenez bientôt, ou contactez votre référent.</div>
+      <p>Avant d’utiliser la machine, portez les équipements de protection individuelle :</p>
+      <div class="ppe-badge">
+        <span class="ppe-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+        </span>
+        <div class="ppe-text">
+          <strong>Équipements de protection obligatoires</strong>
+          <ul>
+            <li>Gants de protection</li>
+            <li>Chaussures de sécurité</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </details>
 
   <details class="step" id="etape-3">
     <summary>
       <span class="step-num">3</span>
-      <span class="step-title">Vérifications avant de commencer</span>
+      <span class="step-title">Démarrage et utilisation</span>
       <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
     </summary>
     <div class="step-body">
-      <div class="placeholder">Ce guide est en cours de rédaction par le responsable de poste. Revenez bientôt, ou contactez votre référent.</div>
+      <h3 class="sub">3.1 — Vérifier et démarrer la machine</h3>
+      <p>Vérifiez que les deux arrêts d’urgence à l’avant sont désarmés et que le sectionneur est dans la position indiquée sur les photos.</p>
+      <figure>
+        <img src="../assets/plieuse-face-arrets.jpg" width="3" height="4" alt="Arrêt d’urgence rouge visible à l’avant de la plieuse" loading="lazy" decoding="async">
+        <figcaption>L’arrêt d’urgence rouge visible à l’avant de la machine.</figcaption>
+      </figure>
+      <figure>
+        <img src="../assets/plieuse-panneau-electrique.jpg" width="3" height="4" alt="Panneau électrique de la plieuse avec boutons, clé et sectionneur" loading="lazy" decoding="async">
+        <figcaption>Le panneau électrique : boutons, clé « Armement » et sectionneur.</figcaption>
+      </figure>
+      <p>Appuyez sur le bouton vert, puis tournez la clé « Armement ». La machine démarre.</p>
+
+      <h3 class="sub">3.2 — Placer la tôle</h3>
+      <p>Placez la tôle en butée contre les cales et maintenez-la en position en vérifiant que vous pliez dans le bon sens.</p>
+      <figure>
+        <img src="../assets/plieuse-tole-en-place.jpg" width="3" height="4" alt="Tôle maintenue en butée contre les cales de la plieuse" loading="lazy" decoding="async">
+        <figcaption>La tôle placée en butée contre les cales.</figcaption>
+      </figure>
+
+      <h3 class="sub">3.3 — Réaliser le pli</h3>
+      <p>Appuyez sur la pédale sans dépasser le premier cran : le deuxième cran met la machine en sécurité. Si nécessaire, recommencez plusieurs fois, la machine pouvant être capricieuse. Une fois le mouvement lancé, maintenez la pédale jusqu’à l’arrêt des mors.</p>
+      <div class="alert-warning">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        <span>Une fois la pièce en pression sur les mors, lâchez-la : elle peut basculer très vite.</span>
+      </div>
     </div>
   </details>
 
-  </main>
+  <details class="step" id="etape-4">
+    <summary>
+      <span class="step-num">4</span>
+      <span class="step-title">Arrêt de la machine</span>
+      <svg class="step-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </summary>
+    <div class="step-body">
+      <p>Appuyez sur le bouton rouge situé sous le bouton vert sur le panneau électrique, puis remettez l’arrêt d’urgence en position de sécurité.</p>
+      <figure>
+        <img src="../assets/plieuse-panneau-electrique.jpg" width="3" height="4" alt="Bouton rouge d’arrêt sous le bouton vert sur le panneau électrique" loading="lazy" decoding="async">
+        <figcaption>Le bouton rouge d’arrêt se trouve sous le bouton vert.</figcaption>
+      </figure>
+    </div>
+  </details>
+
+</main>
 
 <footer class="site-footer">
   DIJ-apprentissage — Site interne destiné aux intérimaires · Dijeau Adaptations
 </footer>
 
-
 <nav class="bottombar" aria-label="Navigation du guide">
   <a class="bb-btn bb-home" href="../index.html"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg> Autre poste</a>
-  <button class="bb-btn primary bb-next" type="button" aria-label="Navigation entre les étapes"><span><span class="bb-next-label">Étape suivante</span> <span class="bb-step" aria-live="polite">Étape 1 / 3</span></span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  <button class="bb-btn primary bb-next" type="button" aria-label="Navigation entre les étapes"><span><span class="bb-next-label">Étape suivante</span> <span class="bb-step" aria-live="polite">Étape 1 / 4</span></span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
 </nav>
 
 <script src="../i18n.js"></script>
 <script src="../app.js"></script>
+<script src="../plieuse.js"></script>
 </body>
 </html>
