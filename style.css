@@ -488,6 +488,8 @@ figure img {
   border: 1px solid var(--border);
   background: var(--surface-alt);
 }
+.reference-visual { max-width: 40rem; margin-left: auto; margin-right: auto; }
+.reference-visual > a { display: block; border-radius: var(--radius-sm); }
 figcaption {
   font-size: var(--text-sm);
   color: var(--text-soft);
