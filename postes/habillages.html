@@ -77,10 +77,27 @@
 
 
  <h3>Inventaire des gabarits</h3>
-      <p>Le tableau complet des gabarits est disponible dans le fichier Excel à télécharger ci-dessous. Ouvrez-le pour trouver la référence correspondant à la zone à habiller.</p>
+      <p>Recherchez une référence ou une zone, puis filtrez par marque si nécessaire. L’inventaire Excel reste disponible ci-dessous.</p>
+
+      <div class="gabarits-controls" id="controles-gabarits" hidden>
+        <div class="gabarits-field">
+          <label for="recherche-gabarit">Rechercher par référence ou zone</label>
+          <input id="recherche-gabarit" type="search" autocomplete="off">
+        </div>
+        <div class="gabarits-field">
+          <label for="filtre-marque">Marque</label>
+          <select id="filtre-marque">
+            <option value="TOUS">Toutes les marques</option>
+            <option value="STEL">STEL — Stellantis</option>
+            <option value="REN">REN — Renault</option>
+            <option value="FOR">FOR — Ford</option>
+          </select>
+        </div>
+      </div>
+      <p class="gabarits-count" id="compteur-gabarits" role="status" aria-live="polite">22 gabarits affichés</p>
 
       <div class="table-wrap">
-        <table class="data">
+        <table class="data" id="inventaire-gabarits">
           <thead><tr><th>Référence</th><th>Zone à habiller</th><th>Spécificité</th></tr></thead>
           <tbody>
             <tr><td class="ref" data-label="Référence">STEL 1-P01</td><td data-label="Zone à habiller">Plancher avant gauche/droite</td><td data-label="Spécificité"></td></tr>
@@ -108,6 +125,7 @@
           </tbody>
         </table>
       </div>
+      <p class="gabarits-empty" id="aucun-gabarit" hidden>Aucun gabarit ne correspond à votre recherche.</p>
 
       <a class="dl-card" href="../assets/inventaire-gabarits.xlsx" download>
         <span class="dl-icon" aria-hidden="true">
@@ -326,6 +344,7 @@
 
 <script src="../i18n.js"></script>
 <script src="../app.js"></script>
+<script src="../gabarits.js"></script>
 </body>
 </html>
 
