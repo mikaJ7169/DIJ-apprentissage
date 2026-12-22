@@ -48,6 +48,8 @@ window.DIJ_I18N = {
  "Attention : certains gabarits en isorel se cassent facilement. Maniez-les avec précaution.": "Warning: some isorel templates break easily. Handle them with care.",
  "Comment lire une référence ?": "How to read a reference?",
  "Une référence se lit segment par segment. Exemple avec STEL 2-L05 :": "A reference is read segment by segment. Example with STEL 2-L05:",
+ "Exemple STEL 2-L05 au centre, avec quatre flèches rouges vers la marque, le numéro d’emplacement, la zone d’habillage et le numéro de slot.": "Example STEL 2-L05 in the center, with four red arrows pointing to the brand, storage number, trim area and slot number.",
+ "Exemple de lecture d’une référence. Touchez l’image pour ouvrir le PDF en grand.": "Example of how to read a reference. Tap the image to open the full-size PDF.",
  "Segment": "Segment",
  "Exemple": "Example",
  "Signification": "Meaning",
