@@ -318,6 +318,62 @@ main {
   transform: translateX(3px);
 }
 
+.install-help { margin-top: var(--space-8); }
+.install-help .section-title { margin-bottom: var(--space-2); }
+.install-intro { max-width: 65ch; margin-bottom: var(--space-4); color: var(--text-soft); }
+.install-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
+.install-card {
+  min-width: 0;
+  padding: var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--install-color);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+.install-card-head { display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4); }
+.install-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  color: var(--install-color);
+  background: var(--install-tint);
+}
+.install-card h3 { font-family: var(--font-display); font-size: var(--text-xl); line-height: 1.2; color: var(--text); }
+.install-card-head p { margin-top: 2px; font-size: var(--text-sm); color: var(--text-soft); }
+.install-steps { display: grid; gap: var(--space-3); list-style: none; counter-reset: install-step; }
+.install-steps li { display: flex; align-items: flex-start; gap: var(--space-3); counter-increment: install-step; color: var(--text-soft); line-height: 1.5; }
+.install-steps li::before {
+  content: counter(install-step);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--install-tint);
+  color: var(--install-color);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+}
+.install-note {
+  margin-top: var(--space-4);
+  padding: var(--space-3);
+  border-left: 4px solid var(--dij-blue);
+  border-radius: var(--radius-sm);
+  background: var(--dij-blue-tint);
+  color: var(--text-soft);
+  line-height: 1.55;
+}
+@media (min-width: 768px) { .install-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
 /* ---------- Bannière poste ---------- */
 .back-link { display: none; }
 .guide-hero { content-visibility: visible; margin-top: 0; }
