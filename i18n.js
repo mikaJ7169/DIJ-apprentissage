@@ -312,6 +312,16 @@ window.DIJ_I18N["Langue :"] = "Language:";
 
 Object.assign(window.DIJ_I18N, {
   "Choisissez votre poste": "Choose your workstation",
+  "Ajouter un raccourci sur l’écran d’accueil": "Add a shortcut to your home screen",
+  "Pour retrouver vos guides plus rapidement, ajoutez ce site à l’écran d’accueil de votre téléphone.": "To find your guides more quickly, add this site to your phone's home screen.",
+  "Ouvrez cette page dans Chrome, puis touchez le menu ⋮ en haut à droite.": "Open this page in Chrome, then tap the ⋮ menu at the top right.",
+  "Choisissez « Ajouter à l’écran d’accueil » ou « Installer l’application ».": "Select “Add to Home screen” or “Install app”.",
+  "Confirmez avec « Ajouter » ou « Installer ».": "Confirm with “Add” or “Install”.",
+  "Ouvrez cette page dans Safari.": "Open this page in Safari.",
+  "Touchez le bouton Partager (le carré avec une flèche vers le haut).": "Tap the Share button (the square with an upward arrow).",
+  "Faites défiler le menu, puis choisissez « Sur l’écran d’accueil ».": "Scroll through the menu, then select “Add to Home Screen”.",
+  "Touchez « Ajouter » en haut à droite.": "Tap “Add” at the top right.",
+  "Sur iPhone et iPad, utilisez Safari : l’option peut ne pas apparaître dans Chrome.": "On iPhone and iPad, use Safari: the option may not appear in Chrome.",
   "Tous les postes": "All workstations",
   "Guide étape par étape": "Step-by-step guide",
   "En cours de rédaction": "Being written",
