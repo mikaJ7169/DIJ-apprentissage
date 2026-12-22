@@ -20,6 +20,7 @@
     spy();
   }
   window.addEventListener('scroll', onScroll, { passive: true });
+  setupInstallPrompt();
 
   /* ---------- Étapes ---------- */
   var steps = Array.prototype.slice.call(document.querySelectorAll('details.step'));
@@ -105,6 +106,53 @@
   updateUI();
   window.DIJ_UPDATE_UI = updateUI;
   onScroll();
+
+  function setupInstallPrompt() {
+    var button = document.getElementById('install-app');
+    var status = document.getElementById('install-status');
+    if (!button) return;
+    var deferredPrompt = null;
+    var installed = false;
+    var standalone = window.matchMedia && window.matchMedia('(display-mode: standalone)').matches;
+    if (standalone || window.navigator.standalone === true) {
+      button.hidden = true;
+      return;
+    }
+    window.addEventListener('beforeinstallprompt', function (event) {
+      if (installed) return;
+      event.preventDefault();
+      deferredPrompt = event;
+      button.hidden = false;
+      if (status) status.hidden = true;
+    });
+    button.addEventListener('click', function () {
+      if (!deferredPrompt) return;
+      var promptEvent = deferredPrompt;
+      deferredPrompt = null;
+      button.disabled = true;
+      function restoreButton() {
+        deferredPrompt = promptEvent;
+        button.disabled = false;
+        button.hidden = false;
+      }
+      try {
+        promptEvent.prompt();
+        promptEvent.userChoice.then(function () {
+          button.disabled = false;
+          button.hidden = true;
+        }).catch(restoreButton);
+      } catch (error) {
+        restoreButton();
+      }
+    });
+    window.addEventListener('appinstalled', function () {
+      installed = true;
+      deferredPrompt = null;
+      button.disabled = false;
+      button.hidden = true;
+      if (status) status.hidden = false;
+    });
+  }
 
   /* ---------- Service worker (hors-ligne) ---------- */
   function registerSW() {

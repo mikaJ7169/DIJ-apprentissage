@@ -3,6 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="DIJ-apprentissage">
 <meta name="theme-color" content="#0057A4">
 <meta name="description" content="Guides des postes de travail chez Dijeau Adaptations — consultez la procédure de votre poste depuis votre téléphone.">
 <title>DIJ-apprentissage — Guides des postes de travail</title>
@@ -11,7 +15,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" type="image/png" href="assets/logo-dijeau.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/app-icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 </head>
 <body>
 <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -98,8 +103,10 @@
   </ol>
 
   <section class="install-help" aria-labelledby="install-title">
-    <h2 class="section-title" id="install-title">Ajouter un raccourci sur l’écran d’accueil</h2>
-    <p class="install-intro">Pour retrouver vos guides plus rapidement, ajoutez ce site à l’écran d’accueil de votre téléphone.</p>
+    <h2 class="section-title" id="install-title">Installer l’application sur votre téléphone</h2>
+    <p class="install-intro">Installez DIJ-apprentissage comme une application pour l’ouvrir en plein écran et retrouver vos guides plus rapidement.</p>
+    <button type="button" class="install-app-button" id="install-app" hidden>Installer l’application</button>
+    <p class="install-status" id="install-status" role="status" aria-live="polite" hidden>Application installée. Ouvrez-la depuis votre écran d’accueil.</p>
     <div class="install-grid">
       <article class="install-card" style="--install-color:#0F7A64; --install-tint:#E6F6F2">
         <div class="install-card-head">
@@ -112,9 +119,9 @@
           </div>
         </div>
         <ol class="install-steps">
-          <li>Ouvrez cette page dans Chrome, puis touchez le menu ⋮ en haut à droite.</li>
-          <li>Choisissez « Ajouter à l’écran d’accueil » ou « Installer l’application ».</li>
-          <li>Confirmez avec « Ajouter » ou « Installer ».</li>
+          <li>Ouvrez cette page dans Chrome, puis touchez « Installer l’application » si le bouton apparaît.</li>
+          <li>Sinon, ouvrez le menu ⋮ et choisissez « Installer l’application » ou « Ajouter à l’écran d’accueil ».</li>
+          <li>Confirmez avec « Installer » ou « Ajouter ».</li>
         </ol>
       </article>
 
@@ -136,7 +143,7 @@
         </ol>
       </article>
     </div>
-    <p class="install-note">Sur iPhone et iPad, utilisez Safari : l’option peut ne pas apparaître dans Chrome.</p>
+    <p class="install-note">Sur iPhone et iPad, utilisez Safari : l’option peut ne pas apparaître dans Chrome. L’icône ajoutée ouvre ensuite l’application en plein écran.</p>
   </section>
 </main>
 
