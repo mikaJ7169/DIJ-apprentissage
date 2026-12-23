@@ -57,9 +57,15 @@
   function updateUI() {
     if (bbNext) {
       var last = current >= steps.length - 1;
-      var en = window.DIJ && window.DIJ.lang === 'en';
-      var label = last ? (en ? 'Back to home' : 'Revenir à l’accueil') : (en ? 'Next step' : 'Étape suivante');
-      var count = (en ? 'Step ' : 'Étape ') + (current + 1) + ' / ' + steps.length;
+      var lang = window.DIJ && /^(fr|en|es)$/.test(window.DIJ.lang) ? window.DIJ.lang : 'fr';
+      var messages = {
+        fr: { home: 'Revenir à l’accueil', next: 'Étape suivante', step: 'Étape ' },
+        en: { home: 'Back to home', next: 'Next step', step: 'Step ' },
+        es: { home: 'Volver al inicio', next: 'Paso siguiente', step: 'Paso ' }
+      };
+      var copy = messages[lang];
+      var label = last ? copy.home : copy.next;
+      var count = copy.step + (current + 1) + ' / ' + steps.length;
       if (bbLabel) bbLabel.textContent = label;
       if (bbCount) bbCount.textContent = count;
       bbNext.setAttribute('aria-label', label + ' — ' + count);
@@ -159,7 +165,7 @@
     if ('serviceWorker' in navigator && location.protocol !== 'file:') {
       var manifestHref = (document.querySelector('link[rel="manifest"]') || {}).getAttribute
         ? document.querySelector('link[rel="manifest"]').getAttribute('href') : 'manifest.webmanifest';
-      var swUrl = manifestHref.replace('manifest.webmanifest', 'sw.js');
+      var swUrl = manifestHref.replace(/manifest(?:-[a-z]{2})?\.webmanifest$/, 'sw.js');
       navigator.serviceWorker.register(swUrl).catch(function () { /* mode hors-ligne indisponible */ });
     }
   }

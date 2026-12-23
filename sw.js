@@ -1,16 +1,19 @@
-/* DIJ-apprentissage — service worker v13
+/* DIJ-apprentissage — service worker v14
    Stratégie : network-first pour les pages HTML (contenu toujours à jour),
    cache-first pour les assets statiques (CSS, JS, images, fonts). */
-var CACHE = 'dij-v13';
+var CACHE = 'dij-v14';
 var PRECACHE = [
   './',
   './index.html',
   './style.css',
   './app.js',
   './i18n.js',
+  './i18n-es.js',
   './plieuse.js',
   './gabarits.js',
   './manifest.webmanifest',
+  './manifest-en.webmanifest',
+  './manifest-es.webmanifest',
   './postes/habillages.html',
   './postes/decoupe-plasma.html',
   './postes/decoupe-cisaille.html',
@@ -22,7 +25,11 @@ var PRECACHE = [
   './assets/apple-touch-icon.png',
   './assets/plasma-vue-ensemble.jpg',
   './assets/reference-gabarit-exemple.png',
-  './assets/reference-gabarit-exemple.pdf'
+  './assets/reference-gabarit-exemple.pdf',
+  './assets/reference-gabarit-exemple-en.png',
+  './assets/reference-gabarit-exemple-en.pdf',
+  './assets/reference-gabarit-exemple-es.png',
+  './assets/reference-gabarit-exemple-es.pdf'
 ];
 
 self.addEventListener('install', function (e) {
@@ -43,7 +50,7 @@ self.addEventListener('fetch', function (e) {
   var url = new URL(req.url);
 
   // Pages HTML : réseau d'abord, repli sur le cache
-  var isCode = url.pathname.endsWith('/app.js') || url.pathname.endsWith('/i18n.js') || url.pathname.endsWith('/plieuse.js') || url.pathname.endsWith('/gabarits.js') || url.pathname.endsWith('/sw.js') || url.pathname.endsWith('.webmanifest');
+  var isCode = url.pathname.endsWith('/app.js') || url.pathname.endsWith('/i18n.js') || url.pathname.endsWith('/i18n-es.js') || url.pathname.endsWith('/plieuse.js') || url.pathname.endsWith('/gabarits.js') || url.pathname.endsWith('/sw.js') || url.pathname.endsWith('.webmanifest');
   if (req.mode === 'navigate' || url.pathname.endsWith('.html') || isCode) {
     e.respondWith(
       fetch(req).then(function (res) {

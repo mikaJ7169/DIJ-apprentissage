@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="manifest" href="../manifest.webmanifest">
+<link rel="manifest" href="../manifest.webmanifest" data-en-href="../manifest-en.webmanifest" data-es-href="../manifest-es.webmanifest">
 <link rel="stylesheet" href="../style.css">
 <style>:root { --poste-color: #16A085; --poste-color-dark: #0f7a64; --poste-color-tint: #e6f6f2; }</style>
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/app-icon-192.png">
@@ -29,7 +29,11 @@
     <span class="brand">DIJ-apprentissage<span>Guides des postes de travail</span></span>
   </a>
   <a class="home-hint" href="../index.html">Accueil</a>
-  <button type="button" class="lang-toggle lang-mini" data-lang="en" aria-label="EN — Passer en anglais" title="Passer en anglais" onclick="setLang(window.DIJ.lang === 'en' ? 'fr' : 'en')">EN</button>
+  <div class="lang-switch lang-mini-group" role="group" aria-label="Langue / Language / Idioma">
+    <button type="button" class="lang-toggle lang-mini active" data-lang="fr" aria-pressed="true" aria-label="Français" onclick="setLang('fr')">FR</button>
+    <button type="button" class="lang-toggle lang-mini" data-lang="en" aria-pressed="false" aria-label="English" onclick="setLang('en')">EN</button>
+    <button type="button" class="lang-toggle lang-mini" data-lang="es" aria-pressed="false" aria-label="Español" onclick="setLang('es')">ES</button>
+  </div>
 </header>
 
 <main id="contenu">
@@ -42,6 +46,16 @@
     <h1>Découpe cisaille</h1>
     <p class="banner-meta"><span>5 étapes</span><span aria-hidden="true">·</span><span>Guide étape par étape</span></p>
   </section>
+
+  <a class="dl-card guide-pdf-download" href="../assets/guide-decoupe-cisaille-fr.pdf" data-es-href="../assets/guide-decoupe-cisaille-es.pdf" download>
+    <span class="dl-icon" aria-hidden="true">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+    </span>
+    <span class="dl-info">
+      <span class="dl-title">Télécharger le guide papier</span>
+      <span class="dl-sub">PDF A4 en français — pour lecture et impression</span>
+    </span>
+  </a>
 
   <figure class="guide-hero">
     <img src="../assets/cisaille-vue-ensemble.jpg" width="4" height="3" alt="Vue d'ensemble de la cisaille électrique" loading="eager" fetchpriority="high" decoding="async">
@@ -179,6 +193,7 @@ la pédale est actionnée.</p>
   <button class="bb-btn primary bb-next" type="button" aria-label="Navigation entre les étapes"><span><span class="bb-next-label">Étape suivante</span> <span class="bb-step" aria-live="polite">Étape 1 / 5</span></span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
 </nav>
 
+<script src="../i18n-es.js"></script>
 <script src="../i18n.js"></script>
 <script src="../app.js"></script>
 </body>

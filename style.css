@@ -928,6 +928,8 @@ body.has-bottombar .bottombar { display: flex; }
 }
 .lang-toggle.active { background: var(--dij-blue-dark); border-color: var(--dij-blue-dark); color: #fff; }
 .lang-mini { padding: 6px 10px; margin-left: auto; flex: 0 0 auto; background: var(--dij-blue-tint); }
+.lang-mini-group { margin-top: 0; margin-left: auto; flex-wrap: nowrap; gap: 4px; }
+.lang-mini-group .lang-mini { margin-left: 0; padding: 6px 8px; }
 @media (max-width: 380px) {
   .topbar .brand { font-size: var(--text-base); }
   .topbar .brand span { display: none; }

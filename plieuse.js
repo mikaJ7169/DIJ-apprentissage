@@ -18,27 +18,30 @@
   }
 
   function currentLang() {
-    return window.DIJ && window.DIJ.lang === 'en' ? 'en' : 'fr';
+    var lang = window.DIJ && window.DIJ.lang;
+    return /^(fr|en|es)$/.test(lang) ? lang : 'fr';
   }
 
   function updateStatus() {
     if (!status) return;
+    var lang = currentLang();
     if (!storageAvailable) {
-      status.textContent = currentLang() === 'en'
-        ? 'Local storage is unavailable: export your measurements to keep them.'
-        : 'Stockage local indisponible : pensez à exporter vos mesures pour les conserver.';
+      var unavailable = {
+        fr: 'Stockage local indisponible : pensez à exporter vos mesures pour les conserver.',
+        en: 'Local storage is unavailable: export your measurements to keep them.',
+        es: 'Almacenamiento local no disponible: exporta tus medidas para conservarlas.'
+      };
+      status.textContent = unavailable[lang];
       return;
     }
     var count = inputs.filter(function (input) { return input.value !== ''; }).length;
-    if (currentLang() === 'en') {
-      status.textContent = count === 0
-        ? 'No measurements entered.'
-        : count + (count === 1 ? ' measurement entered.' : ' measurements entered.');
-    } else {
-      status.textContent = count === 0
-        ? 'Aucune mesure renseignée.'
-        : count + (count === 1 ? ' mesure renseignée.' : ' mesures renseignées.');
-    }
+    var messages = {
+      fr: { zero: 'Aucune mesure renseignée.', one: ' mesure renseignée.', many: ' mesures renseignées.' },
+      en: { zero: 'No measurements entered.', one: ' measurement entered.', many: ' measurements entered.' },
+      es: { zero: 'No se ha introducido ninguna medida.', one: ' medida introducida.', many: ' medidas introducidas.' }
+    };
+    var copy = messages[lang];
+    status.textContent = count === 0 ? copy.zero : count + (count === 1 ? copy.one : copy.many);
   }
 
   inputs.forEach(function (input) {
@@ -64,7 +67,12 @@
   }
 
   function exportMeasurements() {
-    var rows = [['Épaisseur (mm)', 'Angle intérieur visé (°)', 'Réglage', 'Angle mesuré (°)']];
+    var headers = {
+      fr: ['Épaisseur (mm)', 'Angle intérieur visé (°)', 'Réglage', 'Angle mesuré (°)'],
+      en: ['Thickness (mm)', 'Target inside angle (°)', 'Setting', 'Measured angle (°)'],
+      es: ['Espesor (mm)', 'Ángulo interior objetivo (°)', 'Ajuste', 'Ángulo medido (°)']
+    };
+    var rows = [headers[currentLang()]];
     inputs.forEach(function (input) {
       var row = input.closest('tr');
       rows.push([
