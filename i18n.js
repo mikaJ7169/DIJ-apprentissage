@@ -121,6 +121,8 @@ window.DIJ_I18N = {
  "pièce découpée précédemment": "previously cut part",
  "forme rectangulaire": "rectangular shape",
  "3 cm de chaque côté": "3 cm margin on each side",
+ "Pièce en carton posée sur la moquette, avec un trait rouge indiquant la découpe type aux ciseaux": "Cardboard part placed on the carpet, with a red line showing the typical scissor cut",
+ "Le trait rouge représente la découpe type à réaliser aux ciseaux pour cet exemple de pièce.": "The red line shows the typical cut to make with scissors for this example part.",
  "Découpe plasma — Guide du poste de travail | DIJ-apprentissage": "Plasma cutting — Workstation guide | DIJ-apprentissage",
  "Vue d'ensemble de la machine de découpe plasma.": "Overview of the plasma cutting machine.",
  "Prérequis": "Prerequisites",
