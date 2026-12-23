@@ -14,7 +14,7 @@ Site statique interne destiné aux intérimaires, pensé **mobile-first** : on y
 - **Bottom bar** dans la thumb zone (boutons ≥ 56px, safe-area iOS) : « Autre poste » + étape suivante, avec 96px de dégagement pour ne masquer aucun contenu.
 - **PWA installable et hors-ligne** : mode `standalone`, icônes Android/maskable et Apple, installation native lorsque le navigateur la propose, et cache `dij-v14` → le site fonctionne sans réseau une fois chargé (pratique en atelier).
 - **Langues** : français, anglais et espagnol avec boutons FR / EN / ES, y compris les messages dynamiques, les manifestes et les infographies.
-- **Guides papier** : un PDF A4 par poste en français et en espagnol, téléchargeable depuis chaque guide puis mis en cache après téléchargement.
+- **Guides papier** : un PDF A4 par poste en français, anglais et espagnol, téléchargeable depuis chaque guide (le PDF suit la langue active) puis mis en cache après téléchargement.
 - Grandes zones tactiles (min 44px, cf. Apple HIG), texte 16px+, images avec `width`/`height` (pas de saut de mise en page), `lazy` + `decoding="async"`, première image en priorité haute.
 - Tableaux transformés en **cartes empilées** sous 640px (pas de scroll horizontal).
 - En-tête sticky clair qui met le logo en valeur, barre de progression de lecture, `theme-color` par poste, `viewport-fit=cover`.
@@ -32,7 +32,7 @@ Site statique interne destiné aux intérimaires, pensé **mobile-first** : on y
 - `gabarits.js` — recherche instantanée et filtrage par marque de l’inventaire des gabarits
 - `i18n.js` + `i18n-es.js` — traductions FR/EN/ES préservant le HTML, les attributs ARIA, les assets localisés et le retour au français
 - `manifest.webmanifest` (et variantes EN/ES) + `sw.js` — PWA (installable, cache hors-ligne `dij-v14`)
-- `assets/` — photos des postes, logo, inventaire Excel, infographies et guides papier PDF (FR/ES)
+- `assets/` — photos des postes, logo, inventaire Excel, infographies et guides papier PDF (FR/EN/ES)
 - `ETAT-DE-LART.md` — méthodes de design retenues (avec sources et captures) et analyse des écarts
 
 ## Design system

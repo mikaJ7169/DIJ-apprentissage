@@ -372,8 +372,8 @@ window.DIJ_I18N["Attendez 5 à 10 min de séchage , puis mettez en contact les d
 window.DIJ_I18N["Ensuite, mettez de la colle le long des bords de l'isorel avec le spray ou un pinceau pour pouvoir rabattre ce qui dépasse de garniture . Attendez à nouveau le séchage, puis rabattez les bords. Vous pouvez aussi prédécouper la garniture aux endroits avec des angles ou des arrondis pour éviter de se retrouver avec des plis à l'arrière."] = "Then apply glue along the edges of the isorel with the spray or a brush so you can fold back the trim that sticks out. Wait for drying again, then fold the edges back. You can also pre-cut the trim at corners or rounded areas to avoid getting wrinkles at the back.";
 Object.assign(window.DIJ_I18N, {
  "Télécharger le guide papier": "Download the printable guide",
- "PDF A4 en français — pour lecture et impression": "French A4 PDF — for reading and printing",
- "Télécharger le guide papier PDF A4 en français — pour lecture et impression": "Download the printable guide French A4 PDF — for reading and printing",
+ "PDF A4 en français — pour lecture et impression": "English A4 PDF — for reading and printing",
+ "Télécharger le guide papier PDF A4 en français — pour lecture et impression": "Download the printable guide English A4 PDF — for reading and printing",
  "Guides des postes de travail chez Dijeau Adaptations — consultez la procédure de votre poste depuis votre téléphone.": "Workstation guides at Dijeau Adaptations — view your workstation procedure from your phone.",
  "Guide du poste Découpe cisaille chez Dijeau Adaptations : mise en place, EPI, mise en route, découpe et arrêt.": "Shear cutting workstation guide at Dijeau Adaptations: setup, PPE, startup, cutting and shutdown.",
  "Guide du poste Découpe plasma chez Dijeau Adaptations : prérequis (.DXF, clé USB) et démarrage de la machine.": "Plasma cutting workstation guide at Dijeau Adaptations: prerequisites (.DXF, USB drive) and machine startup.",
