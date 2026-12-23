@@ -12,7 +12,9 @@ Site statique interne destiné aux intérimaires, pensé **mobile-first** : on y
 
 - **Une seule étape ouverte à la fois** (accordéon exclusif) : une page de 6 étapes ne fait plus 9 600 px de haut.
 - **Bottom bar** dans la thumb zone (boutons ≥ 56px, safe-area iOS) : « Autre poste » + étape suivante, avec 96px de dégagement pour ne masquer aucun contenu.
-- **PWA installable et hors-ligne** : mode `standalone`, icônes Android/maskable et Apple, installation native lorsque le navigateur la propose, et cache `dij-v13` → le site fonctionne sans réseau une fois chargé (pratique en atelier).
+- **PWA installable et hors-ligne** : mode `standalone`, icônes Android/maskable et Apple, installation native lorsque le navigateur la propose, et cache `dij-v14` → le site fonctionne sans réseau une fois chargé (pratique en atelier).
+- **Langues** : français, anglais et espagnol avec boutons FR / EN / ES, y compris les messages dynamiques, les manifestes et les infographies.
+- **Guides papier** : un PDF A4 par poste en français et en espagnol, téléchargeable depuis chaque guide puis mis en cache après téléchargement.
 - Grandes zones tactiles (min 44px, cf. Apple HIG), texte 16px+, images avec `width`/`height` (pas de saut de mise en page), `lazy` + `decoding="async"`, première image en priorité haute.
 - Tableaux transformés en **cartes empilées** sous 640px (pas de scroll horizontal).
 - En-tête sticky clair qui met le logo en valeur, barre de progression de lecture, `theme-color` par poste, `viewport-fit=cover`.
@@ -28,9 +30,9 @@ Site statique interne destiné aux intérimaires, pensé **mobile-first** : on y
 - `app.js` — comportements : accordéon exclusif, navigation entre étapes, scrollspy, progression, service worker et installation PWA
 - `plieuse.js` — sauvegarde locale des angles mesurés et export CSV des tableaux de pliage
 - `gabarits.js` — recherche instantanée et filtrage par marque de l’inventaire des gabarits
-- `i18n.js` — traduction FR/EN préservant le HTML, les attributs ARIA et le retour au français
-- `manifest.webmanifest` + `sw.js` — PWA (installable, cache hors-ligne `dij-v13`)
-- `assets/` — photos des postes, logo, inventaire Excel et infographies PDF
+- `i18n.js` + `i18n-es.js` — traductions FR/EN/ES préservant le HTML, les attributs ARIA, les assets localisés et le retour au français
+- `manifest.webmanifest` (et variantes EN/ES) + `sw.js` — PWA (installable, cache hors-ligne `dij-v14`)
+- `assets/` — photos des postes, logo, inventaire Excel, infographies et guides papier PDF (FR/ES)
 - `ETAT-DE-LART.md` — méthodes de design retenues (avec sources et captures) et analyse des écarts
 
 ## Design system

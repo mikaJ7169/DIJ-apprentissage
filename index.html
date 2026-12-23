@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0057A4">
 <meta name="description" content="Guides des postes de travail chez Dijeau Adaptations — consultez la procédure de votre poste depuis votre téléphone.">
 <title>DIJ-apprentissage — Guides des postes de travail</title>
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="manifest" href="manifest.webmanifest" data-en-href="manifest-en.webmanifest" data-es-href="manifest-es.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -34,10 +34,11 @@
     <p class="hero-kicker">Dijeau Adaptations — Accueil intérimaires</p>
     <h1>Quel est votre poste aujourd'hui&nbsp;?</h1>
     <p>Scannez le code QR affiché sur votre poste de travail, ou choisissez votre poste dans la liste ci-dessous pour dérouler la procédure étape par étape.</p>
-    <div class="lang-switch" role="group" aria-label="Langue / Language">
+    <div class="lang-switch" role="group" aria-label="Langue / Language / Idioma">
       <span class="lang-label">Langue :</span>
       <button type="button" class="lang-toggle active" data-lang="fr" aria-pressed="true" onclick="setLang('fr')">Français</button>
       <button type="button" class="lang-toggle" data-lang="en" aria-pressed="false" onclick="setLang('en')">English</button>
+      <button type="button" class="lang-toggle" data-lang="es" aria-pressed="false" onclick="setLang('es')">Español</button>
     </div>
   </section>
 
@@ -152,6 +153,7 @@
   Un doute sur une étape&nbsp;? Demandez à votre référent avant de commencer.
 </footer>
 
+<script src="i18n-es.js"></script>
 <script src="i18n.js"></script>
 <script src="app.js"></script>
 </body>

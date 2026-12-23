@@ -27,16 +27,19 @@
   });
 
   function currentLang() {
-    return window.DIJ && window.DIJ.lang === 'en' ? 'en' : 'fr';
+    var lang = window.DIJ && window.DIJ.lang;
+    return /^(fr|en|es)$/.test(lang) ? lang : 'fr';
   }
 
   function updateCount(visible) {
     if (!countElement) return;
-    if (currentLang() === 'en') {
-      countElement.textContent = visible + (visible === 1 ? ' template shown' : ' templates shown');
-    } else {
-      countElement.textContent = visible + (visible === 1 ? ' gabarit affiché' : ' gabarits affichés');
-    }
+    var messages = {
+      fr: { one: ' gabarit affiché', many: ' gabarits affichés' },
+      en: { one: ' template shown', many: ' templates shown' },
+      es: { one: ' plantilla mostrada', many: ' plantillas mostradas' }
+    };
+    var copy = messages[currentLang()];
+    countElement.textContent = visible + (visible === 1 ? copy.one : copy.many);
   }
 
   function applyFilters() {
@@ -45,6 +48,7 @@
     var visible = 0;
 
     entries.forEach(function (entry) {
+      entry.text = normalize(entry.row.textContent);
       var brandMatches = selectedBrand === 'TOUS' || entry.brand === selectedBrand;
       var searchMatches = terms.every(function (term) { return entry.text.indexOf(term) !== -1; });
       var matches = brandMatches && searchMatches;

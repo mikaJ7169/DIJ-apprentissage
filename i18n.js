@@ -370,6 +370,17 @@ window.DIJ_I18N["Répartition de la colle au spray, à 30–50 cm de la surface.
 window.DIJ_I18N["La colle doit être répartie uniformément, sans paquets."] = "The glue must be spread evenly, without blobs.";
 window.DIJ_I18N["Attendez 5 à 10 min de séchage , puis mettez en contact les deux surfaces en plaquant l'isorel sur la garniture posée à plat sur la table."] = "Wait 5 to 10 min for drying, then bring the two surfaces into contact by pressing the isorel onto the trim laid flat on the table.";
 window.DIJ_I18N["Ensuite, mettez de la colle le long des bords de l'isorel avec le spray ou un pinceau pour pouvoir rabattre ce qui dépasse de garniture . Attendez à nouveau le séchage, puis rabattez les bords. Vous pouvez aussi prédécouper la garniture aux endroits avec des angles ou des arrondis pour éviter de se retrouver avec des plis à l'arrière."] = "Then apply glue along the edges of the isorel with the spray or a brush so you can fold back the trim that sticks out. Wait for drying again, then fold the edges back. You can also pre-cut the trim at corners or rounded areas to avoid getting wrinkles at the back.";
+Object.assign(window.DIJ_I18N, {
+ "Télécharger le guide papier": "Download the printable guide",
+ "PDF A4 en français — pour lecture et impression": "French A4 PDF — for reading and printing",
+ "Télécharger le guide papier PDF A4 en français — pour lecture et impression": "Download the printable guide French A4 PDF — for reading and printing",
+ "Guides des postes de travail chez Dijeau Adaptations — consultez la procédure de votre poste depuis votre téléphone.": "Workstation guides at Dijeau Adaptations — view your workstation procedure from your phone.",
+ "Guide du poste Découpe cisaille chez Dijeau Adaptations : mise en place, EPI, mise en route, découpe et arrêt.": "Shear cutting workstation guide at Dijeau Adaptations: setup, PPE, startup, cutting and shutdown.",
+ "Guide du poste Découpe plasma chez Dijeau Adaptations : prérequis (.DXF, clé USB) et démarrage de la machine.": "Plasma cutting workstation guide at Dijeau Adaptations: prerequisites (.DXF, USB drive) and machine startup.",
+ "Guide du poste Habillages chez Dijeau Adaptations : choix du gabarit, découpe, collage et installation.": "Coverings workstation guide at Dijeau Adaptations: template selection, cutting, gluing and installation.",
+ "Guide du poste Plieuse colonne chez Dijeau Adaptations : réglages, sécurité, démarrage, pliage et arrêt.": "Column bending machine workstation guide at Dijeau Adaptations: settings, safety, startup, bending and shutdown."
+});
+
 window.DIJ_I18N_REV = {};
 for (var k in window.DIJ_I18N) { var v = window.DIJ_I18N[k]; if (!(v in window.DIJ_I18N_REV)) window.DIJ_I18N_REV[v] = k; }
 window.DIJ = window.DIJ || { lang: 'fr' };
@@ -381,11 +392,14 @@ window.DIJ = window.DIJ || { lang: 'fr' };
       .replace(/([’'])\s+/g, '$1')
       .trim();
   }
-  var lookup = {};
-  Object.keys(window.DIJ_I18N).forEach(function (key) { lookup[norm(key)] = window.DIJ_I18N[key]; });
+  var lookups = { en: {}, es: {} };
+  Object.keys(window.DIJ_I18N).forEach(function (key) { lookups.en[norm(key)] = window.DIJ_I18N[key]; });
+  Object.keys(window.DIJ_I18N_ES || {}).forEach(function (key) { lookups.es[norm(key)] = window.DIJ_I18N_ES[key]; });
+  function hasTranslation(key) { return Boolean(lookups.en[key] || lookups.es[key]); }
   window.DIJ_NORM = norm;
   var textNodes = [];
   var attrNodes = [];
+  var languageAssets = [];
   var mixedElements = [];
   var selector = 'h1,h2,h3,h4,p,li,th,td,figcaption,span,strong,em,button,footer,a,summary';
 
@@ -402,8 +416,9 @@ window.DIJ = window.DIJ || { lang: 'fr' };
   }
 
   function rememberAttributes() {
-    document.querySelectorAll('[aria-label], [alt], [title]').forEach(function (el) {
-      ['aria-label', 'alt', 'title'].forEach(function (name) {
+    document.querySelectorAll('[aria-label], [alt], [title], meta[name="description"][content]').forEach(function (el) {
+      var names = el.tagName === 'META' ? ['content'] : ['aria-label', 'alt', 'title'];
+      names.forEach(function (name) {
         if (!el.hasAttribute(name)) return;
         if (!el.__dijAttrs) el.__dijAttrs = {};
         if (el.__dijAttrs[name] !== undefined) return;
@@ -413,17 +428,39 @@ window.DIJ = window.DIJ || { lang: 'fr' };
     });
   }
 
+  function rememberLanguageAssets() {
+    document.querySelectorAll('[data-en-src], [data-es-src], [data-en-href], [data-es-href]').forEach(function (el) {
+      ['src', 'href'].forEach(function (name) {
+        var original = el.getAttribute(name);
+        if (!original) return;
+        var translations = { fr: original };
+        ['en', 'es'].forEach(function (lang) {
+          var value = el.getAttribute('data-' + lang + '-' + name);
+          if (value) translations[lang] = value;
+        });
+        if (translations.en || translations.es) languageAssets.push({ el: el, name: name, translations: translations });
+      });
+    });
+  }
+
+  function applyLanguageAssets(lang) {
+    languageAssets.forEach(function (item) {
+      item.el.setAttribute(item.name, item.translations[lang] || item.translations.fr);
+    });
+  }
+
   function rememberMixedElements() {
     var elements = Array.prototype.slice.call(document.querySelectorAll(selector));
     elements.forEach(function (el) { el.__dijFrText = norm(el.textContent); });
     elements.reverse().forEach(function (el) {
       if (!el.children.length || el.querySelector('br')) return;
-      if (lookup[el.__dijFrText]) mixedElements.push(el);
+      if (hasTranslation(el.__dijFrText)) mixedElements.push(el);
     });
   }
 
-  function translateMixed(el) {
-    var target = norm(lookup[el.__dijFrText]);
+  function translateMixed(el, targetLookup) {
+    if (!targetLookup[el.__dijFrText]) return;
+    var target = norm(targetLookup[el.__dijFrText]);
     var children = Array.prototype.slice.call(el.childNodes);
     var assignments = [];
     var replacements = [];
@@ -472,8 +509,8 @@ window.DIJ = window.DIJ || { lang: 'fr' };
       }
       if (node.nodeType !== 1) continue;
       var anchor = norm(node.textContent);
-      if (anchor === node.__dijFrText && lookup[node.__dijFrText]) {
-        anchor = norm(lookup[node.__dijFrText]);
+      if (anchor === node.__dijFrText && targetLookup[node.__dijFrText]) {
+        anchor = norm(targetLookup[node.__dijFrText]);
       }
       if (!anchor) continue;
       var index = target.toLowerCase().indexOf(anchor.toLowerCase(), cursor);
@@ -497,9 +534,9 @@ window.DIJ = window.DIJ || { lang: 'fr' };
     });
   }
 
-  function translateNode(node) {
+  function translateNode(node, targetLookup) {
     if (node.__dijDone) return;
-    var translation = lookup[norm(node.__dijFr)];
+    var translation = targetLookup[norm(node.__dijFr)];
     if (!translation) return;
     var leading = node.__dijFr.match(/^\s*/)[0];
     var trailing = node.__dijFr.match(/\s*$/)[0];
@@ -508,8 +545,9 @@ window.DIJ = window.DIJ || { lang: 'fr' };
   }
 
   function updateLangButtons(lang) {
+    var names = { fr: 'Français', en: 'English', es: 'Español' };
     document.querySelectorAll('.lang-toggle[data-lang]').forEach(function (button) {
-      if (button.classList.contains('lang-mini')) {
+      if (button.classList.contains('lang-mini') && !button.closest('.lang-mini-group')) {
         var target = lang === 'fr' ? 'en' : 'fr';
         var value = target === 'en' ? 'EN' : 'FR';
         var action = lang === 'fr' ? 'Passer en anglais' : 'Switch to French';
@@ -521,14 +559,18 @@ window.DIJ = window.DIJ || { lang: 'fr' };
         else button.textContent = value;
         return;
       }
-      var active = button.getAttribute('data-lang') === lang;
+      var code = button.getAttribute('data-lang');
+      if (!names[code]) return;
+      var active = code === lang;
       button.classList.toggle('active', active);
       button.setAttribute('aria-pressed', active ? 'true' : 'false');
-      button.setAttribute('aria-label', button.getAttribute('data-lang') === 'fr' ? 'Français' : 'English');
+      button.setAttribute('aria-label', names[code]);
+      if (button.hasAttribute('title')) button.setAttribute('title', names[code]);
     });
   }
 
   window.applyLang = function (lang) {
+    if (!/^(fr|en|es)$/.test(lang)) lang = 'fr';
     window.DIJ.lang = lang;
     document.documentElement.lang = lang;
     try { localStorage.setItem('dij-lang', lang); } catch (e) {}
@@ -539,12 +581,14 @@ window.DIJ = window.DIJ || { lang: 'fr' };
     attrNodes.forEach(function (item) {
       item.el.setAttribute(item.name, item.el.__dijAttrs[item.name]);
     });
-    if (lang === 'en') {
-      mixedElements.forEach(translateMixed);
-      textNodes.forEach(translateNode);
+    applyLanguageAssets(lang);
+    var targetLookup = lookups[lang];
+    if (targetLookup) {
+      mixedElements.forEach(function (el) { translateMixed(el, targetLookup); });
+      textNodes.forEach(function (node) { translateNode(node, targetLookup); });
       attrNodes.forEach(function (item) {
         var original = item.el.__dijAttrs[item.name];
-        var translation = lookup[norm(original)];
+        var translation = targetLookup[norm(original)];
         if (translation) item.el.setAttribute(item.name, translation);
       });
     }
@@ -555,10 +599,11 @@ window.DIJ = window.DIJ || { lang: 'fr' };
   window.setLang = function (lang) { window.applyLang(lang); };
   rememberText();
   rememberAttributes();
+  rememberLanguageAssets();
   rememberMixedElements();
   document.addEventListener('DOMContentLoaded', function () {
     var lang = 'fr';
     try { lang = localStorage.getItem('dij-lang') || 'fr'; } catch (e) {}
-    window.applyLang(lang === 'en' ? 'en' : 'fr');
+    window.applyLang(/^(en|es)$/.test(lang) ? lang : 'fr');
   });
 })();
