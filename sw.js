@@ -1,7 +1,7 @@
-/* DIJ-apprentissage — service worker v14
+/* DIJ-apprentissage — service worker v15
    Stratégie : network-first pour les pages HTML (contenu toujours à jour),
    cache-first pour les assets statiques (CSS, JS, images, fonts). */
-var CACHE = 'dij-v14';
+var CACHE = 'dij-v15';
 var PRECACHE = [
   './',
   './index.html',
@@ -29,7 +29,19 @@ var PRECACHE = [
   './assets/reference-gabarit-exemple-en.png',
   './assets/reference-gabarit-exemple-en.pdf',
   './assets/reference-gabarit-exemple-es.png',
-  './assets/reference-gabarit-exemple-es.pdf'
+  './assets/reference-gabarit-exemple-es.pdf',
+  './assets/guide-habillages-fr.pdf',
+  './assets/guide-habillages-en.pdf',
+  './assets/guide-habillages-es.pdf',
+  './assets/guide-decoupe-plasma-fr.pdf',
+  './assets/guide-decoupe-plasma-en.pdf',
+  './assets/guide-decoupe-plasma-es.pdf',
+  './assets/guide-decoupe-cisaille-fr.pdf',
+  './assets/guide-decoupe-cisaille-en.pdf',
+  './assets/guide-decoupe-cisaille-es.pdf',
+  './assets/guide-plieuse-colonne-fr.pdf',
+  './assets/guide-plieuse-colonne-en.pdf',
+  './assets/guide-plieuse-colonne-es.pdf'
 ];
 
 self.addEventListener('install', function (e) {
