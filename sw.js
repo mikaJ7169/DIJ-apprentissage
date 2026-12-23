@@ -1,7 +1,7 @@
-/* DIJ-apprentissage — service worker v12
+/* DIJ-apprentissage — service worker v13
    Stratégie : network-first pour les pages HTML (contenu toujours à jour),
    cache-first pour les assets statiques (CSS, JS, images, fonts). */
-var CACHE = 'dij-v12';
+var CACHE = 'dij-v13';
 var PRECACHE = [
   './',
   './index.html',
@@ -16,6 +16,10 @@ var PRECACHE = [
   './postes/decoupe-cisaille.html',
   './postes/plieuse-colonne.html',
   './assets/logo-dijeau.png',
+  './assets/app-icon-192.png',
+  './assets/app-icon-512.png',
+  './assets/app-icon-maskable-512.png',
+  './assets/apple-touch-icon.png',
   './assets/plasma-vue-ensemble.jpg',
   './assets/reference-gabarit-exemple.png',
   './assets/reference-gabarit-exemple.pdf'

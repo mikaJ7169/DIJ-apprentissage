@@ -321,6 +321,34 @@ main {
 .install-help { margin-top: var(--space-8); }
 .install-help .section-title { margin-bottom: var(--space-2); }
 .install-intro { max-width: 65ch; margin-bottom: var(--space-4); color: var(--text-soft); }
+.install-app-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin: 0 0 var(--space-4);
+  padding: var(--space-3) var(--space-5);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--dij-blue-dark);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+.install-app-button:hover { background: var(--dij-blue-darker); }
+.install-app-button:disabled { opacity: 0.65; cursor: wait; }
+.install-app-button[hidden], .install-status[hidden] { display: none; }
+.install-status {
+  margin: 0 0 var(--space-4);
+  padding: var(--space-3);
+  border-left: 4px solid #0F7A64;
+  border-radius: var(--radius-sm);
+  background: #E6F6F2;
+  color: #0F7A64;
+  font-weight: 600;
+}
 .install-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
 .install-card {
   min-width: 0;
