@@ -349,6 +349,24 @@ try {
       });
       await page.close();
 
+      const originalBytes = fs.statSync(outputPath).size;
+      const compressedPath = `${outputPath}.compressed.pdf`;
+      execFileSync('gs', [
+        '-sDEVICE=pdfwrite',
+        '-dCompatibilityLevel=1.4',
+        '-dPDFSETTINGS=/ebook',
+        '-dNOPAUSE',
+        '-dQUIET',
+        '-dBATCH',
+        `-sOutputFile=${compressedPath}`,
+        outputPath
+      ], { stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 32 * 1024 * 1024 });
+      if (fs.statSync(compressedPath).size < originalBytes) {
+        fs.renameSync(compressedPath, outputPath);
+      } else {
+        fs.rmSync(compressedPath, { force: true });
+      }
+
       const bytes = fs.readFileSync(outputPath);
       if (bytes.subarray(0, 5).toString() !== '%PDF-') throw new Error(`${filename}: en-tête PDF invalide.`);
       if (bytes.length < 50000) throw new Error(`${filename}: fichier trop petit (${bytes.length} octets).`);
@@ -368,7 +386,9 @@ try {
         lang,
         title: documentTitle,
         pages: pageCount,
+        originalBytes,
         bytes: bytes.length,
+        compression: 'Ghostscript /ebook',
         domMarkers: 'ok',
         pdfTextMarkers: pdfText === null ? 'pdftotext indisponible' : 'ok',
         translatedNodes: translation.translatedNodes,
